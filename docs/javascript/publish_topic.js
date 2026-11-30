@@ -54,6 +54,46 @@
         contentInput.addEventListener('input', updateCounter);
         updateCounter();
 
+        function wrapSelection(before, after, placeholder) {
+            const start = contentInput.selectionStart;
+            const end = contentInput.selectionEnd;
+            const selected = contentInput.value.slice(start, end) || placeholder;
+            contentInput.value = contentInput.value.slice(0, start) + before + selected + after +
+                contentInput.value.slice(end);
+            const pos = start + before.length + selected.length;
+            contentInput.focus();
+            contentInput.setSelectionRange(pos, pos);
+            updateCounter();
+        }
+
+        function prefixLines(prefix) {
+            const start = contentInput.selectionStart;
+            const end = contentInput.selectionEnd;
+            const value = contentInput.value;
+            const lineStart = value.lastIndexOf('\n', start - 1) + 1;
+            const lineEnd = value.indexOf('\n', end) === -1 ? value.length : value.indexOf('\n', end);
+            const block = value.slice(lineStart, lineEnd);
+            const converted = block.split('\n').map(function (line) {
+                return line.trim() ? prefix + line : line;
+            }).join('\n');
+            contentInput.value = value.slice(0, lineStart) + converted + value.slice(lineEnd);
+            contentInput.focus();
+            contentInput.setSelectionRange(lineStart, lineStart + converted.length);
+            updateCounter();
+        }
+
+        document.querySelectorAll('.editor-toolbar button[data-format]').forEach(function (button) {
+            button.addEventListener('click', function () {
+                const format = button.getAttribute('data-format');
+                if (format === 'bold') wrapSelection('**', '**', '加粗文字');
+                else if (format === 'italic') wrapSelection('*', '*', '斜体文字');
+                else if (format === 'underline') wrapSelection('__', '__', '下划线文字');
+                else if (format === 'list') prefixLines('- ');
+                else if (format === 'image') imageInput.click();
+                else if (format === 'link') wrapSelection('[', '](https://)', '链接文字');
+            });
+        });
+
         if (attachBtn) {
             attachBtn.addEventListener('click', function () { imageInput.click(); });
         }

@@ -113,7 +113,8 @@
             rows.forEach(function (p) {
                 const li = document.createElement('li');
                 li.className = 'poll-item';
-                li.innerHTML = '<div class="poll-item-content"><p>' + escapeHtml(p.content) + '</p>' +
+                li.innerHTML = '<div class="poll-item-content"><p>' +
+                    (window.SF3Markdown ? window.SF3Markdown.render(p.content) : escapeHtml(p.content)) + '</p>' +
                     '<div class="muted">' + escapeHtml(formatDate(p.created_at)) + ' · ' +
                     escapeHtml(p.status === 'approved' ? '已发布' : p.status === 'rejected' ? '已驳回' : '待审核') +
                     '</div></div>';

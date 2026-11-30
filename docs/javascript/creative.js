@@ -145,7 +145,8 @@
                     '</div>' +
                     '<div class="thread-meta">' + escapeHtml(author) + ' · ' + escapeHtml(formatDate(post.created_at)) + '</div>' +
                     '<div class="thread-excerpt">' + escapeHtml(parts.preview) + '</div>' +
-                    '<div class="thread-full" style="display:none">' + escapeHtml(parts.full) + '</div>' +
+                    '<div class="thread-full" style="display:none">' +
+                    (window.SF3Markdown ? window.SF3Markdown.render(parts.full) : escapeHtml(parts.full)) + '</div>' +
                     image + actions +
                 '</div>' +
                 '<div class="thread-side">' +

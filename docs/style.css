@@ -2537,9 +2537,18 @@ footer {
 }
 
 .thread-full {
-    white-space: pre-wrap;
+    white-space: normal;
     line-height: 1.8;
     margin-top: 8px;
+}
+
+.md-list-item {
+    padding-left: 8px;
+}
+
+.thread-full a,
+.poll-item-content a {
+    color: var(--board-link, var(--accent));
 }
 
 .thread-thumb img {

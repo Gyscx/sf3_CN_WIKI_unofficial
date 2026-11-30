@@ -76,7 +76,7 @@
                     : '';
                 li.innerHTML = '<div class="poll-item-content">' +
                     '<div><strong>' + escapeHtml(post.author_email) + '</strong></div>' +
-                    '<p>' + escapeHtml(post.content) + '</p>' + image +
+                    '<p>' + (window.SF3Markdown ? window.SF3Markdown.render(post.content) : escapeHtml(post.content)) + '</p>' + image +
                     '<div class="muted">' + escapeHtml(formatDate(post.created_at)) + '</div>' +
                     '<div class="post-actions">' +
                     '<button type="button" data-type="post" data-id="' + post.id + '" data-status="approved">通过</button>' +

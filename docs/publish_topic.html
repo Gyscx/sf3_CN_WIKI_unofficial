@@ -66,13 +66,13 @@
                 <p class="muted publish-hint">发布后需管理员审核通过才会公开展示。</p>
 
                 <div class="editor-toolbar">
-                    <button type="button" title="加粗"><strong>B</strong></button>
-                    <button type="button" title="斜体"><em>I</em></button>
-                    <button type="button" title="下划线"><u>U</u></button>
+                    <button type="button" data-format="bold" title="加粗"><strong>B</strong></button>
+                    <button type="button" data-format="italic" title="斜体"><em>I</em></button>
+                    <button type="button" data-format="underline" title="下划线"><u>U</u></button>
                     <span class="editor-divider"></span>
-                    <button type="button" title="列表">☰</button>
-                    <button type="button" title="图片">▧</button>
-                    <button type="button" title="链接">🔗</button>
+                    <button type="button" data-format="list" title="列表">☰</button>
+                    <button type="button" data-format="image" title="图片">▧</button>
+                    <button type="button" data-format="link" title="链接">🔗</button>
                     <span class="editor-spacer"></span>
                     <span class="editor-counter" id="charCounter">0 / 1000</span>
                 </div>
@@ -98,6 +98,7 @@
         本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
     </footer>
 
+    <script src="./javascript/markdown.js"></script>
     <script src="./javascript/profile.js"></script>
     <script src="./javascript/publish_topic.js"></script>
 </body>

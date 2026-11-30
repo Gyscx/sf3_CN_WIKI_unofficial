@@ -61,7 +61,7 @@ alter table public.poll_options enable row level security;
 alter table public.votes enable row level security;
 ```
 
-> 原 `supabase-setup.sql` 里的宽松策略是为了演示，正式启用 Auth 后请删除那些 `to anon ... using (true)` 的写策略。
+> 早期演示用的宽松策略（`to anon ... using (true)` 的写策略）在正式启用 Auth 后需要删除，否则任何人仍能写入投票数据。
 
 ## 4. 费用
 

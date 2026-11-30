@@ -26,27 +26,6 @@ document.addEventListener('DOMContentLoaded', function () {
     // 初始化选项
     addOption();
     addOption();
-
-    // 管理员账户信息
-    const hint = document.getElementById('adminAccountHint');
-
-    function refreshHint() {
-        if (!hint) return;
-        hint.textContent = '管理员账户名（仅本浏览器）：' + window.SF3Auth.adminUsername() +
-            '。密码规则已写在代码中，不在页面显示。';
-    }
-
-    refreshHint();
-
-    const regenerateBtn = document.getElementById('regenerateAdminUsernameBtn');
-    if (regenerateBtn) {
-        regenerateBtn.addEventListener('click', function () {
-            if (!confirm('确定要重新生成管理员账户名吗？旧的账户名将立即失效。')) return;
-            window.SF3Auth.regenerateAdminUsername();
-            refreshHint();
-            alert('管理员账户名已重新生成，密码也会随账户名变化。');
-        });
-    }
 });
 
 function addOption(value = "") {

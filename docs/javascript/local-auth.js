@@ -7,7 +7,6 @@
     'use strict';
 
     const USERS_KEY = 'sf3_users';
-    const ADMIN_USERNAME_KEY = 'sf3_admin_username';
 
     // ---------- 本地回退 ----------
     function readUsers() {
@@ -158,7 +157,6 @@
         login: login,
         logout: logout,
         readUsers: readUsers,
-        isUsingSupabase: function () { return !!supabaseConfig(); },
-        adminUsername: function () { return localStorage.getItem(ADMIN_USERNAME_KEY) || ''; }
+        isUsingSupabase: function () { return !!supabaseConfig(); }
     };
 })();

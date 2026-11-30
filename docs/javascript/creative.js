@@ -140,7 +140,8 @@
                 '<div class="thread-main">' +
                     '<div class="thread-title-line">' +
                         '<span class="thread-tag">' + escapeHtml(category) + '</span>' +
-                        '<button type="button" class="thread-title">' + escapeHtml(parts.title) + '</button>' +
+                        '<a class="thread-title" href="post_detail.html?id=' + encodeURIComponent(post.id) + '">' +
+                        escapeHtml(parts.title) + '</a>' +
                         statusBadge(post.status) +
                     '</div>' +
                     '<div class="thread-meta">' + escapeHtml(author) + ' · ' + escapeHtml(formatDate(post.created_at)) + '</div>' +
@@ -154,14 +155,6 @@
                     '<div><span>状态</span><strong>' + (post.status === 'approved' ? '公开' : '审核中') + '</strong></div>' +
                 '</div>' +
                 '<div class="thread-author-avatar">' + escapeHtml(author.charAt(0).toUpperCase()) + '</div>';
-
-            li.querySelector('.thread-title').addEventListener('click', function () {
-                const full = li.querySelector('.thread-full');
-                const excerpt = li.querySelector('.thread-excerpt');
-                const open = full.style.display === 'none';
-                full.style.display = open ? '' : 'none';
-                excerpt.style.display = open ? 'none' : '';
-            });
 
             li.querySelectorAll('button[data-action]').forEach(function (button) {
                 button.addEventListener('click', async function () {

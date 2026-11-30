@@ -1,4 +1,4 @@
-// 创意广场：公开浏览、登录发帖（支持图片）、管理员审核
+// 创意广场：论坛风格列表、登录发帖（图片/1000 字）、筛选与分页、管理员审核
 (function () {
     'use strict';
 
@@ -6,15 +6,25 @@
         const token = localStorage.getItem('token');
         const username = localStorage.getItem('username');
         const role = localStorage.getItem('role');
+        const modal = document.getElementById('loginModal');
 
         const list = document.getElementById('postList');
         const form = document.getElementById('postForm');
-        const formCard = document.getElementById('postFormCard');
+        const publishBtn = document.getElementById('openPublishBtn');
+        const postLoginHint = document.getElementById('postLoginHint');
         const input = document.getElementById('postContent');
         const fileInput = document.getElementById('postImage');
         const statusText = document.getElementById('postStatus');
         const counter = document.getElementById('charCounter');
-        const loginHint = document.getElementById('postLoginHint');
+        const countText = document.getElementById('postCount');
+        const pagination = document.getElementById('pagination');
+        const tabs = document.getElementById('boardTabs');
+
+        const PAGE_SIZE = 8;
+        let allPosts = [];
+        let nicknameMap = {};
+        let filter = 'all';
+        let page = 1;
 
         function escapeHtml(text) {
             return String(text == null ? '' : text)
@@ -30,24 +40,48 @@
             return '暂时无法加载帖子，请稍后再试。';
         }
 
-        function statusLabel(status) {
-            if (status === 'approved') return '<span class="tag">已发布</span>';
-            if (status === 'rejected') return '<span class="tag">已驳回</span>';
-            return '<span class="tag">待审核</span>';
+        function statusBadge(status) {
+            if (status === 'approved') return '<span class="thread-status approved">已发布</span>';
+            if (status === 'rejected') return '<span class="thread-status rejected">已驳回</span>';
+            return '<span class="thread-status pending">待审核</span>';
         }
 
-        function updateLoginState() {
-            const loggedIn = !!(token && username);
-            if (formCard) formCard.style.display = loggedIn ? '' : 'none';
-            if (loginHint) {
-                loginHint.textContent = loggedIn
-                    ? '发布后需管理员审核才会公开显示。'
-                    : '请登录后再发布帖子（浏览不需要登录）。';
-            }
+        function formatDate(value) {
+            if (!value) return '—';
+            try {
+                const d = new Date(value);
+                const now = new Date();
+                const diff = Math.floor((now - d) / 60000);
+                if (diff < 1) return '刚刚';
+                if (diff < 60) return diff + ' 分钟前';
+                if (diff < 1440) return Math.floor(diff / 60) + ' 小时前';
+                if (diff < 10080) return Math.floor(diff / 1440) + ' 天前';
+                return d.toLocaleDateString();
+            } catch (e) { return String(value); }
         }
 
-        function updateCounter() {
-            if (counter) counter.textContent = (input.value.length) + ' / 1000';
+        function displayName(email) {
+            if (!email) return '匿名';
+            return nicknameMap[email] ||
+                (email === username && window.SF3DisplayName ? window.SF3DisplayName.cached(username) : '') ||
+                email;
+        }
+
+        function filteredPosts() {
+            return allPosts.filter(function (post) {
+                if (filter === 'mine') return post.author_email === username;
+                if (filter === 'pending') return post.status === 'pending' &&
+                    (role === 'admin' || post.author_email === username);
+                if (filter === 'approved') return post.status === 'approved';
+                return post.status === 'approved' || post.author_email === username || role === 'admin';
+            });
+        }
+
+        function splitTitle(content) {
+            const firstLine = String(content || '').split('\n')[0].trim();
+            const title = firstLine.length > 60 ? firstLine.slice(0, 60) + '…' : firstLine;
+            const rest = String(content || '').slice(firstLine.length).trim();
+            return { title: title || '无标题', preview: rest || String(content || '').slice(0, 120) };
         }
 
         async function uploadImage(file) {
@@ -80,55 +114,83 @@
             try {
                 const requests = [
                     window.SupabaseDB.request('creative_posts', {
-                        query: '?select=id,author_email,content,image_url,status,created_at&order=created_at.desc'
+                        query: '?select=id,author_email,content,image_url,category,status,created_at&order=created_at.desc'
                     })
                 ];
                 requests.push(window.SF3DisplayName && window.SF3DisplayName.map
                     ? window.SF3DisplayName.map() : Promise.resolve({}));
                 const results = await Promise.all(requests);
-                render(results[0] || [], results[1] || {});
+                allPosts = results[0] || [];
+                nicknameMap = results[1] || {};
+                renderList();
             } catch (error) {
                 console.error('加载帖子失败:', error);
                 list.innerHTML = '<li class="error">' + escapeHtml(friendlyError(error)) + '</li>';
             }
         }
 
-        function render(rows, nicknameMap) {
+        function renderList() {
+            const rows = filteredPosts();
+            const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+            if (page > totalPages) page = totalPages;
+            const pageRows = rows.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+
+            countText.textContent = '共 ' + rows.length + ' 帖';
             list.innerHTML = '';
-            if (!rows.length) { list.innerHTML = '<li class="no-polls">暂无帖子</li>'; return; }
+            if (!pageRows.length) {
+                list.innerHTML = '<li class="thread-empty">暂无帖子</li>';
+            } else {
+                pageRows.forEach(function (post) { list.appendChild(buildThread(post)); });
+            }
+            renderPagination(totalPages);
+        }
 
-            rows.forEach(function (post) {
-                const canSee = post.status === 'approved' ||
-                    post.author_email === username || role === 'admin';
-                if (!canSee) return;
+        function buildThread(post) {
+            const author = displayName(post.author_email);
+            const parts = splitTitle(post.content);
+            const category = post.category || '创意';
+            const li = document.createElement('li');
+            li.className = 'thread-item';
 
-                const author = (nicknameMap && nicknameMap[post.author_email]) ||
-                    (post.author_email === username && window.SF3DisplayName
-                        ? window.SF3DisplayName.cached(username) : '') ||
-                    post.author_email;
-                const li = document.createElement('li');
-                li.className = 'poll-item creative-post';
-                const image = post.image_url
-                    ? '<div class="post-image"><img src="' + escapeHtml(post.image_url) + '" alt="帖子图片" loading="lazy"></div>'
-                    : '';
-                const actions = (role === 'admin' && post.status === 'pending')
-                    ? '<div class="post-actions">' +
-                      '<button type="button" data-action="approved" data-id="' + post.id + '">通过</button> ' +
-                      '<button type="button" data-action="rejected" data-id="' + post.id + '">驳回</button>' +
-                      '</div>'
-                    : '';
-                li.innerHTML = '<div class="poll-item-content">' +
-                    '<div class="post-head"><span class="post-avatar">' + escapeHtml(String(author || '?').charAt(0).toUpperCase()) + '</span>' +
-                    '<strong>' + escapeHtml(author) + '</strong> ' + statusLabel(post.status) + '</div>' +
-                    '<p class="post-text">' + escapeHtml(post.content) + '</p>' + image +
-                    '<div class="muted">' + escapeHtml(new Date(post.created_at).toLocaleString()) + '</div>' +
-                    actions + '</div>';
-                list.appendChild(li);
+            const image = post.image_url
+                ? '<div class="thread-thumb"><img src="' + escapeHtml(post.image_url) + '" alt="帖子图片" loading="lazy"></div>'
+                : '';
+            const actions = (role === 'admin' && post.status === 'pending')
+                ? '<div class="post-actions">' +
+                  '<button type="button" data-action="approved" data-id="' + post.id + '">通过</button> ' +
+                  '<button type="button" data-action="rejected" data-id="' + post.id + '">驳回</button>' +
+                  '</div>'
+                : '';
+
+            li.innerHTML =
+                '<div class="thread-avatar">' + escapeHtml(author.charAt(0).toUpperCase()) + '</div>' +
+                '<div class="thread-main">' +
+                    '<div class="thread-title-line">' +
+                        '<span class="thread-tag">' + escapeHtml(category) + '</span>' +
+                        '<button type="button" class="thread-title">' + escapeHtml(parts.title) + '</button>' +
+                        statusBadge(post.status) +
+                    '</div>' +
+                    '<div class="thread-meta">' + escapeHtml(author) + ' · ' + escapeHtml(formatDate(post.created_at)) + '</div>' +
+                    '<div class="thread-excerpt">' + escapeHtml(parts.preview) + '</div>' +
+                    '<div class="thread-full" style="display:none">' + escapeHtml(post.content) + '</div>' +
+                    image + actions +
+                '</div>' +
+                '<div class="thread-side">' +
+                    '<div><span>字数</span><strong>' + String(post.content || '').length + '</strong></div>' +
+                    '<div><span>状态</span><strong>' + (post.status === 'approved' ? '公开' : '审核中') + '</strong></div>' +
+                '</div>' +
+                '<div class="thread-author-avatar">' + escapeHtml(author.charAt(0).toUpperCase()) + '</div>';
+
+            const titleBtn = li.querySelector('.thread-title');
+            titleBtn.addEventListener('click', function () {
+                const full = li.querySelector('.thread-full');
+                const excerpt = li.querySelector('.thread-excerpt');
+                const open = full.style.display === 'none';
+                full.style.display = open ? '' : 'none';
+                excerpt.style.display = open ? 'none' : '';
             });
 
-            if (!list.children.length) list.innerHTML = '<li class="no-polls">暂无帖子</li>';
-
-            list.querySelectorAll('button[data-action]').forEach(function (button) {
+            li.querySelectorAll('button[data-action]').forEach(function (button) {
                 button.addEventListener('click', async function () {
                     try {
                         await window.SupabaseDB.request('creative_posts', {
@@ -143,19 +205,64 @@
                     }
                 });
             });
+            return li;
         }
 
-        if (input) input.addEventListener('input', updateCounter);
-        updateCounter();
-        updateLoginState();
+        function renderPagination(totalPages) {
+            pagination.innerHTML = '';
+            if (totalPages <= 1) return;
+            for (let i = 1; i <= totalPages; i++) {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = String(i);
+                if (i === page) btn.className = 'active';
+                btn.addEventListener('click', function () { page = i; renderList(); });
+                pagination.appendChild(btn);
+            }
+        }
+
+        if (tabs) {
+            tabs.querySelectorAll('button[data-filter]').forEach(function (button) {
+                button.addEventListener('click', function () {
+                    tabs.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+                    button.classList.add('active');
+                    filter = button.getAttribute('data-filter');
+                    page = 1;
+                    renderList();
+                });
+            });
+        }
+
+        if (publishBtn) {
+            publishBtn.addEventListener('click', function () {
+                if (!token || !username) {
+                    localStorage.setItem('targetPage', 'creative_plaza.html');
+                    if (modal) {
+                        modal.style.display = 'flex';
+                        modal.classList.add('active');
+                    }
+                    return;
+                }
+                const show = form.style.display === 'none';
+                form.style.display = show ? '' : 'none';
+                if (show) input.focus();
+            });
+        }
+
+        if (postLoginHint) {
+            postLoginHint.textContent = token && username
+                ? '点击右上角「发布主题」展开编辑框。'
+                : '浏览不需要登录，登录后可发布主题。';
+        }
+
+        if (input) input.addEventListener('input', function () {
+            counter.textContent = input.value.length + ' / 1000';
+        });
 
         if (form) {
             form.addEventListener('submit', async function (e) {
                 e.preventDefault();
-                if (!token || !username) {
-                    statusText.textContent = '请先登录';
-                    return;
-                }
+                if (!token || !username) return;
                 const content = input.value.trim();
                 if (!content) return;
                 if (content.length > 1000) {
@@ -163,27 +270,27 @@
                     return;
                 }
 
-                const submitBtn = form.querySelector('.submit-btn');
+                const submitBtn = form.querySelector('button[type="submit"]');
                 submitBtn.disabled = true;
                 statusText.textContent = '发布中…';
                 try {
-                    let imageUrl = null;
                     const file = fileInput && fileInput.files && fileInput.files[0];
-                    if (file) imageUrl = await uploadImage(file);
-
+                    const imageUrl = file ? await uploadImage(file) : null;
                     await window.SupabaseDB.request('creative_posts', {
                         method: 'POST',
                         body: {
                             author_email: username,
                             content: content,
+                            category: document.getElementById('postCategory').value,
                             image_url: imageUrl,
                             status: 'pending'
                         }
                     });
                     input.value = '';
                     if (fileInput) fileInput.value = '';
-                    updateCounter();
+                    counter.textContent = '0 / 1000';
                     statusText.textContent = '已提交，等待管理员审核';
+                    form.style.display = 'none';
                     await loadPosts();
                 } catch (error) {
                     statusText.textContent = '发布失败：' + error.message;

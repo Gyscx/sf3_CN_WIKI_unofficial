@@ -22,8 +22,9 @@ create table if not exists public.creative_posts (
   created_at timestamptz not null default now()
 );
 
--- 兼容早期建表时没有 image_url 的情况
+-- 兼容早期建表时缺少的字段
 alter table public.creative_posts add column if not exists image_url text;
+alter table public.creative_posts add column if not exists category text default '创意';
 
 grant select, insert, update, delete on public.creative_posts to authenticated;
 grant select on public.creative_posts to anon;

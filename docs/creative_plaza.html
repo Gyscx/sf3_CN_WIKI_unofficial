@@ -14,13 +14,13 @@
     <script src="./javascript/theme.js"></script>
 </head>
 
-<body class="theme-accent page-codex">
+<body class="theme-accent page-codex creative-page">
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
         <div class="login-box">
             <h2>请先登录</h2>
-            <p>登录后方可发布和查看创意广场帖子</p>
+            <p>登录后方可发布帖子</p>
             <div class="input-group">
                 <label for="loginUsername">邮箱</label>
                 <input type="email" id="loginUsername" placeholder="请输入邮箱">
@@ -52,21 +52,37 @@
         </div>
     </header>
 
-    <main class="container">
+    <main class="container creative-board">
         <nav class="breadcrumb">
             <a href="index.html">首页</a><span class="sep">›</span>
             创意广场
         </nav>
 
-        <h1>创意广场</h1>
-        <p class="muted">分享你的套装搭配、染色方案与创意。发帖后需管理员审核通过才会公开展示。</p>
+        <div class="board-tabs" id="boardTabs">
+            <button type="button" class="active" data-filter="all">全部帖子</button>
+            <button type="button" data-filter="mine">我的帖子</button>
+            <button type="button" data-filter="pending">待审核</button>
+            <button type="button" data-filter="approved">已发布</button>
+        </div>
 
-        <section class="form-card" id="postFormCard">
-            <h2>发布创意</h2>
+        <section class="board-card board-publish" id="postFormCard">
+            <div class="board-publish-head">
+                <h2>新帖</h2>
+                <button type="button" class="btn-green" id="openPublishBtn">✎ 发布主题…</button>
+            </div>
             <p class="muted" id="postLoginHint"></p>
-            <form id="postForm">
+            <form id="postForm" style="display:none">
                 <div class="input-group">
-                    <label for="postContent">发布内容</label>
+                    <label for="postCategory">主题分类</label>
+                    <select id="postCategory">
+                        <option value="套装搭配">套装搭配</option>
+                        <option value="染色方案">染色方案</option>
+                        <option value="武器外观">武器外观</option>
+                        <option value="其他创意">其他创意</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="postContent">帖子内容</label>
                     <textarea id="postContent" rows="5" maxlength="1000" placeholder="写下你的搭配思路或创意……（最多 1000 字）" required></textarea>
                     <div class="input-underline"></div>
                     <p class="muted" id="charCounter">0 / 1000</p>
@@ -75,16 +91,18 @@
                     <label for="postImage">附加图片（可选）</label>
                     <input type="file" id="postImage" accept="image/*">
                 </div>
-                <button type="submit" class="submit-btn">
-                    <span class="btn-text">发布帖子</span>
-                </button>
+                <button type="submit" class="btn-green">发布帖子</button>
                 <p class="muted" id="postStatus"></p>
             </form>
         </section>
 
-        <section style="margin-top: 32px;">
-            <h2>帖子列表</h2>
-            <ul id="postList" class="poll-list"></ul>
+        <section class="board-card board-list">
+            <div class="board-list-head">
+                <strong>帖子列表</strong>
+                <span class="muted" id="postCount"></span>
+            </div>
+            <ul id="postList" class="thread-list"></ul>
+            <div id="pagination" class="pagination"></div>
         </section>
     </main>
 

@@ -61,12 +61,19 @@
         <h1>创意广场</h1>
         <p class="muted">分享你的套装搭配、染色方案与创意。发帖后需管理员审核通过才会公开展示。</p>
 
-        <section class="form-card">
+        <section class="form-card" id="postFormCard">
+            <h2>发布创意</h2>
+            <p class="muted" id="postLoginHint"></p>
             <form id="postForm">
                 <div class="input-group">
                     <label for="postContent">发布内容</label>
-                    <textarea id="postContent" rows="4" placeholder="写下你的搭配思路或创意……" required></textarea>
+                    <textarea id="postContent" rows="5" maxlength="1000" placeholder="写下你的搭配思路或创意……（最多 1000 字）" required></textarea>
                     <div class="input-underline"></div>
+                    <p class="muted" id="charCounter">0 / 1000</p>
+                </div>
+                <div class="input-group">
+                    <label for="postImage">附加图片（可选）</label>
+                    <input type="file" id="postImage" accept="image/*">
                 </div>
                 <button type="submit" class="submit-btn">
                     <span class="btn-text">发布帖子</span>

@@ -60,6 +60,20 @@
             const name = document.createElement('div');
             name.className = 'avatar-menu-name';
             name.textContent = username;
+            menu.appendChild(name);
+
+            function addItem(label, href, className) {
+                const link = document.createElement('a');
+                link.className = 'avatar-menu-item' + (className ? ' ' + className : '');
+                link.href = new URL(href, rootUrl).href;
+                link.textContent = label;
+                menu.appendChild(link);
+            }
+
+            addItem('账户设置', 'account.html');
+            if (localStorage.getItem('role') === 'admin') {
+                addItem('管理员审核', 'admin_review.html');
+            }
 
             const logout = document.createElement('button');
             logout.type = 'button';
@@ -70,8 +84,6 @@
                     signOut();
                 }
             });
-
-            menu.appendChild(name);
             menu.appendChild(logout);
             wrap.appendChild(trigger);
             wrap.appendChild(menu);

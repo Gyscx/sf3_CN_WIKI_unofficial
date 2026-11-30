@@ -1990,6 +1990,19 @@ footer {
     word-break: break-all;
 }
 
+.avatar-menu-item {
+    display: block;
+    padding: 8px 10px;
+    color: var(--text);
+    font-size: 13px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.avatar-menu-item:hover {
+    background: var(--accent-soft);
+}
+
 .avatar-logout {
     display: block;
     width: 100%;
@@ -2305,4 +2318,52 @@ footer {
 
 .post-actions button:hover {
     border-color: var(--accent);
+}
+
+/* 创意广场帖子卡片 */
+.creative-post {
+    padding: 16px 0;
+}
+
+.post-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.post-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.post-text {
+    white-space: pre-wrap;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.post-image {
+    margin: 10px 0;
+}
+
+.post-image img {
+    display: block;
+    max-width: 100%;
+    max-height: 420px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    object-fit: contain;
+}
+
+.info-grid p {
+    line-height: 1.9;
 }

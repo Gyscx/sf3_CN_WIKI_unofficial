@@ -98,7 +98,7 @@
                 renderPosts(myPosts || []);
 
                 const myVotes = await dbGet('votes',
-                    '?select=poll_id,option_id,voted_at&username=eq.' + encodeURIComponent(email));
+                    '?select=poll_id,option_id,created_at&username=eq.' + encodeURIComponent(email));
                 const polls = await dbGet('polls', '?select=id,title');
                 renderVotes(myVotes || [], polls || []);
             } catch (error) {
@@ -131,7 +131,7 @@
                 li.className = 'poll-item';
                 li.innerHTML = '<div class="poll-item-content"><strong>' +
                     escapeHtml(titles[v.poll_id] || ('投票 #' + v.poll_id)) + '</strong>' +
-                    '<div class="muted">' + escapeHtml(formatDate(v.voted_at)) + '</div></div>';
+                    '<div class="muted">' + escapeHtml(formatDate(v.created_at || v.voted_at)) + '</div></div>';
                 votes.appendChild(li);
             });
         }

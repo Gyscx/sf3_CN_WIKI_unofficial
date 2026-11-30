@@ -30,6 +30,14 @@
                 .replace(/"/g, '&quot;').replace(/'/g, '&#039;');
         }
 
+        function friendlyError(error) {
+            const message = String((error && error.message) || error || '');
+            if (/does not exist|relation/i.test(message)) return '数据尚未初始化，请管理员先执行数据库配置 SQL。';
+            if (/permission denied|row-level security|policy/i.test(message)) return '权限不足，请检查 Supabase 策略或退出后重新登录。';
+            if (/jwt|invalid|expired|unauthorized/i.test(message)) return '登录状态已失效，请退出后重新登录。';
+            return '暂时无法加载账户信息，请稍后再试。';
+        }
+
         function formatDate(value) {
             if (!value) return '—';
             try { return new Date(value).toLocaleString(); } catch (e) { return String(value); }
@@ -94,7 +102,8 @@
                 const polls = await dbGet('polls', '?select=id,title');
                 renderVotes(myVotes || [], polls || []);
             } catch (error) {
-                info.innerHTML = '<p class="error">加载失败：' + escapeHtml(error.message) + '</p>';
+                console.error('加载账户信息失败:', error);
+                info.innerHTML = '<p class="error">' + escapeHtml(friendlyError(error)) + '</p>';
             }
         }
 

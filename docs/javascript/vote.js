@@ -205,8 +205,17 @@ async function loadPolls() {
     } catch (error) {
         console.error("加载投票列表失败:", error);
         document.getElementById("pollList").innerHTML =
-            '<li class="error">加载失败: ' + error.message + '</li>';
+            '<li class="error">' + escapeHtml(friendlyError(error)) + '</li>';
     }
+}
+
+// 把技术错误转换成友好提示
+function friendlyError(error) {
+    const message = String((error && error.message) || error || '');
+    if (/does not exist|relation/i.test(message)) return '数据尚未初始化，请先执行数据库配置 SQL。';
+    if (/permission denied|row-level security|policy/i.test(message)) return '权限不足，请检查 Supabase 策略或退出后重新登录。';
+    if (/jwt|invalid|expired|unauthorized/i.test(message)) return '登录状态已失效，请退出后重新登录。';
+    return '暂时无法加载，请稍后再试。';
 }
 
 // 工具函数：转义HTML特殊字符
@@ -348,7 +357,7 @@ async function showPoll(id) {
     } catch (error) {
         console.error("加载投票详情失败:", error);
         document.getElementById("pollDetail").innerHTML =
-            '<div class="error">加载失败: ' + error.message + '</div>';
+            '<div class="error">' + escapeHtml(friendlyError(error)) + '</div>';
     }
 }
 

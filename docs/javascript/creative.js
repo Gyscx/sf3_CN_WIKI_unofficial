@@ -22,6 +22,14 @@
                 .replace(/"/g, '&quot;').replace(/'/g, '&#039;');
         }
 
+        function friendlyError(error) {
+            const message = String((error && error.message) || error || '');
+            if (/does not exist|relation/i.test(message)) return '数据尚未初始化，请管理员先执行数据库配置 SQL。';
+            if (/permission denied|row-level security|policy/i.test(message)) return '权限不足，请检查 Supabase 策略或退出后重新登录。';
+            if (/jwt|invalid|expired|unauthorized/i.test(message)) return '登录状态已失效，请退出后重新登录。';
+            return '暂时无法加载帖子，请稍后再试。';
+        }
+
         function statusLabel(status) {
             if (status === 'approved') return '<span class="tag">已发布</span>';
             if (status === 'rejected') return '<span class="tag">已驳回</span>';
@@ -75,7 +83,8 @@
                 });
                 render(rows || []);
             } catch (error) {
-                list.innerHTML = '<li class="error">加载失败：' + escapeHtml(error.message) + '</li>';
+                console.error('加载帖子失败:', error);
+                list.innerHTML = '<li class="error">' + escapeHtml(friendlyError(error)) + '</li>';
             }
         }
 

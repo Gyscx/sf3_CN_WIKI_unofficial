@@ -78,17 +78,22 @@
                 return;
             }
             try {
-                const rows = await window.SupabaseDB.request('creative_posts', {
-                    query: '?select=id,author_email,content,image_url,status,created_at&order=created_at.desc'
-                });
-                render(rows || []);
+                const requests = [
+                    window.SupabaseDB.request('creative_posts', {
+                        query: '?select=id,author_email,content,image_url,status,created_at&order=created_at.desc'
+                    })
+                ];
+                requests.push(window.SF3DisplayName && window.SF3DisplayName.map
+                    ? window.SF3DisplayName.map() : Promise.resolve({}));
+                const results = await Promise.all(requests);
+                render(results[0] || [], results[1] || {});
             } catch (error) {
                 console.error('加载帖子失败:', error);
                 list.innerHTML = '<li class="error">' + escapeHtml(friendlyError(error)) + '</li>';
             }
         }
 
-        function render(rows) {
+        function render(rows, nicknameMap) {
             list.innerHTML = '';
             if (!rows.length) { list.innerHTML = '<li class="no-polls">暂无帖子</li>'; return; }
 
@@ -97,6 +102,10 @@
                     post.author_email === username || role === 'admin';
                 if (!canSee) return;
 
+                const author = (nicknameMap && nicknameMap[post.author_email]) ||
+                    (post.author_email === username && window.SF3DisplayName
+                        ? window.SF3DisplayName.cached(username) : '') ||
+                    post.author_email;
                 const li = document.createElement('li');
                 li.className = 'poll-item creative-post';
                 const image = post.image_url
@@ -109,8 +118,8 @@
                       '</div>'
                     : '';
                 li.innerHTML = '<div class="poll-item-content">' +
-                    '<div class="post-head"><span class="post-avatar">' + escapeHtml(String(post.author_email || '?').charAt(0).toUpperCase()) + '</span>' +
-                    '<strong>' + escapeHtml(post.author_email) + '</strong> ' + statusLabel(post.status) + '</div>' +
+                    '<div class="post-head"><span class="post-avatar">' + escapeHtml(String(author || '?').charAt(0).toUpperCase()) + '</span>' +
+                    '<strong>' + escapeHtml(author) + '</strong> ' + statusLabel(post.status) + '</div>' +
                     '<p class="post-text">' + escapeHtml(post.content) + '</p>' + image +
                     '<div class="muted">' + escapeHtml(new Date(post.created_at).toLocaleString()) + '</div>' +
                     actions + '</div>';

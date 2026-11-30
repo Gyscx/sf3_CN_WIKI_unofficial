@@ -13,6 +13,74 @@
     const rootUrl = new URL(scriptEl ? '../' : './', scriptUrl);
     const loginUrl = new URL('login.html', rootUrl).href;
 
+    // 昵称缓存：按邮箱区分，避免不同账户串用
+    const NICK_KEY = 'sf3_nickname';
+    const NICK_EMAIL_KEY = 'sf3_nickname_email';
+
+    function cachedNickname(email) {
+        return localStorage.getItem(NICK_EMAIL_KEY) === email
+            ? (localStorage.getItem(NICK_KEY) || '')
+            : '';
+    }
+
+    function supabaseBase() {
+        const url = String(window.SUPABASE_URL || '');
+        const key = String(window.SUPABASE_ANON_KEY || '');
+        if (!url || !key || url.indexOf('YOUR_PROJECT_ID') !== -1 ||
+            key.indexOf('YOUR_PUBLISHABLE_KEY') !== -1) return null;
+        return { url: url.replace(/\/+$/, ''), key: key };
+    }
+
+    async function fetchNickname(email) {
+        const cfg = supabaseBase();
+        if (!cfg || !email) return '';
+        try {
+            const res = await fetch(cfg.url + '/rest/v1/profiles?select=nickname&email=eq.' +
+                encodeURIComponent(email), {
+                headers: {
+                    'apikey': cfg.key,
+                    'Authorization': 'Bearer ' + (localStorage.getItem('token') || cfg.key)
+                }
+            });
+            if (!res.ok) return '';
+            const rows = await res.json();
+            const nickname = rows.length ? (rows[0].nickname || '') : '';
+            if (nickname) {
+                localStorage.setItem(NICK_KEY, nickname);
+                localStorage.setItem(NICK_EMAIL_KEY, email);
+            }
+            return nickname;
+        } catch (e) {
+            return '';
+        }
+    }
+
+    async function fetchNicknameMap() {
+        const cfg = supabaseBase();
+        const map = {};
+        if (!cfg) return map;
+        try {
+            const res = await fetch(cfg.url + '/rest/v1/profiles?select=email,nickname', {
+                headers: {
+                    'apikey': cfg.key,
+                    'Authorization': 'Bearer ' + (localStorage.getItem('token') || cfg.key)
+                }
+            });
+            if (!res.ok) return map;
+            const rows = await res.json();
+            rows.forEach(function (row) {
+                if (row.email && row.nickname) map[row.email] = row.nickname;
+            });
+        } catch (e) { /* 忽略 */ }
+        return map;
+    }
+
+    window.SF3DisplayName = {
+        cached: cachedNickname,
+        load: fetchNickname,
+        map: fetchNicknameMap
+    };
+
     function refresh() {
         const token = localStorage.getItem('token');
         const username = localStorage.getItem('username');
@@ -40,6 +108,7 @@
         container.classList.toggle('is-logged-in', !!(token && username));
 
         if (token && username) {
+            const displayName = cachedNickname(username) || username;
             const wrap = document.createElement('div');
             wrap.className = 'avatar-wrap';
 
@@ -51,7 +120,7 @@
 
             const avatar = document.createElement('span');
             avatar.className = 'avatar';
-            avatar.textContent = username.trim().charAt(0).toUpperCase();
+            avatar.textContent = displayName.trim().charAt(0).toUpperCase();
             trigger.appendChild(avatar);
 
             const menu = document.createElement('div');
@@ -59,8 +128,14 @@
 
             const name = document.createElement('div');
             name.className = 'avatar-menu-name';
-            name.textContent = username;
+            name.textContent = displayName;
             menu.appendChild(name);
+
+            fetchNickname(username).then(function (nickname) {
+                if (!nickname || localStorage.getItem('username') !== username) return;
+                name.textContent = nickname;
+                avatar.textContent = nickname.trim().charAt(0).toUpperCase();
+            });
 
             function addItem(label, href, className) {
                 const link = document.createElement('a');

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>暗影一家 | Shadow Fight 3 中文 Wiki</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
+    <script src="../javascript/header-avatar.js"></script>
+</head>
+
+<body class="theme-accent page-story">
+
+    <!-- 登录模态框 -->
+    <div id="loginModal" class="login-modal" style="display: none;">
+        <div class="login-box">
+            <h2>请先登录</h2>
+            <p>您需要登录才能访问此页面</p>
+            <div class="input-group">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
+            </div>
+            <div class="input-group">
+                <label for="loginPassword">密码</label>
+                <input type="password" id="loginPassword" placeholder="请输入密码">
+            </div>
+            <div class="login-buttons">
+                <button id="performLogin" class="login-btn">登录</button>
+                <button id="goToRegister" class="register-btn">注册账号</button>
+            </div>
+        </div>
+    </div>
+    <header class="top">
+        <div class="logo"><img src="../images/Logo.png" alt="暗影格斗3" height="50"> </div>
+        <nav>
+            <a href="../index.html">首页</a>
+            <a href="../factions.html">派系</a>
+            <a href="../guides.html">攻略</a>
+            <a href="../codex.html">图鉴</a>
+            <a href="../story.html">剧情</a>
+            <a href="../login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
+        </nav>
+        <div class="user-info" id="userInfo" style="display: none;">
+            欢迎， <span id="usernameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn">退出登录</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumb">
+            <a href="../index.html">首页</a><span class="sep">›</span>
+            <a href="../story.html">剧情</a><span class="sep">›</span>
+            暗影一家
+        </nav>
+
+        <section class="hero">
+            <h1>暗影一家</h1>
+            <p>整理自 B站 光子羽化《暗影格斗剧情和人物解析》：瘟疫之夜、陌生人与英雄的立场、时间线与辈分矛盾。含剧情剧透与推测。</p>
+        </section>
+
+        <section>
+            <h2>瘟疫之夜：悲剧与传说之始</h2>
+            <p>暗影来到北方荒地，发现暗影瘟疫肆虐，帮助当地人抵御灾害，成为英雄。部分北境人开始崇拜他的新思想，北境爆发内战，以新思想为主的一方（现军团）获胜；暗影的戒律与目标成为军团中心思想——清除世上所有暗影能量。</p>
+            <p>时间点为军团建国十年内，马库斯与莫伊拉都还是小孩，暗影后裔与他们几乎同龄。暗影喜得贵子却发现儿子身体异常，打算处理。终章山猫指出梅为了暗影放弃了自己的恶魔力量，梅不可能是普通人。后裔出于自保本能召唤了成群的野兽，而暗影把他当作常规暗影野兽对待——这是悲剧的起点。
+            </p>
+        </section>
+
+        <section>
+            <h2>开始与终结：暗影后裔、陌生人与克隆</h2>
+
+            <h3>暗影世界的转移与陌生人的诞生</h3>
+            <p>暗影世界从自己的土质世界蔓延到虚空与其他世界，残破后转移到梅身上，再转到后裔身上。后裔注定成为世上最强的人，却还没长大就被暗影杀死。他选择对抗命运，不惜穿越时间线改变结局，却在世人眼中被视为不存在——原神从此成为陌生人。陌生人最在乎的人始终是母亲，但他是否得到亡母帮助仍属推测。
+            </p>
+
+            <h3>解放者、手稿与收藏家</h3>
+            <p>虚空补丁「解放者」几乎动摇了既有铺垫：他是远古与英迪格的导师，制作的心灵感应手稿记录了十二能量，同时创造了古人与收藏家两大敌对势力。若陌生人更早掌握手稿，他完全可以先行成为收藏家，但他放弃了支配世界，只想要一个完整的人生与家庭。暗影后裔的死亡是一切的开始，重生则是时间线的收束。
+            </p>
+
+            <h3>克隆计划与绝望</h3>
+            <p>陌生人拥有数以万计的克隆，在依图层面前所有克隆注定失败，世界毁灭轮番上演。重塑世界后，瘟疫之夜没有发生，但克隆记忆突然全部恢复，无法承受海量记忆的他在崩溃中杀死了暗影。得知世界仍将毁灭后，他陷入自我毁灭边缘，选择先行毁掉世界作为对既定命运的反抗。他伪装期间一直保护玩家，也尊重玩家的个人选择。
+            </p>
+        </section>
+
+        <section>
+            <h2>琼的年龄：时间线与辈分矛盾</h2>
+            <p>2023 年「王朝之魂」提到收藏家仍在位时琼已出生；2019
+                年通行证补充中最后一个暗夜勇士出现在三十年前，当时马库斯也在场，而瘟疫之夜时马库斯还是小孩。这说明暗影在军团停留期间培养了一批只听命于自己的暗夜勇士，并通过王子认识收藏家九海神君，把暗影球交给王朝研究。
+            </p>
+            <p>年龄推算：琼在三十多年前已诞生；第二章项楚十七岁、第六章二十七岁；君主若三十岁继位，主线第一章约六十岁、第六章约七十岁。真正的矛盾在于：暗影后裔死于瘟疫之夜、甚至早于琼出生，论辈分足以当琼的父辈；但玩家操控的是陌生人替换军团边缘人产生的克隆，被设定为琼的平辈朋友。谁才是真正的暗影后裔——是暗影的儿子，还是拯救世界的英雄？
+            </p>
+        </section>
+
+        <section>
+            <h2>宿命的悲与痛：历史重要指数</h2>
+            <p>暗影后裔是瘟疫之夜的变量：他有暗影作为武学强者的血脉与母亲传授的匠人技艺，死后为改变命运开始挑战世界运行逻辑，涉及历史重要指数与心灵感应手稿。所有拥有灵魂的生命死后意识回到虚空的静之迷宫，不朽灵魂是其存在依据；不同时间线的人连接同一个不朽灵魂，作为可能性存在。
+            </p>
+            <p>瘟疫之夜在玩家的历史重要指数超越暗影之前，于每个时间线都是必然事件——因为执行者暗影是当时人界指数天花板。指数的原理与本性有关：足够坚强、越极端的行为累积越显著，例如战斗与杀戮。二代主线某种意义上就是暗影重拾过去指数、再度登顶人界最强的过程；恢复身体后的影子暗影又出现两种人生，让人界无人能及。
+            </p>
+        </section>
+
+        <section>
+            <h2>绝望与希望：陌生人与英雄</h2>
+
+            <h3>两种立场</h3>
+            <p>陌生人的立场是夺回自己的人生：重置世界后指数超越暗影，但人界因他复活变得脆弱，结局仍是毁灭。英雄的立场则从暗影小队营地醒来，为寻找身世与琼同行，与三大派系二把手成为朋友；发现身世后为保护同伴对决暗影，战胜后却得知「真正的暗影后裔是我，你的使命已经结束了」，陷入迷茫。
+            </p>
+
+            <h3>克隆、指数与古人的选择</h3>
+            <p>所有暗影后裔克隆都源于陌生人的替换，指数过低导致他的善行不被人记住；英雄作为替换活人诞生的克隆，指数可稳定增长。远古以此召回英雄，宣称他才是真正的暗影后裔，顶替走火入魔的陌生人成为新古人。但陌生人的崩溃源于暗影的偏执、母亲无声的爱与远古的落井下石；古人分裂他、引导两人敌对，只为满足自身的精神正义。英雄因曾拥有过一切而选择拯救一切，陌生人因失去一切而不计代价夺回一切。
+            </p>
+        </section>
+
+        <section>
+            <h2>暗影一家：关系与罪行</h2>
+
+            <h3>核心人物关系</h3>
+            <p>暗影在古人支持下重创暗影世界后立志赎罪，成为清除暗影能量的武术宗师。梅是英雄夫人、军团胜者、先锋创始人之一、暗影世界化身，绰号「暗影主母」；暗三开始解释正义人格并未消失，而是影响她情绪的无名狂怒。暗影后裔是暗影世界的意识加上英雄的血肉之躯——暗影世界甚至在其诞生前就占据了孩子的思想。
+            </p>
+
+            <h3>瘟疫之夜与暗影的逻辑</h3>
+            <p>暗影接受不了孩子持有暗影能量，误杀梅后分尸孩子，只为拽出作为身体一部分的暗影头脑，封印成暗影球。梅知道孩子的本质却未坦白，付出代价。复活妻子无望后，暗影抢走先锋的暗影粒子加速器、满世界搜捕后裔，先锋、军团、王朝相继遭殃；他嘴上说重塑新世界，实则想拉所有人给妻子陪葬。梅在几十年里身为虚空知识核心却无动于衷，也让暗影在仇恨中越来越极端。
+            </p>
+
+            <h3>陌生人与玩家</h3>
+            <p>陌生人死了，但玩家不是陌生人——玩家没有那些童年记忆、分离痛苦与被打死的经历。陌生人的动机是拿回本该属于的一切；玩家在第七章只是他复活的工具。作者最后的质问是：暗影杀害后裔时无人指责，陌生人复活世界导致崩溃却要背负恶名，原因只是「主角是你」。
+            </p>
+        </section>
+
+        <section>
+            <h2>相关解析</h2>
+            <p><a href="story_shadow_hero.html">暗影与英雄之路</a> · <a href="story_demons_void.html">恶魔、虚空与十二能量</a> · <a
+                    href="../story.html">返回剧情索引</a></p>
+        </section>
+    </main>
+
+    <footer>
+        本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
+    </footer>
+    <script src="../javascript/profile.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>神话与派系历史 | Shadow Fight 3 中文 Wiki</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
+    <script src="../javascript/header-avatar.js"></script>
+</head>
+
+<body class="theme-accent page-story">
+
+    <!-- 登录模态框 -->
+    <div id="loginModal" class="login-modal" style="display: none;">
+        <div class="login-box">
+            <h2>请先登录</h2>
+            <p>您需要登录才能访问此页面</p>
+            <div class="input-group">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
+            </div>
+            <div class="input-group">
+                <label for="loginPassword">密码</label>
+                <input type="password" id="loginPassword" placeholder="请输入密码">
+            </div>
+            <div class="login-buttons">
+                <button id="performLogin" class="login-btn">登录</button>
+                <button id="goToRegister" class="register-btn">注册账号</button>
+            </div>
+        </div>
+    </div>
+    <header class="top">
+        <div class="logo"><img src="../images/Logo.png" alt="暗影格斗3" height="50"> </div>
+        <nav>
+            <a href="../index.html">首页</a>
+            <a href="../factions.html">派系</a>
+            <a href="../guides.html">攻略</a>
+            <a href="../codex.html">图鉴</a>
+            <a href="../story.html">剧情</a>
+            <a href="../login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
+        </nav>
+        <div class="user-info" id="userInfo" style="display: none;">
+            欢迎， <span id="usernameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn">退出登录</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumb">
+            <a href="../index.html">首页</a><span class="sep">›</span>
+            <a href="../story.html">剧情</a><span class="sep">›</span>
+            神话与派系历史
+        </nav>
+
+        <section class="hero">
+            <h1>神话与派系历史</h1>
+            <p>整理自 B站 光子羽化《暗影格斗剧情和人物解析》：王朝守护神猴王与杨戬，以及三大派系的历史索引。含剧情剧透。</p>
+        </section>
+
+        <section>
+            <h2>王朝守护神：猴王、杨戬与莲花王朝</h2>
+
+            <h3>猴王的第一个活动</h3>
+            <p>猴王的活动是暗影格斗三的第一个活动，也是第一套独特物品。古代莲花部落因平和的生存方式总受崇尚动物图腾的部落攻击，受够之后请求猴王协助。</p>
+
+            <h3>八项试炼</h3>
+            <p>试炼中有些带有致敬与彩蛋性质：时间商人（延长寿命，致敬猴王闯地府）、不朽勇士（证实坚韧与勇气）、暗夜术士（折磨猴子的酋长）、伟大护林员（给北境炎斗魂参与感）、美貌劫掠者（致敬美猴王称号）；第二个「诸神治疗师」其实是二郎神杨戬的马甲，第三个「嗜杀日月之人」可确认是哮天犬。最终试炼是斗笑魇女巫，但莲花部落因战争与试炼耐心耗尽，无法接受失败的莲花王子以决斗击败了魇女巫。
+            </p>
+
+            <h3>女巫的教导与王朝的蜕变</h3>
+            <p>女巫告诉他们必须学会释放压力，这也是猴王想教的：重新掌握舞蹈与歌谣的力量，在艰难环境中也不要忘记苦中作乐。莲花王朝用十年改变自己，猴王接受请求、帮助击败其他部落，一统中原；十二部落与莲花部落放下偏见走向共和，被视为未来虚空战争的最好预演。新王朝建立每年祭祀猴王的传统，猴王也会亲自到场与百姓共享节庆。
+            </p>
+
+            <h3>杨戬与猴王的恩怨</h3>
+            <p>杨戬被描述为王朝的秘密守护者，他用「遗忘之墓」让世人忘记自己。他与猴王处事方式不合，结怨千年。作者由此提出疑问：难道王朝已成立千年？鼠冠军在千年之前就在使用暗影能量？如果暗影能量是暗影开门带来的，这些时间线该如何自洽？
+            </p>
+        </section>
+
+        <section>
+            <h2>三大派系历史索引</h2>
+            <p>以下三篇完整内容已整理在派系页面，本页只做索引：</p>
+            <ul>
+                <li><a href="../faction/faction_herald.html">先锋历史</a>：先锋并非独立国家，而是军事组织；真博洛与陌生人、虚空之室、伊图的上位与黑暗实验。</li>
+                <li><a href="../faction/faction_dynasty.html">王朝历史</a>：十三部落与猴王、繁荣的王朝、暗影球三支箭、与军团停战、暗影浩劫与九海圣君。</li>
+                <li><a href="../faction/faction_legion.html">军团历史</a>：北方部落分裂、瘟疫之夜、马库斯的崛起、与先锋的战争与萨奇、信念典范。</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>相关解析</h2>
+            <p><a href="story_shadow_hero.html">暗影与英雄之路</a> · <a href="story_shadow_family.html">暗影一家</a> · <a
+                    href="story_demons_void.html">恶魔、虚空与十二能量</a> · <a href="../story.html">返回剧情索引</a></p>
+        </section>
+    </main>
+
+    <footer>
+        本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
+    </footer>
+    <script src="../javascript/profile.js"></script>
+</body>
+
+</html>

@@ -18,11 +18,15 @@
         }
 
         const url = base + '/rest/v1/' + path + (options.query || '');
+        // 登录后使用用户的 access token，让 RLS 能识别 auth.uid()
+        const sessionToken = localStorage.getItem('token');
+        const bearer = (sessionToken && sessionToken.indexOf('local_token_') !== 0 &&
+            sessionToken.indexOf('mock_token_') !== 0) ? sessionToken : key;
         const res = await fetch(url, {
             method: options.method || 'GET',
             headers: {
                 'apikey': key,
-                'Authorization': 'Bearer ' + key,
+                'Authorization': 'Bearer ' + bearer,
                 'Content-Type': 'application/json',
                 'Prefer': options.prefer || 'return=representation'
             },

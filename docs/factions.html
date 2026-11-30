@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/local-auth.js"></script>
+    <script src="./javascript/logo-home.js"></script>
+    <script src="./javascript/theme.js"></script>
     <script src="./javascript/header-avatar.js"></script>
 </head>
 
-<body class="theme-accent"><!-- 可选：派系主题 -->
+<body class="theme-accent page-factions">
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
         <div class="login-box">
@@ -18,8 +20,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -63,24 +65,44 @@
 
         <!-- 页面内容从这里开始 -->
         <h1>派系</h1>
+        <p class="muted">三大派系各有其历史脉络与战斗哲学：军团以纪律与奉献立身，王朝以繁荣与连击见长，先锋则以暗影机制与激进实验闻名。</p>
+
         <div>
             <img src="./images/Legion.png" alt="军团" class="responsive-img2"><img src="./images/Dynasty.png" alt="王朝"
                 class="responsive-img2"><img src="./images/Heralds.png" alt="先锋" class="responsive-img2">
         </div>
-        <div class="grid">
-            <a class="card" href="./faction/faction_legion.html">
-                <h3>军团</h3>
-                <p>纪律 · 防守反击</p>
-            </a>
-            <a class="card" href="./faction/faction_dynasty.html">
-                <h3>王朝</h3>
-                <p>高速 · 连击压制</p>
-            </a>
-            <a class="card" href="./faction/faction_herald.html">
-                <h3>先锋</h3>
-                <p>机制 · 高风险爆发</p>
-            </a>
-        </div>
+
+        <section>
+            <h2>三派系速览</h2>
+            <div class="grid">
+                <a class="card" href="./faction/faction_legion.html">
+                    <h3>军团 Legion</h3>
+                    <p><strong>纪律 · 防守反击</strong></p>
+                    <p>北方部落的后裔，瘟疫之夜后重建秩序；马库斯与萨奇是信念的典范。</p>
+                </a>
+                <a class="card" href="./faction/faction_dynasty.html">
+                    <h3>王朝 Dynasty</h3>
+                    <p><strong>高速 · 连击压制</strong></p>
+                    <p>十三部落统一中原，武馆与联赛兴盛；暗影球三支箭由此而生。</p>
+                </a>
+                <a class="card" href="./faction/faction_herald.html">
+                    <h3>先锋 Heralds</h3>
+                    <p><strong>机制 · 高风险爆发</strong></p>
+                    <p>并非独立国家，而是依托王朝的军事组织；真博洛与伊图留下最深的印记。</p>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>派系关系与历史脉络</h2>
+            <ul>
+                <li><strong>王朝与军团</strong>：长期对峙后在边境签署停战协定，但主战派将领曾以卑劣手段试图重燃战火，被公主阻止。</li>
+                <li><strong>先锋与王朝</strong>：先锋并非独立国家，而是军事组织；除伊图掌权时期外，它从未真正脱离王朝掌控，首批大师也多出自王朝精锐。</li>
+                <li><strong>先锋与军团</strong>：因对能量的激进使用方式，先锋成为军团的头号大敌，双方冲突不断。</li>
+                <li><strong>共同的浩劫</strong>：暗影从时空旅行回归后，先锋、军团与王朝先后步入浩劫，大量平民被迫走进被污染的暗影荒原。</li>
+            </ul>
+            <p class="muted">历史内容整理自 B站 光子羽化《暗影格斗剧情和人物解析》，含剧情剧透。</p>
+        </section>
     </main>
 
     <footer>

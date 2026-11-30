@@ -7,6 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/local-auth.js"></script>
+    <script src="./javascript/logo-home.js"></script>
+    <script src="./javascript/theme.js"></script>
 </head>
 
 <body class="theme-accent page-register">
@@ -25,13 +27,13 @@
         <div class="form-container">
             <div class="form-header">
                 <h1>加入暗影世界</h1>
-                <p class="muted">使用账户名和密码创建您的Wiki账户，无需邮箱验证</p>
+                <p class="muted">使用邮箱和密码创建您的Wiki账户</p>
             </div>
 
             <form class="register-form" id="registerForm">
                 <div class="input-group">
-                    <label for="username">账户名</label>
-                    <input type="text" id="username" placeholder="输入您的账户名" required>
+                    <label for="username">邮箱</label>
+                    <input type="email" id="username" placeholder="输入您的邮箱" required>
                     <div class="input-underline"></div>
                 </div>
 
@@ -49,7 +51,7 @@
 
             <div class="form-footer">
                 <p>已有账户？<a href="login.html">立即登录</a></p>
-                <p class="muted">账户信息仅保存在当前浏览器中</p>
+                <p class="muted">未配置 Supabase 时，账户信息仅保存在当前浏览器中</p>
             </div>
         </div>
     </main>

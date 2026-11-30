@@ -17,16 +17,22 @@ document.getElementById('registerForm').addEventListener('submit', async functio
     btnText.textContent = '注册中...';
 
     try {
-        const result = window.SF3Auth.register(username, password);
+        const result = await window.SF3Auth.register(username, password);
 
         if (!result.ok) {
+            if (result.needsConfirmation) {
+                btnText.textContent = '请查收邮件';
+                alert(result.error);
+                submitBtn.classList.remove('loading');
+                return;
+            }
             throw new Error(result.error || '注册失败');
         }
 
         // 注册成功
         btnText.textContent = '注册成功！';
         setTimeout(() => {
-            alert('注册成功，请使用账户名和密码登录（账户信息保存在当前浏览器）');
+            alert('注册成功，请使用邮箱和密码登录');
             location.href = 'login.html';
         }, 1000);
 

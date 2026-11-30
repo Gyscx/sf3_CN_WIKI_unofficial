@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>军团 · 传奇 | Shadow Fight 3 中文 Wiki</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
+    <script src="../javascript/header-avatar.js"></script>
+</head>
+
+<body class="page-codex">
+    <!-- 登录模态框 -->
+    <div id="loginModal" class="login-modal" style="display: none;">
+        <div class="login-box">
+            <h2>请先登录</h2>
+            <p>您需要登录才能访问此页面</p>
+
+            <div class="input-group">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
+            </div>
+
+            <div class="input-group">
+                <label for="loginPassword">密码</label>
+                <input type="password" id="loginPassword" placeholder="请输入密码">
+            </div>
+
+            <div class="login-buttons">
+                <button id="performLogin" class="login-btn">登录</button>
+                <button id="goToRegister" class="register-btn">注册账号</button>
+            </div>
+        </div>
+    </div>
+    <header class="top">
+        <div class="logo"><img src="../images/Logo.png" alt="暗影格斗3" height="50"> </div>
+        <nav>
+            <a href="../index.html">首页</a>
+            <a href="../factions.html">派系</a>
+            <a href="../guides.html">攻略</a>
+            <a href="../codex.html">图鉴</a>
+            <a href="../story.html">剧情</a>
+            <a href="../login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
+        </nav>
+
+        <!-- 用户信息区域 -->
+        <div class="user-info" id="userInfo" style="display: none;">
+            欢迎， <span id="usernameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn">退出登录</button>
+        </div>
+    </header>
+
+
+    <main class="container">
+        <nav class="breadcrumb">
+            <a href="../index.html">首页</a><span class="sep">›</span>
+            <a href="../codex.html">图鉴</a><span class="sep">›</span>
+            <a href="./codex_legion.html">军团</a><span class="sep">›</span>
+            传奇
+        </nav>
+        <h1>军团 · 传奇</h1>
+        <p class="muted">军团传奇装备与套装。</p>
+        <div class="set-table-wrapper">
+            <table class="set-table">
+                <tr>
+                    <th>名称</th>
+                    <th>加成</th>
+                    <th>头盔</th>
+                    <th>盔甲</th>
+                    <th>武器</th>
+                    <th>远程武器</th>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Scourge_Liquidator.webp" alt="瘟疫清理者" class="responsive-img4"><br>
+                        <a href="./codex_scourge_liquidator.html"><span class="span_size">瘟疫清理者</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你燃烧对手的暗影能量以造成更多伤害并治疗自己</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Liquidators_Headpiece.webp" alt="清理者头盔"
+                            class="responsive-img3"><br>
+                        <span class="span_size">清理者头盔</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Liquidators_Hardshell.webp" alt="清理者冲锋衣"
+                            class="responsive-img3"><br>
+                        <span class="span_size">清理者冲锋衣</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Ripping_Kit.webp" alt="霹雳双剑" class="responsive-img3"><br>
+                        <span class="span_size">霹雳双剑</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Slicing_Crossbow.webp" alt="切弩" class="responsive-img3"><br>
+                        <span class="span_size">切弩</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Warmonger.webp" alt="好战者" class="responsive-img4"><br>
+                        <a href="./codex_warmonger.html"><span class="span_size">好战者</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你可以以更快的速度进入暗影之体状态,这会给你带来多种额外的好处</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Warface.webp" alt="战斗头盔" class="responsive-img3"><br>
+                        <span class="span_size">战斗头盔</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Warlord's Plates.webp" alt="战神铠甲" class="responsive-img3"><br>
+                        <span class="span_size">战神铠甲</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Bonecrushers.webp" alt="碎骨双锤" class="responsive-img3"><br>
+                        <span class="span_size">碎骨双锤</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Gilded Blades.webp" alt="镶金飞刀" class="responsive-img3"><br>
+                        <span class="span_size">镶金飞刀</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Elders_lion.webp" alt="长老之狮" class="responsive-img4"><br>
+                        <a href="./codex_elders_lion.html"><span class="span_size">长老之狮</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">使用咆哮让你的对手眩晕、降下大量闪电,为长老复仇!</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Lion's Gaze.webp" alt="雄狮头盔" class="responsive-img3"><br>
+                        <span class="span_size">雄狮头盔</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Lion's Pride.webp" alt="傲狮铠甲" class="responsive-img3"><br>
+                        <span class="span_size">傲狮铠甲</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Sun Splinter.webp" alt="日光长矛" class="responsive-img3"><br>
+                        <span class="span_size">日光长矛</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Gilded Hatchets.webp" alt="镶金飞斧" class="responsive-img3"><br>
+                        <span class="span_size">镶金飞斧</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Living_Legend.webp" alt="活着的传奇" class="responsive-img4"><br>
+                        <a href="./codex_living_legend.html"><span class="span_size">活着的传奇</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你受到报还之盾的保护,报还之盾可以爆炸并击倒你的对手</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Valor's Headpiece.webp" alt="勇者头盔" class="responsive-img3"><br>
+                        <span class="span_size">勇者头盔</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Valor's Might.webp" alt="勇者之铠" class="responsive-img3"><br>
+                        <span class="span_size">勇者之铠</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Ancestors' Wrath.webp" alt="先祖之忿" class="responsive-img3"><br>
+                        <span class="span_size">先祖之忿</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Obsidian Strike.webp" alt="黑曜石刺矛" class="responsive-img3"><br>
+                        <span class="span_size">黑曜石刺矛</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Abdicator.webp" alt="让位者" class="responsive-img4"><br>
+                        <a href="./codex_abdicator.html"><span class="span_size">让位者</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">光明之力使你获得进攻与防御性技能,并在你受到致命伤害时保护你</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Higher Calling.webp" alt="精品头盔" class="responsive-img3"><br>
+                        <span class="span_size">精品头盔</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Divine Retribution.webp" alt="天谴之铠" class="responsive-img3"><br>
+                        <span class="span_size">天谴之铠</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Arbitrator.webp" alt="裁决之剑" class="responsive-img3"><br>
+                        <span class="span_size">裁决之剑</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Mercy.webp" alt="宽恕手枪" class="responsive-img3"><br>
+                        <span class="span_size">宽恕手枪</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Condensing_Eraser.webp" alt="冷凝清除者" class="responsive-img4"><br>
+                        <a href="./codex_condensing_eraser.html"><span class="span_size">冷凝清除者</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你使用先进的暗影科技,可以通过蓄电瘫痪你的对手</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Aura.webp" alt="光环" class="responsive-img3"><br>
+                        <span class="span_size">光环</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Shine.webp" alt="金光闪耀" class="responsive-img3"><br>
+                        <span class="span_size">金光闪耀</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Final Countdown.webp" alt="定时炸弹" class="responsive-img3"><br>
+                        <span class="span_size">定时炸弹</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Citadel.webp" alt="城堡" class="responsive-img3"><br>
+                        <span class="span_size">城堡</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Wolf_Leader.webp" alt="狼首领" class="responsive-img4"><br>
+                        <a href="./codex_wolf_leader.html"><span class="span_size">狼首领</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你可以施加撕裂效果,在对手移动时对其造成伤害,并通过号角强化这一效果</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Law of the Pack.webp" alt="群体法则" class="responsive-img3"><br>
+                        <span class="span_size">群体法则</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Leader's Oath.webp" alt="首领的誓言" class="responsive-img3"><br>
+                        <span class="span_size">首领的誓言</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Drevar's Heart.webp" alt="炎斗魂之心" class="responsive-img3"><br>
+                        <span class="span_size">炎斗魂之心</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Silver Tooth.webp" alt="银牙" class="responsive-img3"><br>
+                        <span class="span_size">银牙</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Champion_of_the_Pit.webp" alt="战斗坑冠军"
+                            class="responsive-img4"><br>
+                        <a href="./codex_champion_of_the_pit.html"><span class="span_size">战斗坑冠军</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你厌恶远程武器,经常造成暴击,且可以降低对手的防御</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Bear's Thicket.webp" alt="熊之丛林" class="responsive-img3"><br>
+                        <span class="span_size">熊之丛林</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Born Again.webp" alt="重生" class="responsive-img3"><br>
+                        <span class="span_size">重生</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Fury and Bitey.webp" alt="怒火与嗜咬" class="responsive-img3"><br>
+                        <span class="span_size">怒火与嗜咬</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Just A Trophy.webp" alt="只是奖杯" class="responsive-img3"><br>
+                        <span class="span_size">只是奖杯</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Ancient_Overlord.webp" alt="军团之王" class="responsive-img4"><br>
+                        <a href="./codex_ancient_overlord.html"><span class="span_size">军团之王</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你进行悲伤祈祷,这使你得以施展强大的范围攻击,并向敌人释放愤怒的魂灵</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Moan of Eternity.webp" alt="永恒呜咽" class="responsive-img3"><br>
+                        <span class="span_size">永恒呜咽</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Voice of the Bones.webp" alt="骸骨之声" class="responsive-img3"><br>
+                        <span class="span_size">骸骨之声</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Immortality.webp" alt="不朽" class="responsive-img3"><br>
+                        <span class="span_size">不朽</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Kings' Grief.webp" alt="王之悲恸" class="responsive-img3"><br>
+                        <span class="span_size">王之悲恸</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Hand_of_Magmarion.webp" alt="玛格玛利翁之手"
+                            class="responsive-img4"><br>
+                        <a href="./codex_hand_of_magmarion.html"><span class="span_size">玛格玛利翁之手</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">你用暗影能量饲喂了一把活体火焰巨剑,并在战斗中获得了他的技能</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Forgotten Hero.webp" alt="被遗忘的英雄" class="responsive-img3"><br>
+                        <span class="span_size">被遗忘的英雄</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Law of Fire.webp" alt="火之法则" class="responsive-img3"><br>
+                        <span class="span_size">火之法则</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Magmarion.webp" alt="玛格玛利翁" class="responsive-img3"><br>
+                        <span class="span_size">玛格玛利翁</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Warrior's Will.webp" alt="勇者之志" class="responsive-img3"><br>
+                        <span class="span_size">勇者之志</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Shadow_colossus.webp" alt="暗影巨人" class="responsive-img4"><br>
+                        <a href="./codex_shadow_colossus.html"><span class="span_size">暗影巨人</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">强化自身暗影招式,让地动山摇,矛如雨下</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Commander's Wreath.webp" alt="指挥官花冠" class="responsive-img3"><br>
+                        <span class="span_size">指挥官花冠</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Inmate's Heart.webp" alt="囚犯之心" class="responsive-img3"><br>
+                        <span class="span_size">囚犯之心</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Nightstalker.webp" alt="夜猎者" class="responsive-img3"><br>
+                        <span class="span_size">夜猎者</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Fire Lord.webp" alt="火焰神弓" class="responsive-img3"><br>
+                        <span class="span_size">火焰神弓</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Steel_hound.webp" alt="钢铁猎犬" class="responsive-img4"><br>
+                        <a href="./codex_steel_hound.html"><span class="span_size">钢铁猎犬</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">在守备阶段积累火焰能量,并在逐击阶段向对手释放火焰地狱</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Vigilant Sentinel.webp" alt="警惕哨兵" class="responsive-img3"><br>
+                        <span class="span_size">警惕哨兵</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Steel Heart.webp" alt="钢铁之心" class="responsive-img3"><br>
+                        <span class="span_size">钢铁之心</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Bane of Giants.webp" alt="巨人克星" class="responsive-img3"><br>
+                        <span class="span_size">巨人克星</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Call of the North.webp" alt="北境召唤" class="responsive-img3"><br>
+                        <span class="span_size">北境召唤</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Twilight_marksman.webp" alt="暮光射手" class="responsive-img4"><br>
+                        <a href="./codex_twilight_marksman.html"><span class="span_size">暮光射手</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">离对手远点,并向他们倾泻子弹</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Moonlight Shade.webp" alt="月下阴影" class="responsive-img3"><br>
+                        <span class="span_size">月下阴影</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Mantle of Shadows.webp" alt="暗影斗篷" class="responsive-img3"><br>
+                        <span class="span_size">暗影斗篷</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Josephine the Second.webp" alt="约瑟芬二世"
+                            class="responsive-img3"><br>
+                        <span class="span_size">约瑟芬二世</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Night Thunder.webp" alt="暗夜雷霆" class="responsive-img3"><br>
+                        <span class="span_size">暗夜雷霆</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Celestial_konung.webp" alt="天界蛮王" class="responsive-img4"><br>
+                        <a href="./codex_celestial_konung.html">
+                            <spa class="span_size" n>天界蛮王</span>
+                        </a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">与雪豹成为朋友,向敌人倾泻冰刃的冰雹!</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Branches of Eternity.webp" alt="永恒枝桠"
+                            class="responsive-img3"><br>
+                        <span class="span_size">永恒枝桠</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Rebel Heart.webp" alt="反叛之心" class="responsive-img3"><br>
+                        <span class="span_size">反叛之心</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Frost Fangs.webp" alt="冰霜獠牙" class="responsive-img3"><br>
+                        <span class="span_size">冰霜獠牙</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Call of the Stars.webp" alt="星之召唤" class="responsive-img3"><br>
+                        <span class="span_size">星之召唤</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Conqueror_of_hearts.webp" alt="爱慕之心征服者"
+                            class="responsive-img4"><br>
+                        <a href="./codex_conqueror_of_hearts.html"><span class="span_size">爱慕之心征服者</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">用嘲讽羞辱你的对手,并挑战他们参加联赛以展示你的优势</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Defender of the Jaw.webp" alt="颌骨守护者"
+                            class="responsive-img3"><br>
+                        <span class="span_size">颌骨守护者</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Shining Armor.webp" alt="闪亮盔甲" class="responsive-img3"><br>
+                        <span class="span_size">闪亮盔甲</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Fortune and Handsome.webp" alt="荣华俊秀"
+                            class="responsive-img3"><br>
+                        <span class="span_size">荣华俊秀</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Partridge.webp" alt="鹧鸪" class="responsive-img3"><br>
+                        <span class="span_size">鹧鸪</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Buried_centurion.webp" alt="埋葬百夫长" class="responsive-img4"><br>
+                        <a href="./codex_buried_centurion.html"><span class="span_size">埋葬百夫长</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">用谦逊护盾反射敌人的攻击,并召唤已故战友的武器</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Visage of Martyr.webp" alt="殉难者面容" class="responsive-img3"><br>
+                        <span class="span_size">殉难者面容</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Soul of the Fortress.webp" alt="堡垒之魂"
+                            class="responsive-img3"><br>
+                        <span class="span_size">堡垒之魂</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Undying Watch.webp" alt="不朽守望" class="responsive-img3"><br>
+                        <span class="span_size">不朽守望</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Voice of the Fallen.webp" alt="堕落者之声"
+                            class="responsive-img3"><br>
+                        <span class="span_size">堕落者之声</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Carnivorous_socialite.webp" alt="肉食性名流"
+                            class="responsive-img4"><br>
+                        <a href="./codex_carnivorous_socialite.html"><span class="span_size">肉食性名流</span></a>
+                    </td>
+                    <td class="td_center2">
+                        <p class="p_size">使用猎人招式将对手逼入角落,然后用暗影射击解决他们!</p>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Smile of the Beast.webp" alt="野兽之笑" class="responsive-img3"><br>
+                        <span class="span_size">野兽之笑</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Feast of Shadows.webp" alt="暗影饕餮" class="responsive-img3"><br>
+                        <span class="span_size">暗影饕餮</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Vivienne.webp" alt="薇薇安" class="responsive-img3"><br>
+                        <span class="span_size">薇薇安</span>
+                    </td>
+                    <td class="td_center">
+                        <img src="../images/set_legion/Whisper of the Damned.webp" alt="被诅咒者的低语"
+                            class="responsive-img3"><br>
+                        <span class="span_size">被诅咒者的低语</span>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+
+    </main>
+    <footer>
+        本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
+    </footer>
+    <script src="../javascript/profile.js"></script>
+</body>
+
+</html>

@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style.css">
     <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
     <script src="../javascript/header-avatar.js"></script>
 </head>
 
-<body>
+<body class="page-codex">
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
         <div class="login-box">
@@ -18,8 +20,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -55,14 +57,14 @@
 
     <main class="container">
         <nav class="breadcrumb">
-            <a href="index.html">首页</a><span class="sep">›</span>
-            <a href="codex.html">图鉴</a><span class="sep">›</span>
-            <a href="codex_set_buff.html">套装(有BUFF)</a><span class="sep">›</span>
-            <a href="codex_set_buff_legion.html">军团套装(有BUFF)</a><span class="sep">›</span>
+            <a href="../index.html">首页</a><span class="sep">›</span>
+            <a href="../codex.html">图鉴</a><span class="sep">›</span>
+            <a href="codex_legion.html">军团</a><span class="sep">›</span>
+            <a href="codex_legion_legendary.html">传奇</a><span class="sep">›</span>
             活着的传奇
         </nav>
         <div>
-            <h2>活着的传奇</h2><br>
+            <h1>活着的传奇</h1><br>
 
             <h3><span class="title_y">1</span>-砥石</h3>
             <p>武器伤害<span class="span_y">+60%</span></p><br>

@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/local-auth.js"></script>
+    <script src="./javascript/logo-home.js"></script>
+    <script src="./javascript/theme.js"></script>
     <script src="./javascript/header-avatar.js"></script>
 </head>
 
-<body class="theme-accent"><!-- 可选：派系主题 -->
+<body class="theme-accent page-codex"><!-- 可选：派系主题 -->
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
@@ -19,8 +21,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -64,18 +66,19 @@
 
         <!-- 页面内容从这里开始 -->
         <h1>装备图鉴</h1>
+        <p class="muted">按派系浏览装备图鉴，每个派系下再按稀有度分类。</p>
         <section class="grid">
-            <a class="card" href="./codex/codex_set_buff.html">
-                <h3>套装(有BUFF)</h3>
-                <p>军团 / 王朝 / 先锋</p>
+            <a class="card" href="./codex/codex_legion.html">
+                <h3>军团</h3>
+                <p>纪律 · 防守反击</p>
             </a>
-            <a class="card" href="./codex/codex_set_nobuff.html">
-                <h3>套装(无BUFF)</h3>
-                <p>军团 / 王朝 / 先锋</p>
+            <a class="card" href="./codex/codex_dynasty.html">
+                <h3>王朝</h3>
+                <p>高速 · 连击压制</p>
             </a>
-            <a class="card" href="./codex/codex_single.html">
-                <h3>单件物品</h3>
-                <p>普通 / 稀有 / 史诗 / 传奇</p>
+            <a class="card" href="./codex/codex_herald.html">
+                <h3>先锋</h3>
+                <p>机制 · 高风险爆发</p>
             </a>
         </section>
 

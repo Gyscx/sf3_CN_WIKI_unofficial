@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style.css">
     <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
     <script src="../javascript/header-avatar.js"></script>
 </head>
 
-<body class="theme-accent"><!-- 可选：派系主题 -->
+<body class="theme-accent page-factions">
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
@@ -19,8 +21,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -71,16 +73,24 @@
             <p>军团强调站位、防御与反击窗口，宁可慢一步，也不犯致命错误。</p>
         </section>
 
-        <section>
-            <h2>代表套装</h2>
-            <ul>
-                <li>Liquidator（清算者）</li>
-            </ul>
-        </section>
+        <section class="faction-history">
+            <h2>派系历史</h2>
+            <p class="muted">以下内容整理自 B站 光子羽化《暗影格斗剧情和人物解析》，含剧情剧透。</p>
 
-        <section>
-            <h2>代表攻略</h2>
-            <p><a href="../guide/guide_legion_counter.html">军团防守反击流（Liquidator）</a></p>
+            <h3>起源：北方部落与分裂</h3>
+            <p>很久以前，遥远的北方生活着好战的古代部落，推崇弱肉强食。暗影能量的理念分歧带来纷争，随着暗影带着对暗影能量的仇恨到来，南境与北境彻底决裂。为期一年的内战后，北境人被驱逐出家园；一位王者横空出世，孤身击退北境人，将他们赶入深山老林。</p>
+
+            <h3>瘟疫之夜与秩序崩塌</h3>
+            <p>刚刚建立的军团一度欣欣向荣，直到瘟疫之夜爆发、国王陨落。尚未在民众传统观念中扎根的法治道德被付之一炬，长老贵族大肆收敛权力与财富、制衡王室，军团陷入内乱与腐败。</p>
+
+            <h3>马库斯的崛起</h3>
+            <p>马库斯入伍后战功显赫、晋升将军。他所做的一切，只是为了不再重现瘟疫之夜发生在自己身上的悲剧，为了孩子们的未来奋战到底。但当他与部队被困进博洛的时间循环，军团再度失去信仰，回到浑浑噩噩的状态。</p>
+
+            <h3>与先锋的战争与萨奇</h3>
+            <p>对先锋的战争牺牲了无数人。纯粹论者萨奇提出「暗影小队」——打败能量必须了解能量，却因贵族干涉只得到敷衍对待。萨奇原是北境大王子，却放弃荣华富贵转投军团，他的爷爷甚至是军团的远古英雄之一。弟弟斯文长大成人后，他将部族正式托付于他。使用力量，为了高尚的目的，为忠诚和荣誉至死不渝。</p>
+
+            <h3>信念的典范</h3>
+            <p>军团之王、马库斯、萨奇，每个人在自己的时代都给出了自己解决问题的办法，并贯彻始终。为了人民和家人挺身而出、勇于奉献——这正是军团信念的典范。</p>
         </section>
     </main>
 

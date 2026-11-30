@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>暗影与英雄之路 | Shadow Fight 3 中文 Wiki</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
+    <script src="../javascript/header-avatar.js"></script>
+</head>
+
+<body class="theme-accent page-story">
+
+    <!-- 登录模态框 -->
+    <div id="loginModal" class="login-modal" style="display: none;">
+        <div class="login-box">
+            <h2>请先登录</h2>
+            <p>您需要登录才能访问此页面</p>
+            <div class="input-group">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
+            </div>
+            <div class="input-group">
+                <label for="loginPassword">密码</label>
+                <input type="password" id="loginPassword" placeholder="请输入密码">
+            </div>
+            <div class="login-buttons">
+                <button id="performLogin" class="login-btn">登录</button>
+                <button id="goToRegister" class="register-btn">注册账号</button>
+            </div>
+        </div>
+    </div>
+    <header class="top">
+        <div class="logo"><img src="../images/Logo.png" alt="暗影格斗3" height="50"> </div>
+        <nav>
+            <a href="../index.html">首页</a>
+            <a href="../factions.html">派系</a>
+            <a href="../guides.html">攻略</a>
+            <a href="../codex.html">图鉴</a>
+            <a href="../story.html">剧情</a>
+            <a href="../login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
+        </nav>
+        <div class="user-info" id="userInfo" style="display: none;">
+            欢迎， <span id="usernameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn">退出登录</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumb">
+            <a href="../index.html">首页</a><span class="sep">›</span>
+            <a href="../story.html">剧情</a><span class="sep">›</span>
+            暗影与英雄之路
+        </nav>
+
+        <section class="hero">
+            <h1>暗影与英雄之路</h1>
+            <p>整理自 B站 光子羽化《暗影格斗剧情和人物解析》：关于暗影的本性、梅的意义，以及「拯救世界」这一评价的再审视。含剧情剧透。</p>
+        </section>
+
+        <section>
+            <h2>自私与无私：一个「反英雄」的救赎之路</h2>
+
+            <h3>暗影的本质：一个自私的人</h3>
+            <p>暗影本质上是利己主义者：浪迹天涯只为证明自己是天下第一强者，为此不惜杀人，追逐高手、享受名誉与权力。暗影格斗的世界观本就是强者支配弱者，他明显更愿意当强者。他的人物形象并非传统正派，因为无论过去、二代结局、《Shades》还是暗三，暗影都不认为自己是英雄。
+            </p>
+
+            <h3>欲望与人性</h3>
+            <p>浪人时期的暗影与恶魔的差距，仅仅在于他还没有自己的地盘和资产。打开暗影之门的目的，依然只是满足自己想继续名扬天下的战斗欲望——他明知这违反所有人类共同遵守的戒律，但「我想战斗个痛快」的心情凌驾于规矩之上。只要没人阻止他，他就能一直自私下去。
+            </p>
+
+            <h3>师父与梅：无私的象征</h3>
+            <p>师父在暗影变成影子后于心不忍又收留了他，即使暗影败坏师门、伤人无数，仍以武止戈、路见不平、为自己的承诺负责。梅则是游戏中最可贵的善意化身：她利用暗影一般不向女性下杀手的原则，以装备维修师身份切入旅途，旁敲侧击地控诉恶魔与暗影的恶行；后续设定补充她自己就是暗影工匠。
+            </p>
+
+            <h3>瘟疫之夜的转折</h3>
+            <p>关闭暗影之门需要以生命力为代价，师父年老力衰，最终人选只有梅。梅被带走后，暗影为了带回她又重新打开暗影之门。此时他或许终于把梅视作重要的人，双向奔赴的爱支撑他走完第七章并打败泰坦。但他只粗略感受到男女之爱：拯救世界只是顺带，「我是来带她回家的」才是本心。他从未真正承认爱与积极行为的力量，这正是他无法完成蜕变的原因。
+            </p>
+
+            <h3>Shades 与尊严的边界</h3>
+            <p>《Shades》紧接二代结尾，暗影行事作风仍有利己底色；关门也许是为赎罪，也可能只是「既然命运要我承受，我就偏要跟它对着干」的对抗心理。作者以「鲁提辖三拳打死镇关西」类比：尊严能带来力量，但越过法律与戒律的制裁依然是犯罪。暗影开门的行为就是错的，害人害己；他只是别人眼中的英雄，因为他的敌人恰好也是所有人的敌人。
+            </p>
+
+            <h3>结语</h3>
+            <p>暗影格斗二的可贵之处在于没有强行升华，也没有刻意否定。看着恢复正常的梅与暗影走向夕阳，是一种希望正在萌芽。暗影踏出了改变的第一步，开始清除自己带到世上的暗影能量，而梅会陪伴他走完余下的旅程。</p>
+        </section>
+
+        <section>
+            <h2>英雄之路：从利己主义者到为爱奋不顾身</h2>
+
+            <h3>梅的出现与意义</h3>
+            <p>作品刻意淡化暗影的想法与过去，让玩家无缝接入。梅在第一章登场，为暗影提供参加锦标赛的武器与护甲，成为他感受善意与真诚的窗口。强者获得的尊重与爱戴，与他过去以武力换来的敬畏和恐惧截然不同，这正是暗影格斗二独有的浪漫。
+            </p>
+
+            <h3>思想转变与局限</h3>
+            <p>回望主线前六章，暗影已经一个人都没杀过——正是他开始改变，才能再度声名鹊起。但只有愿意为别人奋不顾身的人，才会得到他人的认可与尊重。他的满足感来自与梅的情感纽带，这也成为他的局限：他感悟的只是「小爱」，这为后续悲剧提前埋下方向。
+            </p>
+
+            <h3>暗二结局与暗三补充</h3>
+            <p>打败泰坦既拯救自己、梅与世界，更重要的是暗影已对现状感到满足：他从绝对利己踏出了为爱奋不顾身的第一步。但暗三的补充并未破坏形象——瘟疫之夜只是暴露本性，失去梅的暗影也失去良知与理性；当他顺着惯性以暴制暴，家庭矛盾不可能靠暴力解决，他最终成为失败的丈夫和父亲，并让后代陷入万劫不复。
+            </p>
+        </section>
+
+        <section>
+            <h2>影武者的传承：替身、身份与自我迷失</h2>
+
+            <h3>暗影与王子：影武者的双关</h3>
+            <p>「影武者」既是字面意义上变成影子的武士，也指幕府将军因气质相似把暗影错认成王子。王子出自暗二特别版「旧伤」关卡：他得到与暗影球相似的魔球后变得傲慢自私，幕府将军当时正是被他控制的傀儡；王子战败后，远古抹去了师父的记忆。但王子与暗影并非同一人——将军真正恐惧的，是自己会再次输给一个更强大、更自私、更不择手段的人。
+            </p>
+
+            <h3>依图与博洛：真正的影武者</h3>
+            <p>真博洛抹除自己，把身份与责任推给真依图；真依图被换上博洛面容，等于成了背叛者的影武者。纪元毁灭者面具原型为般若面具：白般若象征被玷污的纯洁，赤般若象征愤怒与危险。真依图用谟涅摩斯删除被换身期间的所有记忆，把自己真正当作博洛，但压抑的愤怒从未消失。
+            </p>
+
+            <h3>克隆与身份的剥夺</h3>
+            <p>博洛学院学徒与追踪者的头盔和暗影能量强化实验，是为了制造新的依图——真依图的时间穿越克隆。主线上同时存在依图、杨思、博洛等多个版本，他们互为影武者，也都被剥夺了自己的人生。因此知情者无论谁都必须死；而博洛自己，也不过是陌生人的影武者。
+            </p>
+        </section>
+
+        <section>
+            <h2>拯救世界还是黑吃黑？</h2>
+
+            <h3>英雄的表象</h3>
+            <p>暗影被称为英雄，因为他的敌人都是「不会跟人类讲道理」的世界主宰。泰坦是领域征服者，用十二法则中应用最广的暗影能量征服无数世界；他最终死于自己从未失败的傲慢。但暗影只是处理了自己亲自带来的祸端，而且从后续看这一切只是暂时的。
+            </p>
+
+            <h3>地狱邪神与牺牲</h3>
+            <p>永恒者又称地狱邪神，来自地狱，甚至为抢夺亲自毁灭人界的资格而互相争斗，能摧毁打开的暗影之门及其所在世界。突袭模式前置对话中师父明言有千万人类战士与暗影并肩作战，他们没有暗影之体与不死之身，却为守护家园挺身而出——他们是在为暗影的过错牺牲。
+            </p>
+
+            <h3>黑吃黑与英雄幻象</h3>
+            <p>所谓拯救世界，宛如一场黑吃黑：暗影靠暗影能量获得不死，却抗拒这种非人结果，何尝不是一种傲慢。弱肉强食的底层逻辑产生恶意，成为故事第一推动力；爱与正义必须被抑制。世人眼中天降猛男一次次解决灭世危机，没人在乎灾难从何而来，只要一个救世主。但如果英雄失败、如果陌生人才是保住最后火种的人呢？
+            </p>
+        </section>
+
+        <section>
+            <h2>相关解析</h2>
+            <p><a href="story_shadow_family.html">暗影一家</a> · <a href="story_demons_void.html">恶魔、虚空与十二能量</a> · <a
+                    href="../story.html">返回剧情索引</a></p>
+        </section>
+    </main>
+
+    <footer>
+        本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
+    </footer>
+    <script src="../javascript/profile.js"></script>
+</body>
+
+</html>

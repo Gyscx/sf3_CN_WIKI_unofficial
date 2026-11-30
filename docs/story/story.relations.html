@@ -7,10 +7,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style.css">
     <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
     <script src="../javascript/header-avatar.js"></script>
+    <script src="../javascript/relation-viewer.js"></script>
 </head>
 
-<body class="theme-legion"><!-- 可选：派系主题 -->
+<body class="theme-accent page-story">
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
@@ -19,8 +22,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -63,77 +66,42 @@
         </nav>
 
         <!-- 页面内容从这里开始 -->
-        <section class="hero">
-            <h1>主要角色关系图</h1>
-            <p>
-                本页面从立场与动机角度整理暗影格斗 3 中主要角色之间的关系。
-                关系并非绝对善恶，而是随着剧情推进不断变化。
-            </p>
-        </section>
+        <h1>主要角色关系图</h1>
 
-        <div class="legend">
-            <div class="legend-item"><span class="dot legion"></span> 军团阵营</div>
-            <div class="legend-item"><span class="dot dynasty"></span> 王朝阵营</div>
-            <div class="legend-item"><span class="dot herald"></span> 先锋阵营</div>
-        </div>
-
-        <section class="relations">
-            <div class="card">
-                <h3>影子（Shadow）</h3>
-                <div class="relation"><strong><a href="character_June.html"
-                            style="color:inherit;text-decoration:none">June</a></strong> <span class="type trust">信任 /
-                        引导</span></div>
-                <div class="relation"><strong><a href="character_Bolo.html"
-                            style="color:inherit;text-decoration:none">Bolo</a></strong> <span class="type utilize">利用 /
-                        观察</span>
-                </div>
-                <div class="relation"><strong><a href="character_军团高层.html"
-                            style="color:inherit;text-decoration:none">军团高层</a></strong> <span class="type hostile">敌对 /
-                        监控</span>
+        <section>
+            <h2>角色关系图（可拖动 / 缩放）</h2>
+            <div class="relation-viewer" id="relationViewer">
+                <img src="../images/relationship.png" alt="角色关系图" id="relationImage" draggable="false">
+                <div class="relation-controls">
+                    <button type="button" id="relationZoomOut" aria-label="缩小">−</button>
+                    <span class="relation-zoom-level" id="relationZoomLevel">100%</span>
+                    <button type="button" id="relationZoomIn" aria-label="放大">+</button>
+                    <button type="button" id="relationZoomReset">重置</button>
                 </div>
             </div>
-
-            <div class="card">
-                <h3>Bolo</h3>
-                <div class="relation"><strong><a href="character_影子.html"
-                            style="color:inherit;text-decoration:none">影子</a></strong> <span
-                        class="type utilize">实验对象</span></div>
-                <div class="relation"><strong><a href="character_先锋派系.html"
-                            style="color:inherit;text-decoration:none">先锋派系</a></strong> <span
-                        class="type trust">核心支持</span></div>
-            </div>
-
-            <div class="card">
-                <h3>June</h3>
-                <div class="relation"><strong><a href="character_影子.html"
-                            style="color:inherit;text-decoration:none">影子</a></strong> <span class="type trust">信任 /
-                        协助</span></div>
-                <div class="relation"><strong><a href="character_军团.html"
-                            style="color:inherit;text-decoration:none">军团</a></strong> <span
-                        class="type hostile">理念冲突</span></div>
-            </div>
+            <p class="muted">滚轮缩放 · 按住拖动 · 双击画布重置</p>
         </section>
-        <section class="section" style="margin-top:48px">
-            <h3>相关人物</h3>
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:12px">
-                <a href="character_Bolo.html" style="text-decoration:none;color:inherit">
-                    <div style="background:var(--panel);border:1px solid #1f2937;border-radius:14px;padding:14px">
-                        <strong>Bolo</strong>
-                        <div style="font-size:13px;color:var(--muted);margin-top:4px">先锋 · 利用 / 实验</div>
-                    </div>
-                </a>
-                <a href="character_June.html" style="text-decoration:none;color:inherit">
-                    <div style="background:var(--panel);border:1px solid #1f2937;border-radius:14px;padding:14px">
-                        <strong>June</strong>
-                        <div style="font-size:13px;color:var(--muted);margin-top:4px">军团 · 信任 / 引导</div>
-                    </div>
-                </a>
-                <a href="factions.html" style="text-decoration:none;color:inherit">
-                    <div style="background:var(--panel);border:1px solid #1f2937;border-radius:14px;padding:14px">
-                        <strong>三大派系</strong>
-                        <div style="font-size:13px;color:var(--muted);margin-top:4px">军团 / 王朝 / 先锋</div>
-                    </div>
-                </a>
+
+        <section>
+            <h2>人物解析</h2>
+            <div class="grid">
+                <a class="card" href="character_june.html"><h3>琼 June</h3><p>王朝公主 / 三箭守护者</p></a>
+                <a class="card" href="character_itu.html"><h3>伊图 Itu</h3><p>圆顶先锋 / 三箭守护者</p></a>
+                <a class="card" href="character_marcus.html"><h3>马库斯 Marcus</h3><p>绯红军将军 / 纯粹论者</p></a>
+                <a class="card" href="character_xiang.html"><h3>项楚 Xiang Tzu</h3><p>疯狂大师 / 不朽的赞德</p></a>
+                <a class="card" href="character_gizmo.html"><h3>奇士摩 Gizmo</h3><p>军团士兵 / 萨奇追随者</p></a>
+                <a class="card" href="character_mnemos.html"><h3>谟涅摩斯 Mnemos</h3><p>古人 / 记忆操纵者</p></a>
+                <a class="card" href="character_shadow.html"><h3>暗影 Shadow</h3><p>系列核心 / 英雄与疯狗</p></a>
+                <a class="card" href="character_demons.html"><h3>六大恶魔</h3><p>山猫 / 屠夫 / 隐士 / 黄蜂 / 寡妇 / 幕府将军</p></a>
+                <a class="card" href="character_tenebris.html"><h3>特内布里斯 Tenebris</h3><p>虚空创世神</p></a>
+                <a class="card" href="character_king.html"><h3>军团之王</h3><p>虚空难民 / 军团奠基人</p></a>
+                <a class="card" href="character_light.html"><h3>光之力与让位者</h3><p>莱茵哈德 / 海尔格</p></a>
+                <a class="card" href="character_kibo.html"><h3>基博 Kibo</h3><p>琼的青梅 / 三箭守护者</p></a>
+                <a class="card" href="character_ironclad.html"><h3>铁甲 Ironclad</h3><p>被污蔑的罪犯 / 战斗坑冠军</p></a>
+                <a class="card" href="character_ling.html"><h3>林 Ling</h3><p>初代先锋大师 / 茶艺师</p></a>
+                <a class="card" href="character_witch.html"><h3>女粉丝与银女巫</h3><p>王朝最深的秘密</p></a>
+                <a class="card" href="character_voiddream.html"><h3>虚空之梦</h3><p>伊图的超我形态</p></a>
+                <a class="card" href="character_jack.html"><h3>冰冻之海伯爵</h3><p>杰克·布尔沃克 / 亚历山大·霍姆</p></a>
             </div>
         </section>
     </main>

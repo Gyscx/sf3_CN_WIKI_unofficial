@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style.css">
     <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
     <script src="../javascript/header-avatar.js"></script>
 </head>
 
-<body class="theme-accent"><!-- 可选：派系主题 -->
+<body class="theme-accent page-factions">
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
@@ -19,8 +21,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -80,9 +82,27 @@
             </ul>
         </section>
 
-        <section>
-            <h2>代表打法</h2>
-            <p><a href="../guide/guide_dynasty_combo.html">王朝 · 高速连击流</a></p>
+        <section class="faction-history">
+            <h2>派系历史</h2>
+            <p class="muted">以下内容整理自 B站 光子羽化《暗影格斗剧情和人物解析》，含剧情剧透。</p>
+
+            <h3>起源：十三部落与猴王</h3>
+            <p>莲花王朝的人民厌倦了其他部落无止境的欺辱与战争，向猴王求助。猴王提出八项试炼作为考验，在见识到他们的坚韧与勇气后，协助莲花王朝击败其余十二部落，一统中原，让所有部落在领导下走向共荣。当北境人还过着茹毛饮血的生活时，王朝人民已先播种后丰收，安稳度日。</p>
+
+            <h3>繁荣的王朝</h3>
+            <p>王朝生活节奏很快，繁荣与兴盛是它的代名词。武馆众多，经常举办联赛，杰出且武艺超群的人能在这里收获财富与忠诚的追随者。</p>
+
+            <h3>暗影球的到来</h3>
+            <p>近代，暗影带着暗影球光顾王朝，会见了当时被称为君主的王子。君主、伽林、博洛都抵抗住了解开封印的诱惑。在三界的故事中，三人为暗影球研究指明方向、造福百姓：君主成为第一支箭，修建暗影球寺庙并担任首任守护者；伽林成为第二支箭，监督暗影能量的使用；博洛成为第三支箭，并在陌生人影响下成立先锋，研究暗影球。</p>
+
+            <h3>与军团的冲突</h3>
+            <p>漫长对峙无果后，王朝与军团在边境签署停战协定。但王朝主战派将领拒绝停战，试图以卑劣手段重燃战火，被赶到的公主阻止。</p>
+
+            <h3>暗影的浩劫</h3>
+            <p>暗影从时空旅行回到现实，拯救爱人无果后，对无辜之人展开疯狂讨伐。先锋被剿灭，军团与王朝先后步入浩劫。王朝首都据伊图层面所述在七日内被摧毁，王朝就此灭国，大量平民被迫走进污染严重的暗影荒原。公主则在宫殿结界中被困十年，终日受利欲熏染，最终被对权力的渴望腐化。</p>
+
+            <h3>九海圣君与虚空争霸</h3>
+            <p>前王朝君主九海圣君喜好征伐、穷兵黩武，战争带来巨大财富；他喜欢让别人在生理与心理上全面服从，奴才都以狗的形象示人，还折磨儿子君主、霸凌孙女琼。他意外得到记录世上所有能量的奇书《心灵感应手稿》后，对人间失去兴趣，靠古书力量肉体成圣，带仆从前往虚空争霸，自称收藏家，妄图前往无限之境改写世界法则。</p>
         </section>
     </main>
 

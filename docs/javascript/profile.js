@@ -20,9 +20,9 @@
             }
         }
 
-        // 纯静态登录：账户名 + 密码
-        function login(username, password) {
-            const result = window.SF3Auth.login(username, password);
+        // 认证（Supabase Auth 或本地回退）：邮箱 + 密码
+        async function login(username, password) {
+            const result = await window.SF3Auth.login(username, password);
             if (!result.ok) {
                 throw new Error(result.error || '登录失败');
             }

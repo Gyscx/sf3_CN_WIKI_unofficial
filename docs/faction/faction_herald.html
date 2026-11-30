@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style.css">
     <script src="../javascript/local-auth.js"></script>
+    <script src="../javascript/logo-home.js"></script>
+    <script src="../javascript/theme.js"></script>
     <script src="../javascript/header-avatar.js"></script>
 </head>
 
-<body class="theme-accent"><!-- 可选：派系主题 -->
+<body class="theme-accent page-factions">
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
@@ -19,8 +21,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -42,8 +44,7 @@
             <a href="../guides.html">攻略</a>
             <a href="../codex.html">图鉴</a>
             <a href="../story.html">剧情</a>
-            <a href="../login.html" class="login_display" id="loginDisplay"><span
-                    style="color: red;">登录</span></a>
+            <a href="../login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
         </nav>
 
         <!-- 用户信息区域 -->
@@ -80,9 +81,37 @@
             </ul>
         </section>
 
-        <section>
-            <h2>代表打法</h2>
-            <p><a href="../guide/guide_herald_burst.html">先锋 · 高风险爆发流</a></p>
+        <section class="faction-history">
+            <h2>派系历史</h2>
+            <p class="muted">以下内容整理自 B站 光子羽化《暗影格斗剧情和人物解析》，含剧情剧透。</p>
+
+            <h3>基本定位</h3>
+            <p>先锋并非一个独立的国家，而是一个军事组织。它无法脱离王朝独立存在——除了伊图掌权的那段时期之外，先锋从未真正脱离过王朝的掌控。</p>
+
+            <h3>起源：真博洛与陌生人</h3>
+            <p>一切始于原王朝军官真博洛在梅的墓地守夜时遇到的神秘陌生人。真博洛本能发起攻击，自以为取胜后，陌生人才说明来意，并让他向暗影转达一句话：<strong>在未来，一切皆有可能。</strong></p>
+
+            <h3>先锋的建立</h3>
+            <p>因迪格送来了「虚空之室」的蓝图，真博洛以此为核心建立了圆顶。第一批大师都是从王朝中选拔出的精锐战士与天赋异禀之人。学徒每天只有无休止的训练与课程，准备好后会跟随不同道路的大师学习更高阶的知识。</p>
+
+            <h3>与军团的敌对关系</h3>
+            <p>先锋因对能量的激进使用方式，成为军团的头号大敌，双方常常爆发激烈的冲突与战争。</p>
+
+            <h3>真博洛的愿景</h3>
+            <p>真博洛从陌生人那里观摩到截然不同的战斗方式，以及对科学技术更深刻的理解与运用，结合对王朝现状的认知，以陌生人为榜样成立了先锋。「虚空之室」建成后，梅的灵魂不知为何成为其核心，先锋便一直毫无作为，直到伊图掌权时期。
+            </p>
+
+            <h3>真博洛的消失与伊图的上位</h3>
+            <p>真博洛开始想消除自己的存在，他使用当时尚处于伪装状态的远古力量之一——谟涅莫斯（Mnemos），清除了世界关于他的记忆。而真正的伊图被换上了博洛的面容：他想用远古力量删除记忆摆脱痛苦，顶替了消失的真博洛，甚至忘记自己是被真博洛要求成为博洛的，以博洛给他的要求活着，直到伊图层面才想起真相。领导权是从真博洛那里接过的，先锋的行动宗旨也由真博洛提出。
+            </p>
+
+            <h3>伊图的真面目</h3>
+            <p>先锋早期的黑暗实验都得到真伊图默许；任何知晓用远古能力删除记忆的人——哪怕死后的幽灵——都会被他处决。他表现出的是深不见底的傲慢、对权力的贪婪与对控制的迷恋。最终先锋被暗影剿灭，他只能独自懊悔。</p>
+
+            <h3>纪元毁灭者</h3>
+            <p>「纪元毁灭者」最初只是皮肤投票的选项，却被 Nekki
+                直接转正编入官方设定。他是陌生人的侍从，拥有破坏时间线和洞察一切的力量。伊图声称接受陌生人的力量是出于自己的选择；终章中他知道了陌生人与玩家（暗影后裔本体）之间的关系，表现得若有所思，动机变得难以捉摸。
+            </p>
         </section>
     </main>
 

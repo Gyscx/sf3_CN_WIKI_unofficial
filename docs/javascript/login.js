@@ -25,7 +25,7 @@ document.getElementById('loginForm').addEventListener('submit', async function (
     btnText.textContent = '登录中...';
 
     try {
-        const result = window.SF3Auth.login(username, password);
+        const result = await window.SF3Auth.login(username, password);
 
         if (!result.ok) {
             throw new Error(result.error || '登录失败');

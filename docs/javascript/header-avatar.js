@@ -96,10 +96,15 @@
     }
 
     function signOut() {
-        localStorage.removeItem('token');
-        localStorage.removeItem('username');
-        localStorage.removeItem('role');
-        refresh();
+        const done = function () { refresh(); };
+        if (window.SF3Auth && window.SF3Auth.logout) {
+            window.SF3Auth.logout().then(done).catch(done);
+        } else {
+            localStorage.removeItem('token');
+            localStorage.removeItem('username');
+            localStorage.removeItem('role');
+            done();
+        }
     }
 
     // 点击页面其他位置关闭菜单

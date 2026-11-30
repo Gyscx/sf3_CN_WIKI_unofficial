@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/local-auth.js"></script>
+    <script src="./javascript/logo-home.js"></script>
+    <script src="./javascript/theme.js"></script>
     <script src="./javascript/header-avatar.js"></script>
 </head>
 
-<body class="theme-accent"><!-- 可选：派系主题 -->
+<body class="theme-accent page-story">
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
@@ -19,8 +21,8 @@
             <p>您需要登录才能访问此页面</p>
 
             <div class="input-group">
-                <label for="loginUsername">账户名</label>
-                <input type="text" id="loginUsername" placeholder="请输入账户名">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
             </div>
 
             <div class="input-group">
@@ -42,8 +44,7 @@
             <a href="guides.html">攻略</a>
             <a href="codex.html">图鉴</a>
             <a href="story.html">剧情</a>
-            <a href="./login.html" class="login_display" id="loginDisplay"><span
-                    style="color: red;">登录</span></a>
+            <a href="./login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
         </nav>
 
         <!-- 用户信息区域 -->
@@ -63,77 +64,56 @@
 
         <!-- 页面内容从这里开始 -->
         <section class="hero">
-            <h1>主线剧情时间线</h1>
+            <h1>剧情解析索引</h1>
             <p>
-                暗影格斗 3 的故事围绕暗影能量、三大派系的冲突，以及主角身份的真相展开。
-                本页面按时间顺序整理主线剧情，帮助你理解世界观与派系立场。
+                暗影格斗 3 的故事围绕暗影能量、三大派系冲突与主角身份展开。
+                本站根据 B站 光子羽化《暗影格斗剧情和人物解析》整理剧情解析，按主题分为以下页面。内容含剧透与个人推测。
             </p>
         </section>
 
-        <section class="timeline">
-            <div class="chapter">
-                <h3>序章 · 暗影之灾</h3>
-                <div class="meta">
-                    <span class="tag legion">军团</span>
-                    <span class="tag dynasty">王朝</span>
-                    <span class="tag herald">先锋</span>
-                </div>
-                <p>
-                    暗影能量失控席卷世界，各地武者被迫选择立场。军团试图封锁暗影，
-                    王朝寻求掌控它，而先锋则尝试理解并利用暗影的本质。
-                </p>
-            </div>
-
-            <div class="chapter">
-                <h3>第一章 · 派系分裂</h3>
-                <div class="meta">
-                    <span class="tag legion">军团</span>
-                </div>
-                <p>
-                    军团以铁血手段镇压暗影使用者，认为任何形式的暗影力量都是对秩序的威胁。
-                    这一立场使其与其他派系的冲突不断升级。
-                </p>
-            </div>
-
-            <div class="chapter">
-                <h3>第二章 · 王朝的抉择</h3>
-                <div class="meta">
-                    <span class="tag dynasty">王朝</span>
-                </div>
-                <p>
-                    王朝内部出现分歧：一部分人试图将暗影融入武学体系，
-                    另一部分则担忧这将带来无法控制的后果。
-                </p>
-            </div>
-
-            <div class="chapter">
-                <h3>第三章 · 先锋的实验</h3>
-                <div class="meta">
-                    <span class="tag herald">先锋</span>
-                </div>
-                <p>
-                    先锋派系展开危险的暗影实验，制造出依赖机制与能量运转的战斗方式。
-                    他们的行为既推动了技术进步，也埋下了灾难的种子。
-                </p>
+        <section>
+            <h2>核心人物与身份</h2>
+            <div class="grid">
+                <a class="card" href="./story/story_shadow_hero.html">
+                    <h3>暗影与英雄之路</h3>
+                    <p>自私与无私、英雄之路、影武者的传承、拯救世界还是黑吃黑。</p>
+                </a>
+                <a class="card" href="./story/story_shadow_family.html">
+                    <h3>暗影一家</h3>
+                    <p>瘟疫之夜、陌生人与英雄、历史重要指数、琼的年龄与辈分矛盾。</p>
+                </a>
+                <a class="card" href="./story/story.characters.html">
+                    <h3>角色小传</h3>
+                    <p>概述 / 定位 / 关系 / 事件。</p>
+                </a>
+                <a class="card" href="./story/story.relations.html">
+                    <h3>主要角色关系图</h3>
+                    <p>信任 / 引导 / 利用。</p>
+                </a>
             </div>
         </section>
 
-        <section class="section" style="margin-top:48px">
-            <h3>相关解析</h3>
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:12px">
-                <a href="./story/story.characters.html" style="text-decoration:none;color:inherit">
-                    <div style="background:var(--panel);border:1px solid #1f2937;border-radius:14px;padding:14px">
-                        <strong>角色小传</strong>
-                        <div style="font-size:13px;color:var(--muted);margin-top:4px">概述 / 定位 / 关系 / 事件</div>
-                    </div>
+        <section>
+            <h2>世界观与力量体系</h2>
+            <div class="grid">
+                <a class="card" href="./story/story_demons_void.html">
+                    <h3>恶魔、虚空与十二能量</h3>
+                    <p>天界蛮王与北境、暗影恶魔、选择与立场、虚空主线、十二能量。</p>
                 </a>
-                <a href="./story/story.relations.html" style="text-decoration:none;color:inherit">
-                    <div style="background:var(--panel);border:1px solid #1f2937;border-radius:14px;padding:14px">
-                        <strong>主要角色关系图</strong>
-                        <div style="font-size:13px;color:var(--muted);margin-top:4px">信任 / 引导 / 利用</div>
-                    </div>
+                <a class="card" href="./story/story_myths.html">
+                    <h3>神话与派系历史</h3>
+                    <p>王朝守护神猴王与杨戬，以及三大派系历史索引。</p>
                 </a>
             </div>
+        </section>
+
+        <section>
+            <h2>派系历史</h2>
+            <ul>
+                <li><a href="./faction/faction_legion.html">军团历史</a>：北方部落分裂、瘟疫之夜、马库斯与萨奇。</li>
+                <li><a href="./faction/faction_dynasty.html">王朝历史</a>：十三部落与猴王、暗影球三支箭、暗影浩劫。</li>
+                <li><a href="./faction/faction_herald.html">先锋历史</a>：真博洛与陌生人、虚空之室、伊图的上位。</li>
+            </ul>
         </section>
     </main>
 

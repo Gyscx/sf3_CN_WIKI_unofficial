@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>发布主题 | Shadow Fight 3 中文 Wiki</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="./javascript/config.js"></script>
+    <script src="./javascript/local-auth.js"></script>
+    <script src="./javascript/supabase.js"></script>
+    <script src="./javascript/header-avatar.js"></script>
+    <script src="./javascript/logo-home.js"></script>
+    <script src="./javascript/theme.js"></script>
+</head>
+
+<body class="theme-accent page-codex creative-page publish-page">
+
+    <div id="loginModal" class="login-modal" style="display: none;">
+        <div class="login-box">
+            <h2>请先登录</h2>
+            <p>发布主题需要登录</p>
+            <div class="input-group">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
+            </div>
+            <div class="input-group">
+                <label for="loginPassword">密码</label>
+                <input type="password" id="loginPassword" placeholder="请输入密码">
+            </div>
+            <div class="login-buttons">
+                <button id="performLogin" class="login-btn">登录</button>
+                <button id="goToRegister" class="register-btn">注册账号</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="top">
+        <div class="logo"><img src="./images/Logo.png" alt="暗影格斗3" height="50"> </div>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="factions.html">派系</a>
+            <a href="guides.html">攻略</a>
+            <a href="codex.html">图鉴</a>
+            <a href="story.html">剧情</a>
+            <a href="./login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
+        </nav>
+        <div class="user-info" id="userInfo" style="display: none;">
+            欢迎， <span id="usernameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn">退出登录</button>
+        </div>
+    </header>
+
+    <main class="container publish-board">
+        <nav class="breadcrumb">
+            <a href="index.html">首页</a><span class="sep">›</span>
+            <a href="creative_plaza.html">创意广场</a><span class="sep">›</span>
+            发布主题
+        </nav>
+
+        <section class="publish-card">
+            <div class="publish-card-title">发布主题</div>
+            <div class="publish-card-body">
+                <input type="text" id="topicTitle" class="publish-title-input" maxlength="80"
+                    placeholder="在此输入标题，可根据下方相似主题核查是否存在重复主题">
+                <p class="muted publish-hint">发布后需管理员审核通过才会公开展示。</p>
+
+                <div class="editor-toolbar">
+                    <button type="button" title="加粗"><strong>B</strong></button>
+                    <button type="button" title="斜体"><em>I</em></button>
+                    <button type="button" title="下划线"><u>U</u></button>
+                    <span class="editor-divider"></span>
+                    <button type="button" title="列表">☰</button>
+                    <button type="button" title="图片">▧</button>
+                    <button type="button" title="链接">🔗</button>
+                    <span class="editor-spacer"></span>
+                    <span class="editor-counter" id="charCounter">0 / 1000</span>
+                </div>
+
+                <textarea id="topicContent" class="publish-editor" rows="14" maxlength="1000"
+                    placeholder="写下你的搭配思路、染色方案或创意……（最多 1000 字）"></textarea>
+
+                <div class="publish-attach">
+                    <button type="button" class="attach-btn" id="attachBtn">＋ 添加附件</button>
+                    <input type="file" id="topicImage" accept="image/*" style="display:none">
+                    <span class="muted" id="fileName"></span>
+                </div>
+
+                <div class="publish-footer">
+                    <button type="button" class="btn-green" id="submitBtn">发布主题</button>
+                    <p class="muted" id="publishStatus"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
+    </footer>
+
+    <script src="./javascript/profile.js"></script>
+    <script src="./javascript/publish_topic.js"></script>
+</body>
+
+</html>

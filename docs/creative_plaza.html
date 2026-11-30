@@ -65,35 +65,12 @@
             <button type="button" data-filter="approved">已发布</button>
         </div>
 
-        <section class="board-card board-publish" id="postFormCard">
+        <section class="board-card board-publish">
             <div class="board-publish-head">
                 <h2>新帖</h2>
                 <button type="button" class="btn-green" id="openPublishBtn">✎ 发布主题…</button>
             </div>
             <p class="muted" id="postLoginHint"></p>
-            <form id="postForm" style="display:none">
-                <div class="input-group">
-                    <label for="postCategory">主题分类</label>
-                    <select id="postCategory">
-                        <option value="套装搭配">套装搭配</option>
-                        <option value="染色方案">染色方案</option>
-                        <option value="武器外观">武器外观</option>
-                        <option value="其他创意">其他创意</option>
-                    </select>
-                </div>
-                <div class="input-group">
-                    <label for="postContent">帖子内容</label>
-                    <textarea id="postContent" rows="5" maxlength="1000" placeholder="写下你的搭配思路或创意……（最多 1000 字）" required></textarea>
-                    <div class="input-underline"></div>
-                    <p class="muted" id="charCounter">0 / 1000</p>
-                </div>
-                <div class="input-group">
-                    <label for="postImage">附加图片（可选）</label>
-                    <input type="file" id="postImage" accept="image/*">
-                </div>
-                <button type="submit" class="btn-green">发布帖子</button>
-                <p class="muted" id="postStatus"></p>
-            </form>
         </section>
 
         <section class="board-card board-list">

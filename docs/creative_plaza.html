@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>创意广场 | Shadow Fight 3 中文 Wiki</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="./javascript/config.js"></script>
+    <script src="./javascript/local-auth.js"></script>
+    <script src="./javascript/supabase.js"></script>
+    <script src="./javascript/header-avatar.js"></script>
+    <script src="./javascript/logo-home.js"></script>
+    <script src="./javascript/theme.js"></script>
+</head>
+
+<body class="theme-accent page-codex">
+
+    <!-- 登录模态框 -->
+    <div id="loginModal" class="login-modal" style="display: none;">
+        <div class="login-box">
+            <h2>请先登录</h2>
+            <p>登录后方可发布和查看创意广场帖子</p>
+            <div class="input-group">
+                <label for="loginUsername">邮箱</label>
+                <input type="email" id="loginUsername" placeholder="请输入邮箱">
+            </div>
+            <div class="input-group">
+                <label for="loginPassword">密码</label>
+                <input type="password" id="loginPassword" placeholder="请输入密码">
+            </div>
+            <div class="login-buttons">
+                <button id="performLogin" class="login-btn">登录</button>
+                <button id="goToRegister" class="register-btn">注册账号</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="top">
+        <div class="logo"><img src="./images/Logo.png" alt="暗影格斗3" height="50"> </div>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="factions.html">派系</a>
+            <a href="guides.html">攻略</a>
+            <a href="codex.html">图鉴</a>
+            <a href="story.html">剧情</a>
+            <a href="./login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
+        </nav>
+        <div class="user-info" id="userInfo" style="display: none;">
+            欢迎， <span id="usernameDisplay"></span>
+            <button id="logoutBtn" class="logout-btn">退出登录</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumb">
+            <a href="index.html">首页</a><span class="sep">›</span>
+            创意广场
+        </nav>
+
+        <h1>创意广场</h1>
+        <p class="muted">分享你的套装搭配、染色方案与创意。发帖后需管理员审核通过才会公开展示。</p>
+
+        <section class="form-card">
+            <form id="postForm">
+                <div class="input-group">
+                    <label for="postContent">发布内容</label>
+                    <textarea id="postContent" rows="4" placeholder="写下你的搭配思路或创意……" required></textarea>
+                    <div class="input-underline"></div>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">发布帖子</span>
+                </button>
+                <p class="muted" id="postStatus"></p>
+            </form>
+        </section>
+
+        <section style="margin-top: 32px;">
+            <h2>帖子列表</h2>
+            <ul id="postList" class="poll-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
+    </footer>
+
+    <script src="./javascript/profile.js"></script>
+    <script src="./javascript/creative.js"></script>
+</body>
+
+</html>

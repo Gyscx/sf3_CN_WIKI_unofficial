@@ -1,4 +1,4 @@
-// 图鉴数据：按图片文件名映射（保留用户自定义的中文普通套装名）
+// 图鉴数据：按图片文件名映射（保留用户自定义中文名称）
 window.CODEX_SETS = [
     {
         "id": 101,
@@ -1473,6 +1473,506 @@ window.CODEX_SETS = [
         "ranged": {
             "name": "荒原蜻蜓",
             "image": "images/set_heralds/rare_sets/0740Wasteland Dragonfly.webp"
+        }
+    },
+    {
+        "id": 801,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Kagun's Woolfell",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "咖刚羊皮铠",
+            "image": "images/set_legion/epic_sets/0110Kagun's Woolfell.webp"
+        },
+        "weapon": {
+            "name": "华丽双手剑",
+            "image": "images/set_legion/epic_sets/0120Ornate Two-Hander.webp"
+        },
+        "helmet": {
+            "name": "咖刚牛角盔",
+            "image": "images/set_legion/epic_sets/0130Kagun's Horns.webp"
+        },
+        "ranged": {
+            "name": "黑色狙弩",
+            "image": "images/set_legion/epic_sets/0140Black Strike.webp"
+        }
+    },
+    {
+        "id": 802,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Laminar Cuirass",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "铁板胸甲",
+            "image": "images/set_legion/epic_sets/0210Laminar Cuirass.webp"
+        },
+        "weapon": {
+            "name": "明暗双剑",
+            "image": "images/set_legion/epic_sets/0220Ash and Light.webp"
+        },
+        "helmet": {
+            "name": "胸甲骑兵战盔",
+            "image": "images/set_legion/epic_sets/0230Cuirassier Helm.webp"
+        },
+        "ranged": {
+            "name": "死亡陷阱",
+            "image": "images/set_legion/epic_sets/0240Death Grip.webp"
+        }
+    },
+    {
+        "id": 803,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Lupine Plate",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "狼毛胸甲",
+            "image": "images/set_legion/epic_sets/0310Lupine Plate.webp"
+        },
+        "weapon": {
+            "name": "古式大剑",
+            "image": "images/set_legion/epic_sets/0320Old-Timer.webp"
+        },
+        "helmet": {
+            "name": "刚硬面盔",
+            "image": "images/set_legion/epic_sets/0330Rigid Barbute.webp"
+        },
+        "ranged": {
+            "name": "嗜杀短矛",
+            "image": "images/set_legion/epic_sets/0340Bloodthirst.webp"
+        }
+    },
+    {
+        "id": 804,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Mariner's Coat",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "海军战衣",
+            "image": "images/set_legion/epic_sets/0410Mariner's Coat.webp"
+        },
+        "weapon": {
+            "name": "暴风锤",
+            "image": "images/set_legion/epic_sets/0420Storm Hammer.webp"
+        },
+        "helmet": {
+            "name": "三角帽",
+            "image": "images/set_legion/epic_sets/0430Tricorne.webp"
+        },
+        "ranged": {
+            "name": "腐蚀之枪",
+            "image": "images/set_legion/epic_sets/0440Rusty Rascal.webp"
+        }
+    },
+    {
+        "id": 805,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Commandant",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "指挥官铠甲",
+            "image": "images/set_legion/epic_sets/0510Commandant.webp"
+        },
+        "weapon": {
+            "name": "夜魇双斧",
+            "image": "images/set_legion/epic_sets/0520Nightbanes.webp"
+        },
+        "helmet": {
+            "name": "决胜头盔",
+            "image": "images/set_legion/epic_sets/0530Determination Point.webp"
+        },
+        "ranged": {
+            "name": "猩红飞刀",
+            "image": "images/set_legion/epic_sets/0540Scarlet Blades.webp"
+        }
+    },
+    {
+        "id": 806,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Stigmata",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "圣痕",
+            "image": "images/set_legion/epic_sets/0610Stigmata.webp"
+        },
+        "weapon": {
+            "name": "尖刺大佬",
+            "image": "images/set_legion/epic_sets/0620Spikey And Big Guy.webp"
+        },
+        "helmet": {
+            "name": "盲目怒火",
+            "image": "images/set_legion/epic_sets/0630Blind Rage.webp"
+        },
+        "ranged": {
+            "name": "割颌枪",
+            "image": "images/set_legion/epic_sets/0640Cutjaw.webp"
+        }
+    },
+    {
+        "id": 901,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Dragon Jacket",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "威龙夹克",
+            "image": "images/set_dynasty/epic_sets/0110Dragon Jacket.webp"
+        },
+        "weapon": {
+            "name": "飞旋莲花链",
+            "image": "images/set_dynasty/epic_sets/0120Aerial Lotus.webp"
+        },
+        "helmet": {
+            "name": "蛇纹头盔",
+            "image": "images/set_dynasty/epic_sets/0130Serpentine Cap.webp"
+        },
+        "ranged": {
+            "name": "镶金飞匕",
+            "image": "images/set_dynasty/epic_sets/0140Gilded Daggers.webp"
+        }
+    },
+    {
+        "id": 902,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Prefect's Robe",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "长官制服",
+            "image": "images/set_dynasty/epic_sets/0210Prefect's Robe.webp"
+        },
+        "weapon": {
+            "name": "重型双节棍",
+            "image": "images/set_dynasty/epic_sets/0220Weightened Nunchaku.webp"
+        },
+        "helmet": {
+            "name": "核仁头盔",
+            "image": "images/set_dynasty/epic_sets/0230Kernel Casque.webp"
+        },
+        "ranged": {
+            "name": "波浪割刃",
+            "image": "images/set_dynasty/epic_sets/0240Wave Cutters.webp"
+        }
+    },
+    {
+        "id": 903,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Inwrought Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "饰带铠甲",
+            "image": "images/set_dynasty/epic_sets/0310Inwrought Armor.webp"
+        },
+        "weapon": {
+            "name": "金头棒",
+            "image": "images/set_dynasty/epic_sets/0320Gilded Staff.webp"
+        },
+        "helmet": {
+            "name": "环沿垂帽",
+            "image": "images/set_dynasty/epic_sets/0330Cycle Armet.webp"
+        },
+        "ranged": {
+            "name": "御赐大弓",
+            "image": "images/set_dynasty/epic_sets/0340Emperor's Vow.webp"
+        }
+    },
+    {
+        "id": 904,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Fine Raiment",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "精制战衣",
+            "image": "images/set_dynasty/epic_sets/0410Fine Raiment.webp"
+        },
+        "weapon": {
+            "name": "鹤翼飞镖",
+            "image": "images/set_dynasty/epic_sets/0420Crane's Wings.webp"
+        },
+        "helmet": {
+            "name": "裹巾",
+            "image": "images/set_dynasty/epic_sets/0430Wrapped Kui.webp"
+        },
+        "ranged": {
+            "name": "月神环刃",
+            "image": "images/set_dynasty/epic_sets/0440Luna Chakrams.webp"
+        }
+    },
+    {
+        "id": 905,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Sea Guard Plates",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "海上守卫铠甲",
+            "image": "images/set_dynasty/epic_sets/0510Sea Guard Plates.webp"
+        },
+        "weapon": {
+            "name": "金蕊刀",
+            "image": "images/set_dynasty/epic_sets/0520Golden Bud.webp"
+        },
+        "helmet": {
+            "name": "水手帽",
+            "image": "images/set_dynasty/epic_sets/0530Sailor Cap.webp"
+        },
+        "ranged": {
+            "name": "太阳花炸弹",
+            "image": "images/set_dynasty/epic_sets/0540Solar Bombs.webp"
+        }
+    },
+    {
+        "id": 906,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Revolution",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "征程战衣",
+            "image": "images/set_dynasty/epic_sets/0610Revolution.webp"
+        },
+        "weapon": {
+            "name": "上古双钩",
+            "image": "images/set_dynasty/epic_sets/0620Ancient Legacy.webp"
+        },
+        "helmet": {
+            "name": "勇气头盔",
+            "image": "images/set_dynasty/epic_sets/0630Courage.webp"
+        },
+        "ranged": {
+            "name": "星星飞镖球",
+            "image": "images/set_dynasty/epic_sets/0640Stars.webp"
+        }
+    },
+    {
+        "id": 907,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Solar Flare",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "耀斑",
+            "image": "images/set_dynasty/epic_sets/0710Solar Flare.webp"
+        },
+        "weapon": {
+            "name": "帝国珍珠",
+            "image": "images/set_dynasty/epic_sets/0720Imperial Pearls.webp"
+        },
+        "helmet": {
+            "name": "熔化射线",
+            "image": "images/set_dynasty/epic_sets/0730Melting Rays.webp"
+        },
+        "ranged": {
+            "name": "翡翠弓箭",
+            "image": "images/set_dynasty/epic_sets/0740Emerald Straw.webp"
+        }
+    },
+    {
+        "id": 1001,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Thick Plackart",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "厚重大衣",
+            "image": "images/set_heralds/epic_sets/0110Thick Plackart.webp"
+        },
+        "weapon": {
+            "name": "命运断言者",
+            "image": "images/set_heralds/epic_sets/0120Fate Slicer.webp"
+        },
+        "helmet": {
+            "name": "光明假面",
+            "image": "images/set_heralds/epic_sets/0130Bright Kabuto.webp"
+        },
+        "ranged": {
+            "name": "绯红之死",
+            "image": "images/set_heralds/epic_sets/0140Crimson Death.webp"
+        }
+    },
+    {
+        "id": 1002,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Heralds' Raiment",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "先锋战衣",
+            "image": "images/set_heralds/epic_sets/0210Heralds' Raiment.webp"
+        },
+        "weapon": {
+            "name": "紫色削皮刀",
+            "image": "images/set_heralds/epic_sets/0220Purple Peeler.webp"
+        },
+        "helmet": {
+            "name": "冠饰头罩",
+            "image": "images/set_heralds/epic_sets/0230Crested Cover.webp"
+        },
+        "ranged": {
+            "name": "红箭镖",
+            "image": "images/set_heralds/epic_sets/0240Red Arrow.webp"
+        }
+    },
+    {
+        "id": 1003,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Ghost Doublet",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "幽灵紧身衣",
+            "image": "images/set_heralds/epic_sets/0310Ghost Doublet.webp"
+        },
+        "weapon": {
+            "name": "黑暗双钗",
+            "image": "images/set_heralds/epic_sets/0320Dark Cogs.webp"
+        },
+        "helmet": {
+            "name": "白色裹面",
+            "image": "images/set_heralds/epic_sets/0330Lunar Shroud.webp"
+        },
+        "ranged": {
+            "name": "耀眼手里剑",
+            "image": "images/set_heralds/epic_sets/0340Bright Shurikens.webp"
+        }
+    },
+    {
+        "id": 1004,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Feldsher's Uniform",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "医护制服",
+            "image": "images/set_heralds/epic_sets/0410Feldsher's Uniform.webp"
+        },
+        "weapon": {
+            "name": "暗影穿心刀",
+            "image": "images/set_heralds/epic_sets/0420Shadow Piercer.webp"
+        },
+        "helmet": {
+            "name": "医护面具",
+            "image": "images/set_heralds/epic_sets/0430Feldsher's Mask.webp"
+        },
+        "ranged": {
+            "name": "苦海无边",
+            "image": "images/set_heralds/epic_sets/0440Endless Pain.webp"
+        }
+    },
+    {
+        "id": 1005,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Volcanic Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "火山铠甲",
+            "image": "images/set_heralds/epic_sets/0510Volcanic Armor.webp"
+        },
+        "weapon": {
+            "name": "荧光爪刃",
+            "image": "images/set_heralds/epic_sets/0520Iridescent Slicers.webp"
+        },
+        "helmet": {
+            "name": "熔岩面罩",
+            "image": "images/set_heralds/epic_sets/0530Lava Muzzle.webp"
+        },
+        "ranged": {
+            "name": "鳍形环刃",
+            "image": "images/set_heralds/epic_sets/0540Edged Fin.webp"
+        }
+    },
+    {
+        "id": 1006,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Saccadic Masking",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "扫视面具",
+            "image": "images/set_heralds/epic_sets/0610Saccadic Masking.webp"
+        },
+        "weapon": {
+            "name": "短柄战镰",
+            "image": "images/set_heralds/epic_sets/0620Accusers.webp"
+        },
+        "helmet": {
+            "name": "定神头盔",
+            "image": "images/set_heralds/epic_sets/0630Neurovisor.webp"
+        },
+        "ranged": {
+            "name": "大型地雷",
+            "image": "images/set_heralds/epic_sets/0640Massive Mines.webp"
+        }
+    },
+    {
+        "id": 1007,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Version 707",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "707型铠甲",
+            "image": "images/set_heralds/epic_sets/0710Version 707.webp"
+        },
+        "weapon": {
+            "name": "响尾蛇",
+            "image": "images/set_heralds/epic_sets/0720Rattlesnakes.webp"
+        },
+        "helmet": {
+            "name": "调制器",
+            "image": "images/set_heralds/epic_sets/0730Modulator.webp"
+        },
+        "ranged": {
+            "name": "移除小夜曲",
+            "image": "images/set_heralds/epic_sets/0740Removal Serenade.webp"
         }
     }
 ];

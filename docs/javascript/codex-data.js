@@ -207,7 +207,7 @@ window.CODEX_SETS = [
         "name": "军团之王",
         "image": "images/set_legion/legendary_sets/0900Ancient_Overlord.webp",
         "bonus": "你进行悲伤祈祷,这使你得以施展强大的范围攻击,并向敌人释放愤怒的魂灵",
-        "link": "codex/codex_ancient_overlord.html",
+        "link": "codex/codex_king.html",
         "armor": {
             "name": "骸骨之声",
             "image": "images/set_legion/legendary_sets/0910Voice of the Bones.webp"
@@ -1973,6 +1973,106 @@ window.CODEX_SETS = [
         "ranged": {
             "name": "移除小夜曲",
             "image": "images/set_heralds/epic_sets/0740Removal Serenade.webp"
+        }
+    },
+    {
+        "id": 1101,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "光明君主",
+        "image": "images/set_legion/legendary_sets/1800Monarch of Light.webp",
+        "bonus": "掌控光之力量，驱散暗影，将敌人踩在脚下",
+        "link": "",
+        "armor": {
+            "name": "光明仁慈",
+            "image": "images/set_legion/legendary_sets/1810Light's Mercy.webp"
+        },
+        "weapon": {
+            "name": "信仰巅峰",
+            "image": "images/set_legion/legendary_sets/1820Pinnacle of Faith.webp"
+        },
+        "helmet": {
+            "name": "天界王冠",
+            "image": "images/set_legion/legendary_sets/1830Heavenly Crown.webp"
+        },
+        "ranged": {
+            "name": "光明之刺",
+            "image": "images/set_legion/legendary_sets/1840Spike of Light.webp"
+        }
+    },
+    {
+        "id": 1102,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "北境酋长",
+        "image": "images/set_legion/legendary_sets/1900Chieftain of the North.webp",
+        "bonus": "敕命火焰之力，化身为熊，召唤灵魂助力，将狂战士的怒火倾泻于对手之上",
+        "link": "",
+        "armor": {
+            "name": "烈焰之幕",
+            "image": "images/set_legion/legendary_sets/1910Shroud of Fire.webp"
+        },
+        "weapon": {
+            "name": "君主的覆灭",
+            "image": "images/set_legion/legendary_sets/1920Monarch's Demise.webp"
+        },
+        "helmet": {
+            "name": "王冠吞噬者",
+            "image": "images/set_legion/legendary_sets/1930Crown Devourer.webp"
+        },
+        "ranged": {
+            "name": "小小麻雀",
+            "image": "images/set_legion/legendary_sets/1940Little Sparrows.webp"
+        }
+    },
+    {
+        "id": 1103,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "暗夜勇士",
+        "image": "images/Legion.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "教义护铠",
+            "image": "images/set_legion/legendary_sets/2010Dogma.webp"
+        },
+        "weapon": {
+            "name": "光刃剑",
+            "image": "images/set_legion/legendary_sets/2020Light Brim.webp"
+        },
+        "helmet": {
+            "name": "黑亮头盔",
+            "image": "images/set_legion/legendary_sets/2030Shiny Darkness.webp"
+        },
+        "ranged": {
+            "name": "黑色陷阱",
+            "image": "images/set_legion/legendary_sets/2040Black Maw.webp"
+        }
+    },
+    {
+        "id": 1104,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "北境领袖",
+        "image": "images/Legion.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "耍焰者",
+            "image": "images/set_legion/legendary_sets/2110Flame Charmer.webp"
+        },
+        "weapon": {
+            "name": "炎斗魂之歌",
+            "image": "images/set_legion/legendary_sets/2120Drevar Songs.webp"
+        },
+        "helmet": {
+            "name": "火热北境",
+            "image": "images/set_legion/legendary_sets/2130Fiery North.webp"
+        },
+        "ranged": {
+            "name": "林地狼群",
+            "image": "images/set_legion/legendary_sets/2140Woodland Wolves.webp"
         }
     }
 ];

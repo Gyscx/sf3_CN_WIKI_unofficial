@@ -52,9 +52,11 @@
             let html = '<div class="set-table-wrapper"><table class="set-table">' +
                 '<tr><th>套装图标</th><th>加成</th><th>近战武器</th><th>盔甲</th><th>头盔</th><th>远程武器</th></tr>';
             rows.forEach(function (set) {
-                const fallback = !set.image && factionIcon(set.faction);
+                const fallback = !set.image && !set.placeholder && factionIcon(set.faction);
                 let iconCell = '';
-                if (set.image) {
+                if (set.placeholder) {
+                    iconCell = '<span class="span_size"></span>';
+                } else if (set.image) {
                     const name = set.link
                         ? '<a href="' + escapeHtml(set.link) + '"><span class="span_size">' + escapeHtml(set.name) + '</span></a>'
                         : '<span class="span_size">' + escapeHtml(set.name) + '</span>';

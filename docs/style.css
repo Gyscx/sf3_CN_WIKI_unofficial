@@ -2205,6 +2205,19 @@ footer {
     text-align: center;
 }
 
+.set-table td.td_center img.set-icon-fallback {
+    display: block;
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.set-table td.set-icon-cell {
+    vertical-align: middle;
+    text-align: center;
+}
+
 .set-table .p_size {
     text-align: center;
 }
@@ -2750,6 +2763,10 @@ footer {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 16px;
+}
+
+.codex-list {
+    width: 100%;
 }
 
 .codex-card {

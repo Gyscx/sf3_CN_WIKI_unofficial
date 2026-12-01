@@ -1,428 +1,953 @@
-// 图鉴数据：军团传奇套装（当前仅有这一组数据，其他分类留空）
+// 图鉴数据：军团传奇套装 + 军团普通套装（按图片文件名映射）
 window.CODEX_SETS = [
     {
-        "id": 1,
+        "id": 101,
         "faction": "legion",
         "rarity": "legendary",
         "name": "瘟疫清理者",
-        "image": "images/set_legion/Scourge_Liquidator.webp",
-        "link": "codex/codex_scourge_liquidator.html",
+        "image": "images/set_legion/legendary_sets/0100Scourge_Liquidator.webp",
         "bonus": "你燃烧对手的暗影能量以造成更多伤害并治疗自己",
-        "helmet": {
-            "name": "清理者头盔",
-            "image": "images/set_legion/Liquidators_Headpiece.webp"
-        },
+        "link": "codex/codex_scourge_liquidator.html",
         "armor": {
             "name": "清理者冲锋衣",
-            "image": "images/set_legion/Liquidators_Hardshell.webp"
+            "image": "images/set_legion/legendary_sets/0110Liquidators_Hardshell.webp"
         },
         "weapon": {
             "name": "霹雳双剑",
-            "image": "images/set_legion/Ripping_Kit.webp"
+            "image": "images/set_legion/legendary_sets/0120Ripping_Kit.webp"
+        },
+        "helmet": {
+            "name": "清理者头盔",
+            "image": "images/set_legion/legendary_sets/0130Liquidators_Headpiece.webp"
         },
         "ranged": {
             "name": "切弩",
-            "image": "images/set_legion/Slicing_Crossbow.webp"
+            "image": "images/set_legion/legendary_sets/0140Slicing_Crossbow.webp"
         }
     },
     {
-        "id": 2,
+        "id": 102,
         "faction": "legion",
         "rarity": "legendary",
         "name": "好战者",
-        "image": "images/set_legion/Warmonger.webp",
-        "link": "codex/codex_warmonger.html",
+        "image": "images/set_legion/legendary_sets/0200Warmonger.webp",
         "bonus": "你可以以更快的速度进入暗影之体状态,这会给你带来多种额外的好处",
-        "helmet": {
-            "name": "战斗头盔",
-            "image": "images/set_legion/Warface.webp"
-        },
+        "link": "codex/codex_warmonger.html",
         "armor": {
             "name": "战神铠甲",
-            "image": "images/set_legion/Warlord's Plates.webp"
+            "image": "images/set_legion/legendary_sets/0210Warlord's Plates.webp"
         },
         "weapon": {
             "name": "碎骨双锤",
-            "image": "images/set_legion/Bonecrushers.webp"
+            "image": "images/set_legion/legendary_sets/0220Bonecrushers.webp"
+        },
+        "helmet": {
+            "name": "战斗头盔",
+            "image": "images/set_legion/legendary_sets/0230Warface.webp"
         },
         "ranged": {
             "name": "镶金飞刀",
-            "image": "images/set_legion/Gilded Blades.webp"
+            "image": "images/set_legion/legendary_sets/0240Gilded Blades.webp"
         }
     },
     {
-        "id": 3,
+        "id": 103,
         "faction": "legion",
         "rarity": "legendary",
         "name": "长老之狮",
-        "image": "images/set_legion/Elders_lion.webp",
-        "link": "codex/codex_elders_lion.html",
+        "image": "images/set_legion/legendary_sets/0300Elders_lion.webp",
         "bonus": "使用咆哮让你的对手眩晕、降下大量闪电,为长老复仇!",
-        "helmet": {
-            "name": "雄狮头盔",
-            "image": "images/set_legion/Lion's Gaze.webp"
-        },
+        "link": "codex/codex_elders_lion.html",
         "armor": {
             "name": "傲狮铠甲",
-            "image": "images/set_legion/Lion's Pride.webp"
+            "image": "images/set_legion/legendary_sets/0310Lion's Pride.webp"
         },
         "weapon": {
             "name": "日光长矛",
-            "image": "images/set_legion/Sun Splinter.webp"
+            "image": "images/set_legion/legendary_sets/0320Sun Splinter.webp"
+        },
+        "helmet": {
+            "name": "雄狮头盔",
+            "image": "images/set_legion/legendary_sets/0330Lion's Gaze.webp"
         },
         "ranged": {
             "name": "镶金飞斧",
-            "image": "images/set_legion/Gilded Hatchets.webp"
+            "image": "images/set_legion/legendary_sets/0340Gilded Hatchets.webp"
         }
     },
     {
-        "id": 4,
+        "id": 104,
         "faction": "legion",
         "rarity": "legendary",
         "name": "活着的传奇",
-        "image": "images/set_legion/Living_Legend.webp",
-        "link": "codex/codex_living_legend.html",
+        "image": "images/set_legion/legendary_sets/0400Living_Legend.webp",
         "bonus": "你受到报还之盾的保护,报还之盾可以爆炸并击倒你的对手",
-        "helmet": {
-            "name": "勇者头盔",
-            "image": "images/set_legion/Valor's Headpiece.webp"
-        },
+        "link": "codex/codex_living_legend.html",
         "armor": {
             "name": "勇者之铠",
-            "image": "images/set_legion/Valor's Might.webp"
+            "image": "images/set_legion/legendary_sets/0410Valor's Might.webp"
         },
         "weapon": {
             "name": "先祖之忿",
-            "image": "images/set_legion/Ancestors' Wrath.webp"
+            "image": "images/set_legion/legendary_sets/0420Ancestors' Wrath.webp"
+        },
+        "helmet": {
+            "name": "勇者头盔",
+            "image": "images/set_legion/legendary_sets/0430Valor's Headpiece.webp"
         },
         "ranged": {
             "name": "黑曜石刺矛",
-            "image": "images/set_legion/Obsidian Strike.webp"
+            "image": "images/set_legion/legendary_sets/0440Obsidian Strike.webp"
         }
     },
     {
-        "id": 5,
+        "id": 105,
         "faction": "legion",
         "rarity": "legendary",
         "name": "让位者",
-        "image": "images/set_legion/Abdicator.webp",
-        "link": "codex/codex_abdicator.html",
+        "image": "images/set_legion/legendary_sets/0500Abdicator.webp",
         "bonus": "光明之力使你获得进攻与防御性技能,并在你受到致命伤害时保护你",
-        "helmet": {
-            "name": "精品头盔",
-            "image": "images/set_legion/Higher Calling.webp"
-        },
+        "link": "codex/codex_abdicator.html",
         "armor": {
             "name": "天谴之铠",
-            "image": "images/set_legion/Divine Retribution.webp"
+            "image": "images/set_legion/legendary_sets/0510Divine Retribution.webp"
         },
         "weapon": {
             "name": "裁决之剑",
-            "image": "images/set_legion/Arbitrator.webp"
+            "image": "images/set_legion/legendary_sets/0520Arbitrator.webp"
+        },
+        "helmet": {
+            "name": "精品头盔",
+            "image": "images/set_legion/legendary_sets/0530Higher Calling.webp"
         },
         "ranged": {
             "name": "宽恕手枪",
-            "image": "images/set_legion/Mercy.webp"
+            "image": "images/set_legion/legendary_sets/0540Mercy.webp"
         }
     },
     {
-        "id": 6,
+        "id": 106,
         "faction": "legion",
         "rarity": "legendary",
         "name": "冷凝清除者",
-        "image": "images/set_legion/Condensing_Eraser.webp",
-        "link": "codex/codex_condensing_eraser.html",
+        "image": "images/set_legion/legendary_sets/0600Condensing_Eraser.webp",
         "bonus": "你使用先进的暗影科技,可以通过蓄电瘫痪你的对手",
-        "helmet": {
-            "name": "光环",
-            "image": "images/set_legion/Aura.webp"
-        },
+        "link": "codex/codex_condensing_eraser.html",
         "armor": {
             "name": "金光闪耀",
-            "image": "images/set_legion/Shine.webp"
+            "image": "images/set_legion/legendary_sets/0610Shine.webp"
         },
         "weapon": {
             "name": "定时炸弹",
-            "image": "images/set_legion/Final Countdown.webp"
+            "image": "images/set_legion/legendary_sets/0620Final Countdown.webp"
+        },
+        "helmet": {
+            "name": "光环",
+            "image": "images/set_legion/legendary_sets/0630Aura.webp"
         },
         "ranged": {
             "name": "城堡",
-            "image": "images/set_legion/Citadel.webp"
+            "image": "images/set_legion/legendary_sets/0640Citadel.webp"
         }
     },
     {
-        "id": 7,
+        "id": 107,
         "faction": "legion",
         "rarity": "legendary",
         "name": "狼首领",
-        "image": "images/set_legion/Wolf_Leader.webp",
-        "link": "codex/codex_wolf_leader.html",
+        "image": "images/set_legion/legendary_sets/0700Wolf_Leader.webp",
         "bonus": "你可以施加撕裂效果,在对手移动时对其造成伤害,并通过号角强化这一效果",
-        "helmet": {
-            "name": "群体法则",
-            "image": "images/set_legion/Law of the Pack.webp"
-        },
+        "link": "codex/codex_wolf_leader.html",
         "armor": {
             "name": "首领的誓言",
-            "image": "images/set_legion/Leader's Oath.webp"
+            "image": "images/set_legion/legendary_sets/0710Leader's Oath.webp"
         },
         "weapon": {
             "name": "炎斗魂之心",
-            "image": "images/set_legion/Drevar's Heart.webp"
+            "image": "images/set_legion/legendary_sets/0720Drevar's Heart.webp"
+        },
+        "helmet": {
+            "name": "群体法则",
+            "image": "images/set_legion/legendary_sets/0730Law of the Pack.webp"
         },
         "ranged": {
             "name": "银牙",
-            "image": "images/set_legion/Silver Tooth.webp"
+            "image": "images/set_legion/legendary_sets/0740Silver Tooth.webp"
         }
     },
     {
-        "id": 8,
+        "id": 108,
         "faction": "legion",
         "rarity": "legendary",
         "name": "战斗坑冠军",
-        "image": "images/set_legion/Champion_of_the_Pit.webp",
-        "link": "codex/codex_champion_of_the_pit.html",
+        "image": "images/set_legion/legendary_sets/0800Champion_of_the_Pit.webp",
         "bonus": "你厌恶远程武器,经常造成暴击,且可以降低对手的防御",
-        "helmet": {
-            "name": "熊之丛林",
-            "image": "images/set_legion/Bear's Thicket.webp"
-        },
+        "link": "codex/codex_champion_of_the_pit.html",
         "armor": {
             "name": "重生",
-            "image": "images/set_legion/Born Again.webp"
+            "image": "images/set_legion/legendary_sets/0810Born Again.webp"
         },
         "weapon": {
             "name": "怒火与嗜咬",
-            "image": "images/set_legion/Fury and Bitey.webp"
+            "image": "images/set_legion/legendary_sets/0820Fury and Bitey.webp"
+        },
+        "helmet": {
+            "name": "熊之丛林",
+            "image": "images/set_legion/legendary_sets/0830Bear's Thicket.webp"
         },
         "ranged": {
             "name": "只是奖杯",
-            "image": "images/set_legion/Just A Trophy.webp"
+            "image": "images/set_legion/legendary_sets/0840Just A Trophy.webp"
         }
     },
     {
-        "id": 9,
+        "id": 109,
         "faction": "legion",
         "rarity": "legendary",
         "name": "军团之王",
-        "image": "images/set_legion/Ancient_Overlord.webp",
-        "link": "codex/codex_ancient_overlord.html",
+        "image": "images/set_legion/legendary_sets/0900Ancient_Overlord.webp",
         "bonus": "你进行悲伤祈祷,这使你得以施展强大的范围攻击,并向敌人释放愤怒的魂灵",
-        "helmet": {
-            "name": "永恒呜咽",
-            "image": "images/set_legion/Moan of Eternity.webp"
-        },
+        "link": "codex/codex_ancient_overlord.html",
         "armor": {
             "name": "骸骨之声",
-            "image": "images/set_legion/Voice of the Bones.webp"
+            "image": "images/set_legion/legendary_sets/0910Voice of the Bones.webp"
         },
         "weapon": {
             "name": "不朽",
-            "image": "images/set_legion/Immortality.webp"
+            "image": "images/set_legion/legendary_sets/0920Immortality.webp"
+        },
+        "helmet": {
+            "name": "永恒呜咽",
+            "image": "images/set_legion/legendary_sets/0930Moan of Eternity.webp"
         },
         "ranged": {
             "name": "王之悲恸",
-            "image": "images/set_legion/Kings' Grief.webp"
+            "image": "images/set_legion/legendary_sets/0940Kings' Grief.webp"
         }
     },
     {
-        "id": 10,
+        "id": 110,
         "faction": "legion",
         "rarity": "legendary",
         "name": "玛格玛利翁之手",
-        "image": "images/set_legion/Hand_of_Magmarion.webp",
-        "link": "codex/codex_hand_of_magmarion.html",
+        "image": "images/set_legion/legendary_sets/1000Hand_of_Magmarion.webp",
         "bonus": "你用暗影能量饲喂了一把活体火焰巨剑,并在战斗中获得了他的技能",
-        "helmet": {
-            "name": "被遗忘的英雄",
-            "image": "images/set_legion/Forgotten Hero.webp"
-        },
+        "link": "codex/codex_hand_of_magmarion.html",
         "armor": {
             "name": "火之法则",
-            "image": "images/set_legion/Law of Fire.webp"
+            "image": "images/set_legion/legendary_sets/1010Law of Fire.webp"
         },
         "weapon": {
             "name": "玛格玛利翁",
-            "image": "images/set_legion/Magmarion.webp"
+            "image": "images/set_legion/legendary_sets/1020Magmarion.webp"
+        },
+        "helmet": {
+            "name": "被遗忘的英雄",
+            "image": "images/set_legion/legendary_sets/1030Forgotten Hero.webp"
         },
         "ranged": {
             "name": "勇者之志",
-            "image": "images/set_legion/Warrior's Will.webp"
+            "image": "images/set_legion/legendary_sets/1040Warrior's Will.webp"
         }
     },
     {
-        "id": 11,
+        "id": 111,
         "faction": "legion",
         "rarity": "legendary",
         "name": "暗影巨人",
-        "image": "images/set_legion/Shadow_colossus.webp",
-        "link": "codex/codex_shadow_colossus.html",
+        "image": "images/set_legion/legendary_sets/1100Shadow_colossus.webp",
         "bonus": "强化自身暗影招式,让地动山摇,矛如雨下",
-        "helmet": {
-            "name": "指挥官花冠",
-            "image": "images/set_legion/Commander's Wreath.webp"
-        },
+        "link": "codex/codex_shadow_colossus.html",
         "armor": {
             "name": "囚犯之心",
-            "image": "images/set_legion/Inmate's Heart.webp"
+            "image": "images/set_legion/legendary_sets/1110Inmate's Heart.webp"
         },
         "weapon": {
             "name": "夜猎者",
-            "image": "images/set_legion/Nightstalker.webp"
+            "image": "images/set_legion/legendary_sets/1120Nightstalker.webp"
+        },
+        "helmet": {
+            "name": "指挥官花冠",
+            "image": "images/set_legion/legendary_sets/1130Commander's Wreath.webp"
         },
         "ranged": {
             "name": "火焰神弓",
-            "image": "images/set_legion/Fire Lord.webp"
+            "image": "images/set_legion/legendary_sets/1140Fire Lord.webp"
         }
     },
     {
-        "id": 12,
+        "id": 112,
         "faction": "legion",
         "rarity": "legendary",
         "name": "钢铁猎犬",
-        "image": "images/set_legion/Steel_hound.webp",
-        "link": "codex/codex_steel_hound.html",
+        "image": "images/set_legion/legendary_sets/1200Steel_hound.webp",
         "bonus": "在守备阶段积累火焰能量,并在逐击阶段向对手释放火焰地狱",
-        "helmet": {
-            "name": "警惕哨兵",
-            "image": "images/set_legion/Vigilant Sentinel.webp"
-        },
+        "link": "codex/codex_steel_hound.html",
         "armor": {
             "name": "钢铁之心",
-            "image": "images/set_legion/Steel Heart.webp"
+            "image": "images/set_legion/legendary_sets/1210Steel Heart.webp"
         },
         "weapon": {
             "name": "巨人克星",
-            "image": "images/set_legion/Bane of Giants.webp"
+            "image": "images/set_legion/legendary_sets/1220Bane of Giants.webp"
+        },
+        "helmet": {
+            "name": "警惕哨兵",
+            "image": "images/set_legion/legendary_sets/1230Vigilant Sentinel.webp"
         },
         "ranged": {
             "name": "北境召唤",
-            "image": "images/set_legion/Call of the North.webp"
+            "image": "images/set_legion/legendary_sets/1240Call of the North.webp"
         }
     },
     {
-        "id": 13,
+        "id": 113,
         "faction": "legion",
         "rarity": "legendary",
         "name": "暮光射手",
-        "image": "images/set_legion/Twilight_marksman.webp",
-        "link": "codex/codex_twilight_marksman.html",
+        "image": "images/set_legion/legendary_sets/1300Twilight_marksman.webp",
         "bonus": "离对手远点,并向他们倾泻子弹",
-        "helmet": {
-            "name": "月下阴影",
-            "image": "images/set_legion/Moonlight Shade.webp"
-        },
+        "link": "codex/codex_twilight_marksman.html",
         "armor": {
             "name": "暗影斗篷",
-            "image": "images/set_legion/Mantle of Shadows.webp"
+            "image": "images/set_legion/legendary_sets/1310Mantle of Shadows.webp"
         },
         "weapon": {
             "name": "约瑟芬二世",
-            "image": "images/set_legion/Josephine the Second.webp"
+            "image": "images/set_legion/legendary_sets/1320Josephine the Second.webp"
+        },
+        "helmet": {
+            "name": "月下阴影",
+            "image": "images/set_legion/legendary_sets/1330Moonlight Shade.webp"
         },
         "ranged": {
             "name": "暗夜雷霆",
-            "image": "images/set_legion/Night Thunder.webp"
+            "image": "images/set_legion/legendary_sets/1340Night Thunder.webp"
         }
     },
     {
-        "id": 14,
+        "id": 114,
         "faction": "legion",
         "rarity": "legendary",
         "name": "天界蛮王",
-        "image": "images/set_legion/Celestial_konung.webp",
-        "link": "codex/codex_celestial_konung.html",
+        "image": "images/set_legion/legendary_sets/1400Celestial_konung.webp",
         "bonus": "与雪豹成为朋友,向敌人倾泻冰刃的冰雹!",
-        "helmet": {
-            "name": "永恒枝桠",
-            "image": "images/set_legion/Branches of Eternity.webp"
-        },
+        "link": "codex/codex_celestial_konung.html",
         "armor": {
             "name": "反叛之心",
-            "image": "images/set_legion/Rebel Heart.webp"
+            "image": "images/set_legion/legendary_sets/1410Rebel Heart.webp"
         },
         "weapon": {
             "name": "冰霜獠牙",
-            "image": "images/set_legion/Frost Fangs.webp"
+            "image": "images/set_legion/legendary_sets/1420Frost Fangs.webp"
+        },
+        "helmet": {
+            "name": "永恒枝桠",
+            "image": "images/set_legion/legendary_sets/1430Branches of Eternity.webp"
         },
         "ranged": {
             "name": "星之召唤",
-            "image": "images/set_legion/Call of the Stars.webp"
+            "image": "images/set_legion/legendary_sets/1440Call of the Stars.webp"
         }
     },
     {
-        "id": 15,
+        "id": 115,
         "faction": "legion",
         "rarity": "legendary",
         "name": "爱慕之心征服者",
-        "image": "images/set_legion/Conqueror_of_hearts.webp",
-        "link": "codex/codex_conqueror_of_hearts.html",
+        "image": "images/set_legion/legendary_sets/1500Conqueror_of_hearts.webp",
         "bonus": "用嘲讽羞辱你的对手,并挑战他们参加联赛以展示你的优势",
-        "helmet": {
-            "name": "颌骨守护者",
-            "image": "images/set_legion/Defender of the Jaw.webp"
-        },
+        "link": "codex/codex_conqueror_of_hearts.html",
         "armor": {
             "name": "闪亮盔甲",
-            "image": "images/set_legion/Shining Armor.webp"
+            "image": "images/set_legion/legendary_sets/1510Shining Armor.webp"
         },
         "weapon": {
             "name": "荣华俊秀",
-            "image": "images/set_legion/Fortune and Handsome.webp"
+            "image": "images/set_legion/legendary_sets/1520Fortune and Handsome.webp"
+        },
+        "helmet": {
+            "name": "颌骨守护者",
+            "image": "images/set_legion/legendary_sets/1530Defender of the Jaw.webp"
         },
         "ranged": {
             "name": "鹧鸪",
-            "image": "images/set_legion/Partridge.webp"
+            "image": "images/set_legion/legendary_sets/1540Partridge.webp"
         }
     },
     {
-        "id": 16,
+        "id": 116,
         "faction": "legion",
         "rarity": "legendary",
         "name": "埋葬百夫长",
-        "image": "images/set_legion/Buried_centurion.webp",
-        "link": "codex/codex_buried_centurion.html",
+        "image": "images/set_legion/legendary_sets/1600Buried_centurion.webp",
         "bonus": "用谦逊护盾反射敌人的攻击,并召唤已故战友的武器",
-        "helmet": {
-            "name": "殉难者面容",
-            "image": "images/set_legion/Visage of Martyr.webp"
-        },
+        "link": "codex/codex_buried_centurion.html",
         "armor": {
             "name": "堡垒之魂",
-            "image": "images/set_legion/Soul of the Fortress.webp"
+            "image": "images/set_legion/legendary_sets/1610Soul of the Fortress.webp"
         },
         "weapon": {
             "name": "不朽守望",
-            "image": "images/set_legion/Undying Watch.webp"
+            "image": "images/set_legion/legendary_sets/1620Undying Watch.webp"
+        },
+        "helmet": {
+            "name": "殉难者面容",
+            "image": "images/set_legion/legendary_sets/1630Visage of Martyr.webp"
         },
         "ranged": {
             "name": "堕落者之声",
-            "image": "images/set_legion/Voice of the Fallen.webp"
+            "image": "images/set_legion/legendary_sets/1640Voice of the Fallen.webp"
         }
     },
     {
-        "id": 17,
+        "id": 117,
         "faction": "legion",
         "rarity": "legendary",
         "name": "肉食性名流",
-        "image": "images/set_legion/Carnivorous_socialite.webp",
-        "link": "codex/codex_carnivorous_socialite.html",
+        "image": "images/set_legion/legendary_sets/1700Carnivorous_socialite.webp",
         "bonus": "使用猎人招式将对手逼入角落,然后用暗影射击解决他们!",
-        "helmet": {
-            "name": "野兽之笑",
-            "image": "images/set_legion/Smile of the Beast.webp"
-        },
+        "link": "codex/codex_carnivorous_socialite.html",
         "armor": {
             "name": "暗影饕餮",
-            "image": "images/set_legion/Feast of Shadows.webp"
+            "image": "images/set_legion/legendary_sets/1710Feast of Shadows.webp"
         },
         "weapon": {
             "name": "薇薇安",
-            "image": "images/set_legion/Vivienne.webp"
+            "image": "images/set_legion/legendary_sets/1720Vivienne.webp"
+        },
+        "helmet": {
+            "name": "野兽之笑",
+            "image": "images/set_legion/legendary_sets/1730Smile of the Beast.webp"
         },
         "ranged": {
             "name": "被诅咒者的低语",
-            "image": "images/set_legion/Whisper of the Damned.webp"
+            "image": "images/set_legion/legendary_sets/1740Whisper of the Damned.webp"
+        }
+    },
+    {
+        "id": 201,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Mountaineer's Doublet",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "山地紧身衣",
+            "image": "images/set_legion/common_sets/0110Mountaineer's Doublet.webp"
+        },
+        "weapon": {
+            "name": "粗剑",
+            "image": "images/set_legion/common_sets/0120Crude Sword.webp"
+        },
+        "helmet": {
+            "name": "山地盔",
+            "image": "images/set_legion/common_sets/0130Mountaineer's Cap.webp"
+        },
+        "ranged": {
+            "name": "训练飞斧",
+            "image": "images/set_legion/common_sets/0140Training Hatchets.webp"
+        }
+    },
+    {
+        "id": 202,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Training Uniform",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "训练服",
+            "image": "images/set_legion/common_sets/0210Training Uniform.webp"
+        },
+        "weapon": {
+            "name": "素剑",
+            "image": "images/set_legion/common_sets/0220Plain Swords.webp"
+        },
+        "helmet": {
+            "name": "游牧皮帽",
+            "image": "images/set_legion/common_sets/0230Nomad's Cap.webp"
+        },
+        "ranged": {
+            "name": "训练飞刀",
+            "image": "images/set_legion/common_sets/0240Training Blades.webp"
+        }
+    },
+    {
+        "id": 203,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Rogue's Doublet",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "侠盗紧身衣",
+            "image": "images/set_legion/common_sets/0310Rogue's Doublet.webp"
+        },
+        "weapon": {
+            "name": "铁矛",
+            "image": "images/set_legion/common_sets/0320Iron Lance.webp"
+        },
+        "helmet": {
+            "name": "出征者头盔",
+            "image": "images/set_legion/common_sets/0330Campaigner's Helm.webp"
+        },
+        "ranged": {
+            "name": "木弩",
+            "image": "images/set_legion/common_sets/0340Wooden Crossbow.webp"
+        }
+    },
+    {
+        "id": 204,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Purist's Plates",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "纯粹胸甲",
+            "image": "images/set_legion/common_sets/0410Purist's Plates.webp"
+        },
+        "weapon": {
+            "name": "涟锤",
+            "image": "images/set_legion/common_sets/0420Riffle Hammers.webp"
+        },
+        "helmet": {
+            "name": "纯粹头盔",
+            "image": "images/set_legion/common_sets/0430Purists' Helm.webp"
+        },
+        "ranged": {
+            "name": "黄铜短矛",
+            "image": "images/set_legion/common_sets/0440Copper Pilum.webp"
+        }
+    },
+    {
+        "id": 205,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Belted Cuirass",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "束带胸甲",
+            "image": "images/set_legion/common_sets/0510Belted Cuirass.webp"
+        },
+        "weapon": {
+            "name": "战斗长剑",
+            "image": "images/set_legion/common_sets/0520Battle Sword.webp"
+        },
+        "helmet": {
+            "name": "高顶头盔",
+            "image": "images/set_legion/common_sets/0530Morion.webp"
+        },
+        "ranged": {
+            "name": "粗制手枪",
+            "image": "images/set_legion/common_sets/0540Crude Pistol.webp"
+        }
+    },
+    {
+        "id": 206,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Elder's Robe",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "长老长袍",
+            "image": "images/set_legion/common_sets/0610Elder's Robe.webp"
+        },
+        "weapon": {
+            "name": "坚硬双斧",
+            "image": "images/set_legion/common_sets/0620Solid Hatchets.webp"
+        },
+        "helmet": {
+            "name": "强化头盔",
+            "image": "images/set_legion/common_sets/0630Strengthened Helmet.webp"
+        },
+        "ranged": {
+            "name": "铁制陷阱",
+            "image": "images/set_legion/common_sets/0640Iron Bite.webp"
+        }
+    },
+    {
+        "id": 207,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Opportunist's Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "机会主义者的盔甲",
+            "image": "images/set_legion/common_sets/0710Opportunist's Armor.webp"
+        },
+        "weapon": {
+            "name": "哨兵包护盾及链锤",
+            "image": "images/set_legion/common_sets/0720Sentinel Pack.webp"
+        },
+        "helmet": {
+            "name": "棱纹头盔",
+            "image": "images/set_legion/common_sets/0730Ribbed Helm.webp"
+        },
+        "ranged": {
+            "name": "8号模型",
+            "image": "images/set_legion/common_sets/0740Model 8.webp"
+        }
+    },
+    {
+        "id": 301,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Peasant's Breastplate",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "农夫胸甲",
+            "image": "images/set_dynasty/common_sets/0110Peasant's Breastplate.webp"
+        },
+        "weapon": {
+            "name": "双节棍",
+            "image": "images/set_dynasty/common_sets/0120Nunchaku.webp"
+        },
+        "helmet": {
+            "name": "斗笠帽",
+            "image": "images/set_dynasty/common_sets/0130Conical Hat.webp"
+        },
+        "ranged": {
+            "name": "系绳回飞棒",
+            "image": "images/set_dynasty/common_sets/0140Banded Boomerangs.webp"
+        }
+    },
+    {
+        "id": 302,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Embroidered Suit",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "刺绣长袍",
+            "image": "images/set_dynasty/common_sets/0210Embroidered Suit.webp"
+        },
+        "weapon": {
+            "name": "双弯刀",
+            "image": "images/set_dynasty/common_sets/0220Double Scimitars.webp"
+        },
+        "helmet": {
+            "name": "海马环罩帽",
+            "image": "images/set_dynasty/common_sets/0230Seahorse Veil.webp"
+        },
+        "ranged": {
+            "name": "新手飞匕",
+            "image": "images/set_dynasty/common_sets/0240Novice Daggers.webp"
+        }
+    },
+    {
+        "id": 303,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Plain Waistcoat",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "普通马甲",
+            "image": "images/set_dynasty/common_sets/0310Plain Waistcoat.webp"
+        },
+        "weapon": {
+            "name": "合金双钩",
+            "image": "images/set_dynasty/common_sets/0320Metal Shuang Gou.webp"
+        },
+        "helmet": {
+            "name": "旧头巾",
+            "image": "images/set_dynasty/common_sets/0330Rag.webp"
+        },
+        "ranged": {
+            "name": "系绳环刃",
+            "image": "images/set_dynasty/common_sets/0340Banded Chakrams.webp"
+        }
+    },
+    {
+        "id": 304,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Monk's Wrap",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "武僧上衣",
+            "image": "images/set_dynasty/common_sets/0410Monk's Wrap.webp"
+        },
+        "weapon": {
+            "name": "普通法棒",
+            "image": "images/set_dynasty/common_sets/0420Common Staff.webp"
+        },
+        "helmet": {
+            "name": "顿悟帽",
+            "image": "images/set_dynasty/common_sets/0430Epiphany Kasa.webp"
+        },
+        "ranged": {
+            "name": "轻弓",
+            "image": "images/set_dynasty/common_sets/0440Light Bow.webp"
+        }
+    },
+    {
+        "id": 305,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Ritual Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "典礼铠甲",
+            "image": "images/set_dynasty/common_sets/0510Ritual Armor.webp"
+        },
+        "weapon": {
+            "name": "精制链刃",
+            "image": "images/set_dynasty/common_sets/0520Crafted Sting.webp"
+        },
+        "helmet": {
+            "name": "部落头盔",
+            "image": "images/set_dynasty/common_sets/0530Tribal Helmet.webp"
+        },
+        "ranged": {
+            "name": "爆炸壶",
+            "image": "images/set_dynasty/common_sets/0540Exploding Pots.webp"
+        }
+    },
+    {
+        "id": 306,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Gladiator Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "角斗士之铠",
+            "image": "images/set_dynasty/common_sets/0610Gladiator Armor.webp"
+        },
+        "weapon": {
+            "name": "农夫关刀",
+            "image": "images/set_dynasty/common_sets/0620Peasant's Guandao.webp"
+        },
+        "helmet": {
+            "name": "角斗士面具",
+            "image": "images/set_dynasty/common_sets/0630Gladiator Mask.webp"
+        },
+        "ranged": {
+            "name": "钢铁飞镖球",
+            "image": "images/set_dynasty/common_sets/0640Iron Sparks.webp"
+        }
+    },
+    {
+        "id": 307,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Dust Storm",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "尘暴",
+            "image": "images/set_dynasty/common_sets/0710Dust Storm.webp"
+        },
+        "weapon": {
+            "name": "弯刀",
+            "image": "images/set_dynasty/common_sets/0720Stream.webp"
+        },
+        "helmet": {
+            "name": "防护头盔",
+            "image": "images/set_dynasty/common_sets/0730Protection Helmet.webp"
+        },
+        "ranged": {
+            "name": "雅致弓",
+            "image": "images/set_dynasty/common_sets/0740Elegant Bow.webp"
+        }
+    },
+    {
+        "id": 401,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Cinder Coat",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "煤灰上衣",
+            "image": "images/set_heralds/common_sets/0110Cinder Coat.webp"
+        },
+        "weapon": {
+            "name": "钢钗",
+            "image": "images/set_heralds/common_sets/0120Steel Sai.webp"
+        },
+        "helmet": {
+            "name": "固带面具",
+            "image": "images/set_heralds/common_sets/0130Solid Band.webp"
+        },
+        "ranged": {
+            "name": "爪甲手里剑",
+            "image": "images/set_heralds/common_sets/0140Onyx Shurikens.webp"
+        }
+    },
+    {
+        "id": 402,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Initiate Kimono",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "新手和服",
+            "image": "images/set_heralds/common_sets/0210Initiate Kimono.webp"
+        },
+        "weapon": {
+            "name": "锐利薙刀",
+            "image": "images/set_heralds/common_sets/0220Acute Naginata.webp"
+        },
+        "helmet": {
+            "name": "皮盔",
+            "image": "images/set_heralds/common_sets/0230Leather Casque.webp"
+        },
+        "ranged": {
+            "name": "铁苦无",
+            "image": "images/set_heralds/common_sets/0240Iron Kunai.webp"
+        }
+    },
+    {
+        "id": 403,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Compression Suit",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "压缩上衣",
+            "image": "images/set_heralds/common_sets/0310Compression Suit.webp"
+        },
+        "weapon": {
+            "name": "锋利武士刀",
+            "image": "images/set_heralds/common_sets/0320Keen Katana.webp"
+        },
+        "helmet": {
+            "name": "复合面具",
+            "image": "images/set_heralds/common_sets/0330Composite Mask.webp"
+        },
+        "ranged": {
+            "name": "木鱼镖",
+            "image": "images/set_heralds/common_sets/0340Wooden Harpoon.webp"
+        }
+    },
+    {
+        "id": 404,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Envoy's Plates",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "使者胸甲",
+            "image": "images/set_heralds/common_sets/0410Envoy's Plates.webp"
+        },
+        "weapon": {
+            "name": "木制短镰",
+            "image": "images/set_heralds/common_sets/0420Wooden Kama.webp"
+        },
+        "helmet": {
+            "name": "使者头盔",
+            "image": "images/set_heralds/common_sets/0430Envoy's Helm.webp"
+        },
+        "ranged": {
+            "name": "刺针",
+            "image": "images/set_heralds/common_sets/0440Piercing Needles.webp"
+        }
+    },
+    {
+        "id": 405,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Fine Leather Cloak",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "精致皮铠",
+            "image": "images/set_heralds/common_sets/0510Fine Leather Cloak.webp"
+        },
+        "weapon": {
+            "name": "尖刺利爪",
+            "image": "images/set_heralds/common_sets/0520Stinger Claws.webp"
+        },
+        "helmet": {
+            "name": "军用笠帽",
+            "image": "images/set_heralds/common_sets/0530Military Sakkat.webp"
+        },
+        "ranged": {
+            "name": "十字环刃",
+            "image": "images/set_heralds/common_sets/0540Crossblade.webp"
+        }
+    },
+    {
+        "id": 406,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Turquoise Coat",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "青绿色外套",
+            "image": "images/set_heralds/common_sets/0610Turquoise Coat.webp"
+        },
+        "weapon": {
+            "name": "隐士武士刀",
+            "image": "images/set_heralds/common_sets/0620Hermit Katana.webp"
+        },
+        "helmet": {
+            "name": "专注之帽",
+            "image": "images/set_heralds/common_sets/0630Cap of Concentration.webp"
+        },
+        "ranged": {
+            "name": "原型地雷",
+            "image": "images/set_heralds/common_sets/0640Prototypes.webp"
+        }
+    },
+    {
+        "id": 407,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Quality Carcasse",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "品质残骸盔甲",
+            "image": "images/set_heralds/common_sets/0710Quality Carcasse.webp"
+        },
+        "weapon": {
+            "name": "折叠刀",
+            "image": "images/set_heralds/common_sets/0720Folding Katars.webp"
+        },
+        "helmet": {
+            "name": "神经稳定器",
+            "image": "images/set_heralds/common_sets/0730Neurostabilizer.webp"
+        },
+        "ranged": {
+            "name": "开孔器",
+            "image": "images/set_heralds/common_sets/0740Holepunch.webp"
         }
     }
 ];

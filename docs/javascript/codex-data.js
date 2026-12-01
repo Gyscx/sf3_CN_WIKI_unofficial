@@ -1,4 +1,4 @@
-// 图鉴数据：军团传奇套装 + 军团普通套装（按图片文件名映射）
+// 图鉴数据：按图片文件名映射（保留用户自定义的中文普通套装名）
 window.CODEX_SETS = [
     {
         "id": 101,
@@ -948,6 +948,531 @@ window.CODEX_SETS = [
         "ranged": {
             "name": "开孔器",
             "image": "images/set_heralds/common_sets/0740Holepunch.webp"
+        }
+    },
+    {
+        "id": 501,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Reinforced Coat",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "加固外套",
+            "image": "images/set_legion/rare_sets/0110Reinforced Coat.webp"
+        },
+        "weapon": {
+            "name": "双刃斧",
+            "image": "images/set_legion/rare_sets/0120Labryses.webp"
+        },
+        "helmet": {
+            "name": "面罩头盔",
+            "image": "images/set_legion/rare_sets/0130Visored Casque.webp"
+        },
+        "ranged": {
+            "name": "预备飞斧",
+            "image": "images/set_legion/rare_sets/0140Prepper's Hatchets.webp"
+        }
+    },
+    {
+        "id": 502,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Bedrock Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "基础铠甲",
+            "image": "images/set_legion/rare_sets/0210Bedrock Armor.webp"
+        },
+        "weapon": {
+            "name": "银色暴风剑",
+            "image": "images/set_legion/rare_sets/0220Silver Squall.webp"
+        },
+        "helmet": {
+            "name": "基础头盔",
+            "image": "images/set_legion/rare_sets/0230Bedrock Helm.webp"
+        },
+        "ranged": {
+            "name": "十字飞刀",
+            "image": "images/set_legion/rare_sets/0240Iron Crosses.webp"
+        }
+    },
+    {
+        "id": 503,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Scout's Jacket",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "斥候夹克",
+            "image": "images/set_legion/rare_sets/0310Scout's Jacket.webp"
+        },
+        "weapon": {
+            "name": "合金刺刀",
+            "image": "images/set_legion/rare_sets/0320Metal Sting.webp"
+        },
+        "helmet": {
+            "name": "斥候铁盔",
+            "image": "images/set_legion/rare_sets/0330Scout's Hat.webp"
+        },
+        "ranged": {
+            "name": "钢弩",
+            "image": "images/set_legion/rare_sets/0340Steel Crossbow.webp"
+        }
+    },
+    {
+        "id": 504,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Hunter's Woolfell",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "猎人羊皮甲",
+            "image": "images/set_legion/rare_sets/0410Hunter's Woolfell.webp"
+        },
+        "weapon": {
+            "name": "战争印锤",
+            "image": "images/set_legion/rare_sets/0420Signets of War.webp"
+        },
+        "helmet": {
+            "name": "钢板护罩",
+            "image": "images/set_legion/rare_sets/0430Steel Guard.webp"
+        },
+        "ranged": {
+            "name": "钢铁短矛",
+            "image": "images/set_legion/rare_sets/0440Steel Pilum.webp"
+        }
+    },
+    {
+        "id": 505,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Marauder's Breastplate",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "沉重胸甲",
+            "image": "images/set_legion/rare_sets/0510Marauder's Breastplate.webp"
+        },
+        "weapon": {
+            "name": "尖钉大锤",
+            "image": "images/set_legion/rare_sets/0520Spiked Maul.webp"
+        },
+        "helmet": {
+            "name": "掠夺者头盔",
+            "image": "images/set_legion/rare_sets/0530Marauder's Helm.webp"
+        },
+        "ranged": {
+            "name": "可靠手枪",
+            "image": "images/set_legion/rare_sets/0540Trustworthy Pistol.webp"
+        }
+    },
+    {
+        "id": 506,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Guard's Uniform",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "守卫制服",
+            "image": "images/set_legion/rare_sets/0610Guard's Uniform.webp"
+        },
+        "weapon": {
+            "name": "双剑",
+            "image": "images/set_legion/rare_sets/0620Double Skivers.webp"
+        },
+        "helmet": {
+            "name": "守卫头盔",
+            "image": "images/set_legion/rare_sets/0630Guard's Helmet.webp"
+        },
+        "ranged": {
+            "name": "强力陷阱",
+            "image": "images/set_legion/rare_sets/0640Crushing Jaws.webp"
+        }
+    },
+    {
+        "id": 507,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Steel Order",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "钢板制服",
+            "image": "images/set_legion/rare_sets/0710Steel Order.webp"
+        },
+        "weapon": {
+            "name": "限位器",
+            "image": "images/set_legion/rare_sets/0720Restrainer.webp"
+        },
+        "helmet": {
+            "name": "鼓励",
+            "image": "images/set_legion/rare_sets/0730Encouragement Helm.webp"
+        },
+        "ranged": {
+            "name": "半神",
+            "image": "images/set_legion/rare_sets/0740Demigod.webp"
+        }
+    },
+    {
+        "id": 601,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Recruit's Doublet",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "新兵紧身衣",
+            "image": "images/set_dynasty/rare_sets/0110Recruit's Doublet.webp"
+        },
+        "weapon": {
+            "name": "哨兵关刀",
+            "image": "images/set_dynasty/rare_sets/0120Sentry's Guandao.webp"
+        },
+        "helmet": {
+            "name": "马尾头盔",
+            "image": "images/set_dynasty/rare_sets/0130Horse-tail Helmet.webp"
+        },
+        "ranged": {
+            "name": "三叶飞匕",
+            "image": "images/set_dynasty/rare_sets/0140Trifolium Daggers.webp"
+        }
+    },
+    {
+        "id": 602,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Padded Vest",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "棉背心",
+            "image": "images/set_dynasty/rare_sets/0210Padded Vest.webp"
+        },
+        "weapon": {
+            "name": "轻盈佩刀",
+            "image": "images/set_dynasty/rare_sets/0220Lightweight Sabers.webp"
+        },
+        "helmet": {
+            "name": "新兵头盔",
+            "image": "images/set_dynasty/rare_sets/0230Recruit's Hood.webp"
+        },
+        "ranged": {
+            "name": "刚硬回飞棒",
+            "image": "images/set_dynasty/rare_sets/0240Rigid Boomerangs.webp"
+        }
+    },
+    {
+        "id": 603,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Gilded Vest",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "镀金背心",
+            "image": "images/set_dynasty/rare_sets/0310Gilded Vest.webp"
+        },
+        "weapon": {
+            "name": "木棒",
+            "image": "images/set_dynasty/rare_sets/0320Wooden Staff.webp"
+        },
+        "helmet": {
+            "name": "镀金头饰",
+            "image": "images/set_dynasty/rare_sets/0330Gilded Headgear.webp"
+        },
+        "ranged": {
+            "name": "绯红环刃",
+            "image": "images/set_dynasty/rare_sets/0340Crimson Chakrams.webp"
+        }
+    },
+    {
+        "id": 604,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Rebel's Overcoat",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "叛徒外衣",
+            "image": "images/set_dynasty/rare_sets/0410Rebel's Overcoat.webp"
+        },
+        "weapon": {
+            "name": "鹿茸刀",
+            "image": "images/set_dynasty/rare_sets/0420Deerhorn Knives.webp"
+        },
+        "helmet": {
+            "name": "冠饰面罩",
+            "image": "images/set_dynasty/rare_sets/0430Crested Visor.webp"
+        },
+        "ranged": {
+            "name": "复合弓",
+            "image": "images/set_dynasty/rare_sets/0440Composite Bow.webp"
+        }
+    },
+    {
+        "id": 605,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Sea Devil's Doublet",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "海民紧身衣",
+            "image": "images/set_dynasty/rare_sets/0510Sea Devil's Doublet.webp"
+        },
+        "weapon": {
+            "name": "圆形利刃",
+            "image": "images/set_dynasty/rare_sets/0520Four-sided Blade.webp"
+        },
+        "helmet": {
+            "name": "海民面具",
+            "image": "images/set_dynasty/rare_sets/0530Sea Devil's Mask.webp"
+        },
+        "ranged": {
+            "name": "紧绷火球",
+            "image": "images/set_dynasty/rare_sets/0540Tighten-up Fire Orbs.webp"
+        }
+    },
+    {
+        "id": 606,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Fur-lined Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "毛皮铠甲",
+            "image": "images/set_dynasty/rare_sets/0610Fur-lined Armor.webp"
+        },
+        "weapon": {
+            "name": "冒险双节棍",
+            "image": "images/set_dynasty/rare_sets/0620Rebel Nunchaku.webp"
+        },
+        "helmet": {
+            "name": "丝绸毡帽",
+            "image": "images/set_dynasty/rare_sets/0630Silky Fez.webp"
+        },
+        "ranged": {
+            "name": "蚂蚁飞镖球",
+            "image": "images/set_dynasty/rare_sets/0640Ants.webp"
+        }
+    },
+    {
+        "id": 607,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Prince of Wastelands",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "荒原王子",
+            "image": "images/set_dynasty/rare_sets/0710Prince of Wastelands.webp"
+        },
+        "weapon": {
+            "name": "零星双刀",
+            "image": "images/set_dynasty/rare_sets/0720Scattered Blades.webp"
+        },
+        "helmet": {
+            "name": "帝国致敬",
+            "image": "images/set_dynasty/rare_sets/0730Empire Tribute.webp"
+        },
+        "ranged": {
+            "name": "狂野花序",
+            "image": "images/set_dynasty/rare_sets/0740Wild Inflorescence.webp"
+        }
+    },
+    {
+        "id": 701,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Ebony Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "乌檀盔甲",
+            "image": "images/set_heralds/rare_sets/0110Ebony Armor.webp"
+        },
+        "weapon": {
+            "name": "光滑薙刀",
+            "image": "images/set_heralds/rare_sets/0120Slick Naginata.webp"
+        },
+        "helmet": {
+            "name": "剑道面具",
+            "image": "images/set_heralds/rare_sets/0130Kendogu Mask.webp"
+        },
+        "ranged": {
+            "name": "追踪三镖",
+            "image": "images/set_heralds/rare_sets/0140Tracker's Tri-Blades.webp"
+        }
+    },
+    {
+        "id": 702,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Arrowproof Vest",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "防箭背心",
+            "image": "images/set_heralds/rare_sets/0210Arrowproof Vest.webp"
+        },
+        "weapon": {
+            "name": "锋利剃刀",
+            "image": "images/set_heralds/rare_sets/0220Razor Edge.webp"
+        },
+        "helmet": {
+            "name": "警戒面具",
+            "image": "images/set_heralds/rare_sets/0230Vigilante Mask.webp"
+        },
+        "ranged": {
+            "name": "先锋铁镖",
+            "image": "images/set_heralds/rare_sets/0240Heralds' Standart.webp"
+        }
+    },
+    {
+        "id": 703,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Enchanced Wrappings",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "强化大衣",
+            "image": "images/set_heralds/rare_sets/0310Enchanced Wrappings.webp"
+        },
+        "weapon": {
+            "name": "钢爪",
+            "image": "images/set_heralds/rare_sets/0320Steel Claws.webp"
+        },
+        "helmet": {
+            "name": "圆锥帽",
+            "image": "images/set_heralds/rare_sets/0330Conical Headgear.webp"
+        },
+        "ranged": {
+            "name": "粗鱼镖",
+            "image": "images/set_heralds/rare_sets/0340Ragged Fin.webp"
+        }
+    },
+    {
+        "id": 704,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Scavenger's Mail",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "清道夫盔甲",
+            "image": "images/set_heralds/rare_sets/0410Scavenger's Mail.webp"
+        },
+        "weapon": {
+            "name": "轻盈短镰",
+            "image": "images/set_heralds/rare_sets/0420Lightweight Kama.webp"
+        },
+        "helmet": {
+            "name": "清道夫面具",
+            "image": "images/set_heralds/rare_sets/0430Scavenger's Mask.webp"
+        },
+        "ranged": {
+            "name": "扎针",
+            "image": "images/set_heralds/rare_sets/0440Sticking Needles.webp"
+        }
+    },
+    {
+        "id": 705,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Deepsea Plate",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "深海铠甲",
+            "image": "images/set_heralds/rare_sets/0510Deepsea Plate.webp"
+        },
+        "weapon": {
+            "name": "锯齿锁镰",
+            "image": "images/set_heralds/rare_sets/0520Jagged Kusarigama.webp"
+        },
+        "helmet": {
+            "name": "深海面具",
+            "image": "images/set_heralds/rare_sets/0530Deepsea Mask.webp"
+        },
+        "ranged": {
+            "name": "粉粹环刃",
+            "image": "images/set_heralds/rare_sets/0540Bladed Mill.webp"
+        }
+    },
+    {
+        "id": 706,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Robe of Silence",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "沉默长袍",
+            "image": "images/set_heralds/rare_sets/0610Robe of Silence.webp"
+        },
+        "weapon": {
+            "name": "一流武士刀",
+            "image": "images/set_heralds/rare_sets/0620Classy Katana.webp"
+        },
+        "helmet": {
+            "name": "地穴头盔",
+            "image": "images/set_heralds/rare_sets/0630Cryptkeeper's Hood.webp"
+        },
+        "ranged": {
+            "name": "限定地雷",
+            "image": "images/set_heralds/rare_sets/0640Restrictors.webp"
+        }
+    },
+    {
+        "id": 707,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Eclipse Armor",
+        "image": "",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "日蚀铠甲",
+            "image": "images/set_heralds/rare_sets/0710Eclipse Armor.webp"
+        },
+        "weapon": {
+            "name": "解剖者",
+            "image": "images/set_heralds/rare_sets/0720Dissectors.webp"
+        },
+        "helmet": {
+            "name": "黑暗半罩",
+            "image": "images/set_heralds/rare_sets/0730Blackout Half Hood.webp"
+        },
+        "ranged": {
+            "name": "荒原蜻蜓",
+            "image": "images/set_heralds/rare_sets/0740Wasteland Dragonfly.webp"
         }
     }
 ];

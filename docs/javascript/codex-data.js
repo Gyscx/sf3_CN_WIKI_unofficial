@@ -1982,7 +1982,7 @@ window.CODEX_SETS = [
         "name": "光明君主",
         "image": "images/set_legion/legendary_sets/1800Monarch of Light.webp",
         "bonus": "掌控光之力量，驱散暗影，将敌人踩在脚下",
-        "link": "",
+        "link": "codex/codex_monarch_of_light.html",
         "armor": {
             "name": "光明仁慈",
             "image": "images/set_legion/legendary_sets/1810Light's Mercy.webp"
@@ -2007,7 +2007,7 @@ window.CODEX_SETS = [
         "name": "北境酋长",
         "image": "images/set_legion/legendary_sets/1900Chieftain of the North.webp",
         "bonus": "敕命火焰之力，化身为熊，召唤灵魂助力，将狂战士的怒火倾泻于对手之上",
-        "link": "",
+        "link": "codex/codex_chieftain_of_the_north.html",
         "armor": {
             "name": "烈焰之幕",
             "image": "images/set_legion/legendary_sets/1910Shroud of Fire.webp"
@@ -2073,6 +2073,531 @@ window.CODEX_SETS = [
         "ranged": {
             "name": "林地狼群",
             "image": "images/set_legion/legendary_sets/2140Woodland Wolves.webp"
+        }
+    },
+    {
+        "id": 1201,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "护卫龙",
+        "image": "images/set_dynasty/legendary_sets/0100Guardian Dragon.webp",
+        "bonus": "通过攻击获得更多暗影能量并用武器造成额外的暗影伤害",
+        "link": "codex/codex_dynasty_01.html",
+        "armor": {
+            "name": "守护之铠",
+            "image": "images/set_dynasty/legendary_sets/0110Guard's Armor.webp"
+        },
+        "weapon": {
+            "name": "翡翠春秋刀",
+            "image": "images/set_dynasty/legendary_sets/0120Emerald Claw.webp"
+        },
+        "helmet": {
+            "name": "守护战盔",
+            "image": "images/set_dynasty/legendary_sets/0130Guardian's Helm.webp"
+        },
+        "ranged": {
+            "name": "莲花刃",
+            "image": "images/set_dynasty/legendary_sets/0140Lotus Petals.webp"
+        }
+    },
+    {
+        "id": 1202,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "箭矢",
+        "image": "images/set_dynasty/legendary_sets/0200Arrow.webp",
+        "bonus": "通过移动获得更多暗影能量并增加暗影伤害",
+        "link": "codex/codex_dynasty_02.html",
+        "armor": {
+            "name": "三箭铠甲",
+            "image": "images/set_dynasty/legendary_sets/0210Three Arrows' Glory.webp"
+        },
+        "weapon": {
+            "name": "鹰之链刃",
+            "image": "images/set_dynasty/legendary_sets/0220Eagle's Dive.webp"
+        },
+        "helmet": {
+            "name": "金牙圣盔",
+            "image": "images/set_dynasty/legendary_sets/0230Golden Fang Crown.webp"
+        },
+        "ranged": {
+            "name": "四叶草飞镖球",
+            "image": "images/set_dynasty/legendary_sets/0240Fourleaves.webp"
+        }
+    },
+    {
+        "id": 1203,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "金色恶魔",
+        "image": "images/Dynasty.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "恶魔御服",
+            "image": "images/set_dynasty/legendary_sets/0310Demon Ward.webp"
+        },
+        "weapon": {
+            "name": "华丽法棒",
+            "image": "images/set_dynasty/legendary_sets/0320Prosperity Staff.webp"
+        },
+        "helmet": {
+            "name": "恶魔头盔",
+            "image": "images/set_dynasty/legendary_sets/0330Demon's Crown.webp"
+        },
+        "ranged": {
+            "name": "无敌神弓",
+            "image": "images/set_dynasty/legendary_sets/0340Sky Lord.webp"
+        }
+    },
+    {
+        "id": 1204,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "怨念八爪鱼",
+        "image": "images/set_dynasty/legendary_sets/0400Octopus Of The Damned.webp",
+        "bonus": "通过投掷火球和放置地雷使你的对手晕眩",
+        "link": "codex/codex_dynasty_04.html",
+        "armor": {
+            "name": "巨妖之眼",
+            "image": "images/set_dynasty/legendary_sets/0410Kraken's Eye.webp"
+        },
+        "weapon": {
+            "name": "飞玉双节棍",
+            "image": "images/set_dynasty/legendary_sets/0420Flying Jade.webp"
+        },
+        "helmet": {
+            "name": "巨妖角盔",
+            "image": "images/set_dynasty/legendary_sets/0430Kraken Kabuto.webp"
+        },
+        "ranged": {
+            "name": "火焰弹雨",
+            "image": "images/set_dynasty/legendary_sets/0440Burning Rain.webp"
+        }
+    },
+    {
+        "id": 1205,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "篡位者",
+        "image": "images/set_dynasty/legendary_sets/0500Usurper.webp",
+        "bonus": "突破对手的格挡，并用回旋镖造成更多伤害",
+        "link": "codex/codex_dynasty_05.html",
+        "armor": {
+            "name": "王权之翼",
+            "image": "images/set_dynasty/legendary_sets/0510Wings of Reign.webp"
+        },
+        "weapon": {
+            "name": "御林双钩",
+            "image": "images/set_dynasty/legendary_sets/0520Crown Defender.webp"
+        },
+        "helmet": {
+            "name": "酋长金冠",
+            "image": "images/set_dynasty/legendary_sets/0530Chief's Crown.webp"
+        },
+        "ranged": {
+            "name": "飞龙爪",
+            "image": "images/set_dynasty/legendary_sets/0540Wyvern's Claws.webp"
+        }
+    },
+    {
+        "id": 1206,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "追星者",
+        "image": "images/set_dynasty/legendary_sets/0600Star Chaser.webp",
+        "bonus": "受到致命伤害后你将进入无敌状态，并以强化版暗影之体状态继续战斗",
+        "link": "codex/codex_dynasty_06.html",
+        "armor": {
+            "name": "北极厚铠",
+            "image": "images/set_dynasty/legendary_sets/0610Northern Lights.webp"
+        },
+        "weapon": {
+            "name": "龙嚎大刀",
+            "image": "images/set_dynasty/legendary_sets/0620Dragon's Roar.webp"
+        },
+        "helmet": {
+            "name": "凯旋头盔",
+            "image": "images/set_dynasty/legendary_sets/0630Triumphant.webp"
+        },
+        "ranged": {
+            "name": "威龙环刃",
+            "image": "images/set_dynasty/legendary_sets/0640Dragon Chakrams.webp"
+        }
+    },
+    {
+        "id": 1207,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "折磨梦魇",
+        "image": "images/set_dynasty/legendary_sets/0700Torturous Nightmare.webp",
+        "bonus": "你的攻击会对对手施加流血，对其造成伤害并降低其下次攻击的伤害",
+        "link": "codex/codex_dynasty_07.html",
+        "armor": {
+            "name": "乌托邦之光",
+            "image": "images/set_dynasty/legendary_sets/0710Utopian Glow.webp"
+        },
+        "weapon": {
+            "name": "流萤",
+            "image": "images/set_dynasty/legendary_sets/0720Fireflies.webp"
+        },
+        "helmet": {
+            "name": "天行者",
+            "image": "images/set_dynasty/legendary_sets/0730Airwalker.webp"
+        },
+        "ranged": {
+            "name": "日光融合",
+            "image": "images/set_dynasty/legendary_sets/0740Sun Synthesis.webp"
+        }
+    },
+    {
+        "id": 1208,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "天界监督者",
+        "image": "images/Dynasty.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "炽烈玛瑙盔甲",
+            "image": "images/set_dynasty/legendary_sets/0810Blazing Onyx.webp"
+        },
+        "weapon": {
+            "name": "恶魔之门",
+            "image": "images/set_dynasty/legendary_sets/0820Demons' Gate.webp"
+        },
+        "helmet": {
+            "name": "翔龙头盔",
+            "image": "images/set_dynasty/legendary_sets/0830Gliding Dragon.webp"
+        },
+        "ranged": {
+            "name": "真理与美德飞轮刃",
+            "image": "images/set_dynasty/legendary_sets/0840Verity and Virtue.webp"
+        }
+    },
+    {
+        "id": 1209,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "草原王子",
+        "image": "images/set_dynasty/legendary_sets/0900Steppe Prince.webp",
+        "bonus": "你可以召唤一只宠物猎鹰，在战斗中协助你",
+        "link": "codex/codex_dynasty_09.html",
+        "armor": {
+            "name": "影纶",
+            "image": "images/set_dynasty/legendary_sets/0910Shadowsilk.webp"
+        },
+        "weapon": {
+            "name": "暗影继承者",
+            "image": "images/set_dynasty/legendary_sets/0920Umbral Heirs.webp"
+        },
+        "helmet": {
+            "name": "鹰峰",
+            "image": "images/set_dynasty/legendary_sets/0930Hawk's Peak.webp"
+        },
+        "ranged": {
+            "name": "巴尔汗之羽",
+            "image": "images/set_dynasty/legendary_sets/0940Barkhan Feathers.webp"
+        }
+    },
+    {
+        "id": 1210,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "王朝遗产",
+        "image": "images/set_dynasty/legendary_sets/1000Dynasty Heritage.webp",
+        "bonus": "你使用特殊的火球，造成更多的伤害",
+        "link": "codex/codex_dynasty_10.html",
+        "armor": {
+            "name": "天生领袖",
+            "image": "images/set_dynasty/legendary_sets/1010Natural Leader.webp"
+        },
+        "weapon": {
+            "name": "正义之手",
+            "image": "images/set_dynasty/legendary_sets/1020Hand of Justice.webp"
+        },
+        "helmet": {
+            "name": "隐姓埋名",
+            "image": "images/set_dynasty/legendary_sets/1030Incognito.webp"
+        },
+        "ranged": {
+            "name": "危险奖杯",
+            "image": "images/set_dynasty/legendary_sets/1040Dangerous Trophy.webp"
+        }
+    },
+    {
+        "id": 1211,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "愤怒恶魔",
+        "image": "images/set_dynasty/legendary_sets/1100Demon of Wrath.webp",
+        "bonus": "你可以召唤一个归尘牢笼，强化自身的力量并阻止对手逃脱",
+        "link": "codex/codex_dynasty_11.html",
+        "armor": {
+            "name": "战利品丝绸",
+            "image": "images/set_dynasty/legendary_sets/1110Looted Silk.webp"
+        },
+        "weapon": {
+            "name": "绞肉刀",
+            "image": "images/set_dynasty/legendary_sets/1120Slicers.webp"
+        },
+        "helmet": {
+            "name": "愤怒之爪",
+            "image": "images/set_dynasty/legendary_sets/1130Clutches of Rage.webp"
+        },
+        "ranged": {
+            "name": "屠夫铁钩",
+            "image": "images/set_dynasty/legendary_sets/1140Butcher's Hook.webp"
+        }
+    },
+    {
+        "id": 1212,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "完美表面之仆从",
+        "image": "images/set_dynasty/legendary_sets/1200Perfect Surface Servant.webp",
+        "bonus": "你使用寒冰能量塑造的寒冰护盾保护自己，冻结对手并让其滑倒",
+        "link": "codex/codex_dynasty_12.html",
+        "armor": {
+            "name": "冰寒三德",
+            "image": "images/set_dynasty/legendary_sets/1210Three Icy Virtues.webp"
+        },
+        "weapon": {
+            "name": "万年种子",
+            "image": "images/set_dynasty/legendary_sets/1220Seeds of Aeons.webp"
+        },
+        "helmet": {
+            "name": "缺失之主",
+            "image": "images/set_dynasty/legendary_sets/1230Lord of Absence.webp"
+        },
+        "ranged": {
+            "name": "脆弱常量",
+            "image": "images/set_dynasty/legendary_sets/1240Fragile Constants.webp"
+        }
+    },
+    {
+        "id": 1213,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "孀寡之爱",
+        "image": "images/set_dynasty/legendary_sets/1300Widow's Favorite.webp",
+        "bonus": "至美之恶魔用暗影之风的力量保护着你：用暗影招式控制它吧",
+        "link": "codex/codex_dynasty_13.html",
+        "armor": {
+            "name": "帝国丝绸",
+            "image": "images/set_dynasty/legendary_sets/1310Imperial Silk.webp"
+        },
+        "weapon": {
+            "name": "完美之翼",
+            "image": "images/set_dynasty/legendary_sets/1320Wings of Perfection.webp"
+        },
+        "helmet": {
+            "name": "天选花冠",
+            "image": "images/set_dynasty/legendary_sets/1330Wreath of the Chosen.webp"
+        },
+        "ranged": {
+            "name": "遗孀发簪",
+            "image": "images/set_dynasty/legendary_sets/1340Widow's Hairpins.webp"
+        }
+    },
+    {
+        "id": 1214,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "蛇王",
+        "image": "images/set_dynasty/legendary_sets/1400King of Serpents.webp",
+        "bonus": "让你的对手中毒并获得繁沃能量，以解锁新技能！",
+        "link": "codex/codex_dynasty_14.html",
+        "armor": {
+            "name": "王者鳞片",
+            "image": "images/set_dynasty/legendary_sets/1410Regal Scales.webp"
+        },
+        "weapon": {
+            "name": "毒牙",
+            "image": "images/set_dynasty/legendary_sets/1420Poisonous Fangs.webp"
+        },
+        "helmet": {
+            "name": "巴西利斯克凝视",
+            "image": "images/set_dynasty/legendary_sets/1430Basilisk's Gaze.webp"
+        },
+        "ranged": {
+            "name": "女巫的王牌",
+            "image": "images/set_dynasty/legendary_sets/1440Witch's Trump.webp"
+        }
+    },
+    {
+        "id": 1215,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "蜕变",
+        "image": "images/set_dynasty/legendary_sets/1500Metamorphosis.webp",
+        "bonus": "增加攻击速度，爆发出数百只飞蛾并以满血状态重生",
+        "link": "codex/codex_dynasty_15.html",
+        "armor": {
+            "name": "腐败之茧",
+            "image": "images/set_dynasty/legendary_sets/1510Cocoon of Rot.webp"
+        },
+        "weapon": {
+            "name": "蜕变献祭",
+            "image": "images/set_dynasty/legendary_sets/1520Sacrifice to Metamorphosis.webp"
+        },
+        "helmet": {
+            "name": "臣民复兴",
+            "image": "images/set_dynasty/legendary_sets/1530Revival of Subjects.webp"
+        },
+        "ranged": {
+            "name": "灌溉之土宣言",
+            "image": "images/set_dynasty/legendary_sets/1540Irrigated Soil's Manifesto.webp"
+        }
+    },
+    {
+        "id": 1216,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "潜龙觉醒",
+        "image": "images/set_dynasty/legendary_sets/1600Dragon Within.webp",
+        "bonus": "夺回龙的遗忘力量，将你的对手淹没在火焰的海洋中",
+        "link": "codex/codex_dynasty_16.html",
+        "armor": {
+            "name": "意志牢笼",
+            "image": "images/set_dynasty/legendary_sets/1610Prison of will.webp"
+        },
+        "weapon": {
+            "name": "咆哮怒焰",
+            "image": "images/set_dynasty/legendary_sets/1620Howling Blaze.webp"
+        },
+        "helmet": {
+            "name": "神龙封印",
+            "image": "images/set_dynasty/legendary_sets/1630Dragon Seal.webp"
+        },
+        "ranged": {
+            "name": "废墟余烬",
+            "image": "images/set_dynasty/legendary_sets/1640Embers of Ruin.webp"
+        }
+    },
+    {
+        "id": 1217,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "天界法则",
+        "image": "images/set_dynasty/legendary_sets/1700Heavenly Law.webp",
+        "bonus": "引导光明之力，进入神圣化身形态，对敌人施以正义",
+        "link": "codex/codex_dynasty_17.html",
+        "armor": {
+            "name": "云之守卫",
+            "image": "images/set_dynasty/legendary_sets/1710Guardian of Clouds.webp"
+        },
+        "weapon": {
+            "name": "天裂",
+            "image": "images/set_dynasty/legendary_sets/1720Celestial Rift.webp"
+        },
+        "helmet": {
+            "name": "灼热之瞳",
+            "image": "images/set_dynasty/legendary_sets/1730Scorching Gaze.webp"
+        },
+        "ranged": {
+            "name": "命运之弦",
+            "image": "images/set_dynasty/legendary_sets/1740String of Fate.webp"
+        }
+    },
+    {
+        "id": 1218,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "收藏名望",
+        "image": "images/set_dynasty/legendary_sets/1800Fame of the Collection.webp",
+        "bonus": "将战场化作宏伟的舞台，在歼灭敌人时上演一场盛大的表演",
+        "link": "codex/codex_dynasty_18.html",
+        "armor": {
+            "name": "盛大收场",
+            "image": "images/set_dynasty/legendary_sets/1810Grand Finale.webp"
+        },
+        "weapon": {
+            "name": "天界仪式",
+            "image": "images/set_dynasty/legendary_sets/1820Celestial Ceremony.webp"
+        },
+        "helmet": {
+            "name": "光耀王冠",
+            "image": "images/set_dynasty/legendary_sets/1830Radiant Crown.webp"
+        },
+        "ranged": {
+            "name": "神圣比例",
+            "image": "images/set_dynasty/legendary_sets/1840Divine Ratio.webp"
+        }
+    },
+    {
+        "id": 1219,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "常胜将军",
+        "image": "images/set_dynasty/legendary_sets/1900Ever-Victorious General.webp",
+        "bonus": "掌控战场，精妙运用计谋，让敌人毫无机会",
+        "link": "codex/codex_dynasty_19.html",
+        "armor": {
+            "name": "白龙之魂",
+            "image": "images/set_dynasty/legendary_sets/1910Soul of the White Dragon.webp"
+        },
+        "weapon": {
+            "name": "涯角枪",
+            "image": "images/set_dynasty/legendary_sets/1920Edge of the Horizon.webp"
+        },
+        "helmet": {
+            "name": "勇气之旗",
+            "image": "images/set_dynasty/legendary_sets/1930Banner of Valor.webp"
+        },
+        "ranged": {
+            "name": "风暴之息",
+            "image": "images/set_dynasty/legendary_sets/1940Storm's Breath.webp"
+        }
+    },
+    {
+        "id": 1220,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "盘古",
+        "image": "images/set_dynasty/legendary_sets/2000Primordial Heavenly King.webp",
+        "bonus": "震撼大地与苍穹，以光之能量守护自身",
+        "link": "codex/codex_dynasty_20.html",
+        "armor": {
+            "name": "始源苍穹",
+            "image": "images/set_dynasty/legendary_sets/2010Primordial Firmament.webp"
+        },
+        "weapon": {
+            "name": "开辟混沌",
+            "image": "images/set_dynasty/legendary_sets/2020Chaos Splitter.webp"
+        },
+        "helmet": {
+            "name": "造物之巅",
+            "image": "images/set_dynasty/legendary_sets/2030Pinnacle of Creation.webp"
+        },
+        "ranged": {
+            "name": "天幕刺破",
+            "image": "images/set_dynasty/legendary_sets/2040Heaven Piercer.webp"
+        }
+    },
+    {
+        "id": 1221,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "帝国永恒奠基者",
+        "image": "images/set_dynasty/legendary_sets/2100Eternal Founder of the Empire.webp",
+        "bonus": "运用征服者和统治者的委任，将战场置于你的意志之下，并将沉默哨兵的力量倾泻在你的对手上",
+        "link": "codex/codex_dynasty_21.html",
+        "armor": {
+            "name": "伟大统治者的重担",
+            "image": "images/set_dynasty/legendary_sets/2110The Great Ruler's Burden.webp"
+        },
+        "weapon": {
+            "name": "征服者封印",
+            "image": "images/set_dynasty/legendary_sets/2120Seals of the Conqueror.webp"
+        },
+        "helmet": {
+            "name": "奠基者王冠",
+            "image": "images/set_dynasty/legendary_sets/2130The Founder's Crown.webp"
+        },
+        "ranged": {
+            "name": "秘密执行者",
+            "image": "images/set_dynasty/legendary_sets/2140Secret Enforcers.webp"
         }
     }
 ];

@@ -2599,5 +2599,655 @@ window.CODEX_SETS = [
             "name": "秘密执行者",
             "image": "images/set_dynasty/legendary_sets/2140Secret Enforcers.webp"
         }
+    },
+    {
+        "id": 1301,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "冷淡幽灵",
+        "image": "images/set_heralds/legendary_sets/0100Gloomy Spectre.webp",
+        "bonus": "你进行的成功攻击与暴击越多，你的伤害就越高",
+        "link": "codex/codex_herald_01.html",
+        "armor": {
+            "name": "苦敌大衣",
+            "image": "images/set_heralds/legendary_sets/0110Agony Gleam.webp"
+        },
+        "weapon": {
+            "name": "青爪",
+            "image": "images/set_heralds/legendary_sets/0120Cyan Talons.webp"
+        },
+        "helmet": {
+            "name": "心灵守护盔",
+            "image": "images/set_heralds/legendary_sets/0130Mind Protector.webp"
+        },
+        "ranged": {
+            "name": "冰牙",
+            "image": "images/set_heralds/legendary_sets/0140Ice Fangs.webp"
+        }
+    },
+    {
+        "id": 1302,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "异象猎人",
+        "image": "images/set_heralds/legendary_sets/0200Anomaly Hunter.webp",
+        "bonus": "积累暗影能量以造成更多武器伤害，诱骗敌人踏入电子地雷布成的天罗地网中",
+        "link": "codex/codex_herald_02.html",
+        "armor": {
+            "name": "夜行衣",
+            "image": "images/set_heralds/legendary_sets/0210Shadowdiving Suit.webp"
+        },
+        "weapon": {
+            "name": "暗影屠杀者",
+            "image": "images/set_heralds/legendary_sets/0220Shadowslayer.webp"
+        },
+        "helmet": {
+            "name": "潜行者口罩",
+            "image": "images/set_heralds/legendary_sets/0230Shadowdiver's Muzzle.webp"
+        },
+        "ranged": {
+            "name": "高级地雷",
+            "image": "images/set_heralds/legendary_sets/0240Selectors.webp"
+        }
+    },
+    {
+        "id": 1303,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "神圣审判者",
+        "image": "images/set_heralds/legendary_sets/0300Divine Judge.webp",
+        "bonus": "你受到虚空之室的特殊暗影誓言的束缚，执行其命令，从而强化自身或削弱你的对手",
+        "link": "codex/codex_herald_03.html",
+        "armor": {
+            "name": "最终审判服",
+            "image": "images/set_heralds/legendary_sets/0310Final Judgement.webp"
+        },
+        "weapon": {
+            "name": "宿命终结者",
+            "image": "images/set_heralds/legendary_sets/0320Fate's End.webp"
+        },
+        "helmet": {
+            "name": "新月面甲",
+            "image": "images/set_heralds/legendary_sets/0330Crescent Visor.webp"
+        },
+        "ranged": {
+            "name": "蜻蜓飞针",
+            "image": "images/set_heralds/legendary_sets/0340Dragonfly's Bite.webp"
+        }
+    },
+    {
+        "id": 1304,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "追踪者",
+        "image": "images/Heralds.png",
+        "bonus": "—",
+        "link": "codex/codex_herald_04.html",
+        "armor": {
+            "name": "护臂-12",
+            "image": "images/set_heralds/legendary_sets/0410ABL-12.webp"
+        },
+        "weapon": {
+            "name": "改良战剪",
+            "image": "images/set_heralds/legendary_sets/0420Improved Pruner.webp"
+        },
+        "helmet": {
+            "name": "佛克",
+            "image": "images/set_heralds/legendary_sets/0430V.O.A.K..webp"
+        },
+        "ranged": {
+            "name": "冰鱼镖",
+            "image": "images/set_heralds/legendary_sets/0440Glacial Harpoon.webp"
+        }
+    },
+    {
+        "id": 1305,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "暗影工匠",
+        "image": "images/set_heralds/legendary_sets/0500Shadow Artisan.webp",
+        "bonus": "在战斗中，你会得到多种型号的暗影复制人的协助",
+        "link": "codex/codex_herald_05.html",
+        "armor": {
+            "name": "暗色夹克",
+            "image": "images/set_heralds/legendary_sets/0510Obscure Jacket.webp"
+        },
+        "weapon": {
+            "name": "恐怖收割者",
+            "image": "images/set_heralds/legendary_sets/0520Blood Reaper.webp"
+        },
+        "helmet": {
+            "name": "隐秘面甲",
+            "image": "images/set_heralds/legendary_sets/0530Stealth Visor.webp"
+        },
+        "ranged": {
+            "name": "超星环刃",
+            "image": "images/set_heralds/legendary_sets/0540Supernova.webp"
+        }
+    },
+    {
+        "id": 1306,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "未来守护者",
+        "image": "images/set_heralds/legendary_sets/0600Future Keeper.webp",
+        "bonus": "这个快速复制人结合了先锋的暗影技术和未来军团兵的创造性解释······",
+        "link": "codex/codex_herald_06.html",
+        "armor": {
+            "name": "超然护甲",
+            "image": "images/set_heralds/legendary_sets/0610Detachment.webp"
+        },
+        "weapon": {
+            "name": "午夜魔爪",
+            "image": "images/set_heralds/legendary_sets/0620Nocturnal Clutches.webp"
+        },
+        "helmet": {
+            "name": "静心头盔",
+            "image": "images/set_heralds/legendary_sets/0630Ataraxia.webp"
+        },
+        "ranged": {
+            "name": "蜻蜓钢镖",
+            "image": "images/set_heralds/legendary_sets/0640Steel Dragonflies.webp"
+        }
+    },
+    {
+        "id": 1307,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "虚空守望者",
+        "image": "images/set_heralds/legendary_sets/0700Void Warden.webp",
+        "bonus": "污染对手的暗影能量并召唤荒原的神秘力量来助你一臂之力",
+        "link": "codex/codex_herald_07.html",
+        "armor": {
+            "name": "守护星",
+            "image": "images/set_heralds/legendary_sets/0710Significator.webp"
+        },
+        "weapon": {
+            "name": "螯肢拳剑",
+            "image": "images/set_heralds/legendary_sets/0720Chelicerae.webp"
+        },
+        "helmet": {
+            "name": "蜈蚣头盔",
+            "image": "images/set_heralds/legendary_sets/0730Scolopendrae.webp"
+        },
+        "ranged": {
+            "name": "林之投射",
+            "image": "images/set_heralds/legendary_sets/0740Ling Project.webp"
+        }
+    },
+    {
+        "id": 1308,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "捕食者",
+        "image": "images/Heralds.png",
+        "bonus": "—",
+        "link": "codex/codex_herald_08.html",
+        "armor": {
+            "name": "稀树草原",
+            "image": "images/set_heralds/legendary_sets/0810Savannah.webp"
+        },
+        "weapon": {
+            "name": "复苏",
+            "image": "images/set_heralds/legendary_sets/0820Revival.webp"
+        },
+        "helmet": {
+            "name": "豺狼帕拉迪克玛",
+            "image": "images/set_heralds/legendary_sets/0830Jackal Paradigma.webp"
+        },
+        "ranged": {
+            "name": "奥卡达的剃刀",
+            "image": "images/set_heralds/legendary_sets/0840Okada's Razor.webp"
+        }
+    },
+    {
+        "id": 1309,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "迫近之夜的乌鸦",
+        "image": "images/set_heralds/legendary_sets/0900Raven of the Looming Night.webp",
+        "bonus": "迫近之夜的乌鸦欣赏你的技艺，赠予了你一种特殊的茶叶配方和一招独特的武士刀技法",
+        "link": "codex/codex_herald_09.html",
+        "armor": {
+            "name": "午夜飞行",
+            "image": "images/set_heralds/legendary_sets/0910Midnight Flight.webp"
+        },
+        "weapon": {
+            "name": "乌鸦利爪",
+            "image": "images/set_heralds/legendary_sets/0920Raven's Talon.webp"
+        },
+        "helmet": {
+            "name": "大师之喙",
+            "image": "images/set_heralds/legendary_sets/0930Master's Beak.webp"
+        },
+        "ranged": {
+            "name": "垂涎葫芦",
+            "image": "images/set_heralds/legendary_sets/0940Coveted Vessel.webp"
+        }
+    },
+    {
+        "id": 1310,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "陌生人",
+        "image": "images/set_heralds/legendary_sets/1000Stranger.webp",
+        "bonus": "你精通暗影术，并能向敌人冲刺施以强力攻击",
+        "link": "codex/codex_herald_10.html",
+        "armor": {
+            "name": "孤寂负担",
+            "image": "images/set_heralds/legendary_sets/1010Burden of Loneliness.webp"
+        },
+        "weapon": {
+            "name": "世界切割者",
+            "image": "images/set_heralds/legendary_sets/1020World Slicer.webp"
+        },
+        "helmet": {
+            "name": "时间之眼",
+            "image": "images/set_heralds/legendary_sets/1030Eye of Time.webp"
+        },
+        "ranged": {
+            "name": "空间陷阱",
+            "image": "images/set_heralds/legendary_sets/1040Spatial Trap.webp"
+        }
+    },
+    {
+        "id": 1311,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "恶魔王子",
+        "image": "images/set_heralds/legendary_sets/1100Demon Prince.webp",
+        "bonus": "控制对手并偷取生命值",
+        "link": "codex/codex_herald_11.html",
+        "armor": {
+            "name": "奢华皮草",
+            "image": "images/set_heralds/legendary_sets/1110Luxurious Furs.webp"
+        },
+        "weapon": {
+            "name": "教团之爪",
+            "image": "images/set_heralds/legendary_sets/1120Order's Claws.webp"
+        },
+        "helmet": {
+            "name": "自大狂金冠",
+            "image": "images/set_heralds/legendary_sets/1130Egomaniac's Crown.webp"
+        },
+        "ranged": {
+            "name": "嫉妒之吻",
+            "image": "images/set_heralds/legendary_sets/1140Jealous Kiss.webp"
+        }
+    },
+    {
+        "id": 1312,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "纪元毁灭者",
+        "image": "images/set_heralds/legendary_sets/1200Destroyer of Epochs.webp",
+        "bonus": "你可以使用出色的武士刀技、时间操控术和陷阱术",
+        "link": "codex/codex_herald_12.html",
+        "armor": {
+            "name": "恶魔长袍",
+            "image": "images/set_heralds/legendary_sets/1210Demon's Robe.webp"
+        },
+        "weapon": {
+            "name": "隽永之刃",
+            "image": "images/set_heralds/legendary_sets/1220Blade of Timelessness.webp"
+        },
+        "helmet": {
+            "name": "凝望无限",
+            "image": "images/set_heralds/legendary_sets/1230Gaze Into Infinity.webp"
+        },
+        "ranged": {
+            "name": "迷宫碎片",
+            "image": "images/set_heralds/legendary_sets/1240Shards of the Maze.webp"
+        }
+    },
+    {
+        "id": 1313,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "虚空合唱",
+        "image": "images/set_heralds/legendary_sets/1300Chorus of the Void.webp",
+        "bonus": "在三种虚空能量间进行切换，从而在战斗中获得其特殊加成和技能",
+        "link": "codex/codex_herald_13.html",
+        "armor": {
+            "name": "七人委员会",
+            "image": "images/set_heralds/legendary_sets/1310Council of Seven.webp"
+        },
+        "weapon": {
+            "name": "法则之战",
+            "image": "images/set_heralds/legendary_sets/1320Battle of Laws.webp"
+        },
+        "helmet": {
+            "name": "无限之旅",
+            "image": "images/set_heralds/legendary_sets/1330Infinite Journey.webp"
+        },
+        "ranged": {
+            "name": "因迪格",
+            "image": "images/set_heralds/legendary_sets/1340Indigo.webp"
+        }
+    },
+    {
+        "id": 1314,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "虚空灵魂复制人",
+        "image": "images/set_heralds/legendary_sets/1400Void Anibot.webp",
+        "bonus": "控制虚空中的混沌，但小心———它敌友不分！",
+        "link": "codex/codex_herald_14.html",
+        "armor": {
+            "name": "起源躯壳",
+            "image": "images/set_heralds/legendary_sets/1410Shell of Genesis.webp"
+        },
+        "weapon": {
+            "name": "多数意愿",
+            "image": "images/set_heralds/legendary_sets/1420Will of Many.webp"
+        },
+        "helmet": {
+            "name": "二元假说",
+            "image": "images/set_heralds/legendary_sets/1430Duality Hypothesis.webp"
+        },
+        "ranged": {
+            "name": "混沌刀刃",
+            "image": "images/set_heralds/legendary_sets/1440Chaos Blades.webp"
+        }
+    },
+    {
+        "id": 1315,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "邪灵附身",
+        "image": "images/set_heralds/legendary_sets/1500Possessed.webp",
+        "bonus": "进行闪电般的反击，拥抱乌鸦之力，并将其威力释放到你的敌人身上！",
+        "link": "codex/codex_herald_15.html",
+        "armor": {
+            "name": "银顶山道的浪人",
+            "image": "images/set_heralds/legendary_sets/1510Ronin of the Silver Passage.webp"
+        },
+        "weapon": {
+            "name": "乌鸦之指",
+            "image": "images/set_heralds/legendary_sets/1520Raven's Finger.webp"
+        },
+        "helmet": {
+            "name": "苍穹",
+            "image": "images/set_heralds/legendary_sets/1530Firmament.webp"
+        },
+        "ranged": {
+            "name": "风暴苦无",
+            "image": "images/set_heralds/legendary_sets/1540Kunai of Storms.webp"
+        }
+    },
+    {
+        "id": 1316,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "死亡森林三魄",
+        "image": "images/set_heralds/legendary_sets/1600Dead Forest Triad.webp",
+        "bonus": "服从死亡森林三魄的力量，成为可怕的复仇武器",
+        "link": "codex/codex_herald_16.html",
+        "armor": {
+            "name": "森林遗骸",
+            "image": "images/set_heralds/legendary_sets/1610Forest's Postmortem.webp"
+        },
+        "weapon": {
+            "name": "痛苦枝桠",
+            "image": "images/set_heralds/legendary_sets/1620Branches of Pain.webp"
+        },
+        "helmet": {
+            "name": "傀儡",
+            "image": "images/set_heralds/legendary_sets/1630Puppet.webp"
+        },
+        "ranged": {
+            "name": "复仇芳英",
+            "image": "images/set_heralds/legendary_sets/1640Petals of Revenge.webp"
+        }
+    },
+    {
+        "id": 1317,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "窃名者",
+        "image": "images/set_heralds/legendary_sets/1700Namestealer.webp",
+        "bonus": "用刺客招式恐吓对手并刺穿他们的心脏",
+        "link": "codex/codex_herald_17.html",
+        "armor": {
+            "name": "绯红猎人",
+            "image": "images/set_heralds/legendary_sets/1710Crimson Hunter.webp"
+        },
+        "weapon": {
+            "name": "无名复仇",
+            "image": "images/set_heralds/legendary_sets/1720Nameless Reprise.webp"
+        },
+        "helmet": {
+            "name": "梦魇之脸",
+            "image": "images/set_heralds/legendary_sets/1730Nightmare Face.webp"
+        },
+        "ranged": {
+            "name": "幻影碎片",
+            "image": "images/set_heralds/legendary_sets/1740Phantom Shards.webp"
+        }
+    },
+    {
+        "id": 1318,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "虚空誊写者",
+        "image": "images/set_heralds/legendary_sets/1800Void Scribe.webp",
+        "bonus": "让禁忌的特内布里斯之语化作你的武器，书写敌人的死亡！",
+        "link": "codex/codex_herald_18.html",
+        "armor": {
+            "name": "第六卷",
+            "image": "images/set_heralds/legendary_sets/1810Volume Six.webp"
+        },
+        "weapon": {
+            "name": "三蚀笔锋",
+            "image": "images/set_heralds/legendary_sets/1820Triple Eclipse Nib.webp"
+        },
+        "helmet": {
+            "name": "腾升",
+            "image": "images/set_heralds/legendary_sets/1830Exaltation.webp"
+        },
+        "ranged": {
+            "name": "混沌赠礼",
+            "image": "images/set_heralds/legendary_sets/1840Chaos's Gifts.webp"
+        }
+    },
+    {
+        "id": 1319,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "虚空之梦",
+        "image": "images/set_heralds/legendary_sets/1900Void's Dream.webp",
+        "bonus": "敕命虚空能量，升入星界形态，以星辰之力将敌人从存在中抹去",
+        "link": "codex/codex_herald_19.html",
+        "armor": {
+            "name": "虚空巨口",
+            "image": "images/set_heralds/legendary_sets/1910Maw of the Void.webp"
+        },
+        "weapon": {
+            "name": "无限门钥",
+            "image": "images/set_heralds/legendary_sets/1920Key To Infinity.webp"
+        },
+        "helmet": {
+            "name": "星辰管渠",
+            "image": "images/set_heralds/legendary_sets/1930Stellar Conduit.webp"
+        },
+        "ranged": {
+            "name": "星云种子",
+            "image": "images/set_heralds/legendary_sets/1940Nebula Seeds.webp"
+        }
+    },
+    {
+        "id": 1320,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "最后接线员",
+        "image": "images/set_heralds/legendary_sets/2000Last Operator.webp",
+        "bonus": "你是最后一个能够使用失落的天线技术操作来自虚空不同世界的能量信号的人",
+        "link": "codex/codex_herald_20.html",
+        "armor": {
+            "name": "星辰任务",
+            "image": "images/set_heralds/legendary_sets/2010Mission of Stars.webp"
+        },
+        "weapon": {
+            "name": "中继刃",
+            "image": "images/set_heralds/legendary_sets/2020Relay.webp"
+        },
+        "helmet": {
+            "name": "接收盔",
+            "image": "images/set_heralds/legendary_sets/2030Receiver.webp"
+        },
+        "ranged": {
+            "name": "蓄能雷",
+            "image": "images/set_heralds/legendary_sets/2040Accumulators.webp"
+        }
+    },
+    {
+        "id": 1321,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "霓幻魅影",
+        "image": "images/set_heralds/legendary_sets/2100Neon Phantom.webp",
+        "bonus": "用钢丝缠绕敌人，并用华丽的双武士刀招式惩罚他们",
+        "link": "codex/codex_herald_21.html",
+        "armor": {
+            "name": "地下外壳",
+            "image": "images/set_heralds/legendary_sets/2110Underground Shell.webp"
+        },
+        "weapon": {
+            "name": "1+1",
+            "image": "images/set_heralds/legendary_sets/2120 1+1.webp"
+        },
+        "helmet": {
+            "name": "魅影凝视",
+            "image": "images/set_heralds/legendary_sets/2130Phantom Gaze.webp"
+        },
+        "ranged": {
+            "name": "痛楚之吻",
+            "image": "images/set_heralds/legendary_sets/2140Kisses of Pain.webp"
+        }
+    },
+    {
+        "id": 1322,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "终焉日蚀",
+        "image": "images/set_heralds/legendary_sets/2200Final Eclipse.webp",
+        "bonus": "驾驭垂死之星的力量，以一连串的攻击与招式将敌人彻底压制",
+        "link": "codex/codex_herald_22.html",
+        "armor": {
+            "name": "蚀之祭司",
+            "image": "images/set_heralds/legendary_sets/2210Priest of Eclipse.webp"
+        },
+        "weapon": {
+            "name": "星之礼物",
+            "image": "images/set_heralds/legendary_sets/2220Gift of the Star.webp"
+        },
+        "helmet": {
+            "name": "告别王冠",
+            "image": "images/set_heralds/legendary_sets/2230Farewell Crown.webp"
+        },
+        "ranged": {
+            "name": "哀悼新月",
+            "image": "images/set_heralds/legendary_sets/2240Grieving Crescents.webp"
+        }
+    },
+    {
+        "id": 1323,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "黄金射手",
+        "image": "images/set_heralds/legendary_sets/2300Golden Gunner.webp",
+        "bonus": "在战场上疾速飞驰，向对手倾泻无尽的弹雨，让所有人见识谁才是真正的老大！",
+        "link": "codex/codex_herald_23.html",
+        "armor": {
+            "name": "海盗夹克",
+            "image": "images/set_heralds/legendary_sets/2310Boarding Jacket.webp"
+        },
+        "weapon": {
+            "name": "海中巨蟒",
+            "image": "images/set_heralds/legendary_sets/2320Sea Serpent.webp"
+        },
+        "helmet": {
+            "name": "射手的执念",
+            "image": "images/set_heralds/legendary_sets/2330Gunner's Obsession.webp"
+        },
+        "ranged": {
+            "name": "临终呜咽",
+            "image": "images/set_heralds/legendary_sets/2340Final Rattle.webp"
+        }
+    },
+    {
+        "id": 1324,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "深海先驱",
+        "image": "images/set_heralds/legendary_sets/2400Pioneer of the Depths.webp",
+        "bonus": "潜入暗影能量，召唤远古怪物的触手！",
+        "link": "codex/codex_herald_24.html",
+        "armor": {
+            "name": "首嗣之拥",
+            "image": "images/set_heralds/legendary_sets/2410Firstborn's Embrace.webp"
+        },
+        "weapon": {
+            "name": "深渊骇怖",
+            "image": "images/set_heralds/legendary_sets/2420Abyssal Horror.webp"
+        },
+        "helmet": {
+            "name": "启示之眼",
+            "image": "images/set_heralds/legendary_sets/2430Eyes of Revelation.webp"
+        },
+        "ranged": {
+            "name": "渊薮之刺",
+            "image": "images/set_heralds/legendary_sets/2440Depthpiercer.webp"
+        }
+    },
+    {
+        "id": 1325,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "恶魔先知",
+        "image": "images/set_heralds/legendary_sets/2500Demon Prophet.webp",
+        "bonus": "释放暗影之体的战力，与忠诚的同志协同作战，以毁灭性的招式压倒对手",
+        "link": "codex/codex_herald_25.html",
+        "armor": {
+            "name": "新自然",
+            "image": "images/set_heralds/legendary_sets/2510New Nature.webp"
+        },
+        "weapon": {
+            "name": "阿拉贝拉",
+            "image": "images/set_heralds/legendary_sets/2520Arabella.webp"
+        },
+        "helmet": {
+            "name": "连梦之桥",
+            "image": "images/set_heralds/legendary_sets/2530Bridge Between Dreams.webp"
+        },
+        "ranged": {
+            "name": "安乐死",
+            "image": "images/set_heralds/legendary_sets/2540Euthanasia.webp"
+        }
+    },
+    {
+        "id": 1326,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "幕府将军",
+        "image": "images/set_heralds/legendary_sets/2600Shogun.webp",
+        "bonus": "掌握暗影浩劫的战力，敕命你的忠诚仆从，以一连串的暗影招式摧毁对手",
+        "link": "codex/codex_herald_26.html",
+        "armor": {
+            "name": "战争法则",
+            "image": "images/set_heralds/legendary_sets/2610The Law of War.webp"
+        },
+        "weapon": {
+            "name": "篡位者",
+            "image": "images/set_heralds/legendary_sets/2620Usurper.webp"
+        },
+        "helmet": {
+            "name": "暴君面容",
+            "image": "images/set_heralds/legendary_sets/2630Tyrant's Visage.webp"
+        },
+        "ranged": {
+            "name": "黑风",
+            "image": "images/set_heralds/legendary_sets/2640Black Wind.webp"
+        }
     }
 ];

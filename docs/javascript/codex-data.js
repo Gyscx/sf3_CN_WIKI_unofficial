@@ -189,7 +189,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "怒火与嗜咬",
-            "image": "images/set_legion/legendary_sets/0820Fury and Bitey.webp"
+            "image": "images/set_legion/legendary_sets/0820Fury and Bitey.webp",
+            "variants": [
+                {
+                    "name": "振奋与大锤",
+                    "image": "images/set_legion/legendary_sets/0821Pump-Up and Sledge.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "熊之丛林",
@@ -214,7 +220,17 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "不朽",
-            "image": "images/set_legion/legendary_sets/0920Immortality.webp"
+            "image": "images/set_legion/legendary_sets/0920Immortality.webp",
+            "variants": [
+                {
+                    "name": "蔚蓝之王",
+                    "image": "images/set_legion/legendary_sets/0921Azure King.webp"
+                },
+                {
+                    "name": "安魂曲",
+                    "image": "images/set_legion/legendary_sets/0922Requiem.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "永恒呜咽",
@@ -239,7 +255,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "玛格玛利翁",
-            "image": "images/set_legion/legendary_sets/1020Magmarion.webp"
+            "image": "images/set_legion/legendary_sets/1020Magmarion.webp",
+            "variants": [
+                {
+                    "name": "诱惑者",
+                    "image": "images/set_legion/legendary_sets/1021Beguiler.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "被遗忘的英雄",
@@ -264,7 +286,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "夜猎者",
-            "image": "images/set_legion/legendary_sets/1120Nightstalker.webp"
+            "image": "images/set_legion/legendary_sets/1120Nightstalker.webp",
+            "variants": [
+                {
+                    "name": "震击核心",
+                    "image": "images/set_legion/legendary_sets/1121Core of Shock.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "指挥官花冠",
@@ -289,7 +317,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "巨人克星",
-            "image": "images/set_legion/legendary_sets/1220Bane of Giants.webp"
+            "image": "images/set_legion/legendary_sets/1220Bane of Giants.webp",
+            "variants": [
+                {
+                    "name": "回火烈阳",
+                    "image": "images/set_legion/legendary_sets/1221Tempered Sun.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "警惕哨兵",
@@ -314,7 +348,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "约瑟芬二世",
-            "image": "images/set_legion/legendary_sets/1320Josephine the Second.webp"
+            "image": "images/set_legion/legendary_sets/1320Josephine the Second.webp",
+            "variants": [
+                {
+                    "name": "优雅火花",
+                    "image": "images/set_legion/legendary_sets/1321Graceful Spark.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "月下阴影",
@@ -339,7 +379,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "冰霜獠牙",
-            "image": "images/set_legion/legendary_sets/1420Frost Fangs.webp"
+            "image": "images/set_legion/legendary_sets/1420Frost Fangs.webp",
+            "variants": [
+                {
+                    "name": "冰霜巨人的回声",
+                    "image": "images/set_legion/legendary_sets/1421Ice Giant's Echo.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "永恒枝桠",
@@ -364,7 +410,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "荣华俊秀",
-            "image": "images/set_legion/legendary_sets/1520Fortune and Handsome.webp"
+            "image": "images/set_legion/legendary_sets/1520Fortune and Handsome.webp",
+            "variants": [
+                {
+                    "name": "辉光灿烂",
+                    "image": "images/set_legion/legendary_sets/1521Radiance and Bling.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "颌骨守护者",
@@ -389,7 +441,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "不朽守望",
-            "image": "images/set_legion/legendary_sets/1620Undying Watch.webp"
+            "image": "images/set_legion/legendary_sets/1620Undying Watch.webp",
+            "variants": [
+                {
+                    "name": "黎明之歌",
+                    "image": "images/set_legion/legendary_sets/1621Song of Dawn.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "殉难者面容",
@@ -414,7 +472,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "薇薇安",
-            "image": "images/set_legion/legendary_sets/1720Vivienne.webp"
+            "image": "images/set_legion/legendary_sets/1720Vivienne.webp",
+            "variants": [
+                {
+                    "name": "黛安娜",
+                    "image": "images/set_legion/legendary_sets/1721Diana.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "野兽之笑",
@@ -1989,7 +2053,17 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "信仰巅峰",
-            "image": "images/set_legion/legendary_sets/1820Pinnacle of Faith.webp"
+            "image": "images/set_legion/legendary_sets/1820Pinnacle of Faith.webp",
+            "variants": [
+                {
+                    "name": "迷失者的祈祷",
+                    "image": "images/set_legion/legendary_sets/1821Pray of the Lost.webp"
+                },
+                {
+                    "name": "自然护卫者",
+                    "image": "images/set_legion/legendary_sets/1822Defender of Nature.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "天界王冠",
@@ -2014,7 +2088,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "君主的覆灭",
-            "image": "images/set_legion/legendary_sets/1920Monarch's Demise.webp"
+            "image": "images/set_legion/legendary_sets/1920Monarch's Demise.webp",
+            "variants": [
+                {
+                    "name": "暗焚虚空",
+                    "image": "images/set_legion/legendary_sets/1921Smoldering Void.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "王冠吞噬者",
@@ -2364,7 +2444,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "万年种子",
-            "image": "images/set_dynasty/legendary_sets/1220Seeds of Aeons.webp"
+            "image": "images/set_dynasty/legendary_sets/1220Seeds of Aeons.webp",
+            "variants": [
+                {
+                    "name": "命运纹饰",
+                    "image": "images/set_dynasty/legendary_sets/1221Tracery of Fate.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "缺失之主",
@@ -2439,7 +2525,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "蜕变献祭",
-            "image": "images/set_dynasty/legendary_sets/1520Sacrifice to Metamorphosis.webp"
+            "image": "images/set_dynasty/legendary_sets/1520Sacrifice to Metamorphosis.webp",
+            "variants": [
+                {
+                    "name": "有意义的痛苦",
+                    "image": "images/set_dynasty/legendary_sets/1521Meaningful Suffering.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "臣民复兴",
@@ -2464,7 +2556,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "咆哮怒焰",
-            "image": "images/set_dynasty/legendary_sets/1620Howling Blaze.webp"
+            "image": "images/set_dynasty/legendary_sets/1620Howling Blaze.webp",
+            "variants": [
+                {
+                    "name": "碧玉之心",
+                    "image": "images/set_dynasty/legendary_sets/1621Jade Heart.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "神龙封印",
@@ -2489,7 +2587,17 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "天裂",
-            "image": "images/set_dynasty/legendary_sets/1720Celestial Rift.webp"
+            "image": "images/set_dynasty/legendary_sets/1720Celestial Rift.webp",
+            "variants": [
+                {
+                    "name": "虚空刺突",
+                    "image": "images/set_dynasty/legendary_sets/1721Void Piercer.webp"
+                },
+                {
+                    "name": "升灵之魂",
+                    "image": "images/set_dynasty/legendary_sets/1722Spirit Ascendant.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "灼热之瞳",
@@ -2514,7 +2622,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "天界仪式",
-            "image": "images/set_dynasty/legendary_sets/1820Celestial Ceremony.webp"
+            "image": "images/set_dynasty/legendary_sets/1820Celestial Ceremony.webp",
+            "variants": [
+                {
+                    "name": "海燕",
+                    "image": "images/set_dynasty/legendary_sets/1821Petrel.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "光耀王冠",
@@ -2539,7 +2653,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "涯角枪",
-            "image": "images/set_dynasty/legendary_sets/1920Edge of the Horizon.webp"
+            "image": "images/set_dynasty/legendary_sets/1920Edge of the Horizon.webp",
+            "variants": [
+                {
+                    "name": "绯红战场的最后一人",
+                    "image": "images/set_dynasty/legendary_sets/1921Last on the Crimson Field.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "勇气之旗",
@@ -2564,7 +2684,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "开辟混沌",
-            "image": "images/set_dynasty/legendary_sets/2020Chaos Splitter.webp"
+            "image": "images/set_dynasty/legendary_sets/2020Chaos Splitter.webp",
+            "variants": [
+                {
+                    "name": "风暴之子",
+                    "image": "images/set_dynasty/legendary_sets/2021Stormborn.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "造物之巅",
@@ -2589,7 +2715,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "征服者封印",
-            "image": "images/set_dynasty/legendary_sets/2120Seals of the Conqueror.webp"
+            "image": "images/set_dynasty/legendary_sets/2120Seals of the Conqueror.webp",
+            "variants": [
+                {
+                    "name": "王国吞噬者",
+                    "image": "images/set_dynasty/legendary_sets/2121Devourers of Kingdoms.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "奠基者王冠",
@@ -2739,7 +2871,17 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "午夜魔爪",
-            "image": "images/set_heralds/legendary_sets/0620Nocturnal Clutches.webp"
+            "image": "images/set_heralds/legendary_sets/0620Nocturnal Clutches.webp",
+            "variants": [
+                {
+                    "name": "禁忌诗篇",
+                    "image": "images/set_heralds/legendary_sets/0621Forbidden Verses.webp"
+                },
+                {
+                    "name": "镁合金序列器",
+                    "image": "images/set_heralds/legendary_sets/0622Magmium Sequencers.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "静心头盔",
@@ -2814,7 +2956,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "乌鸦利爪",
-            "image": "images/set_heralds/legendary_sets/0920Raven's Talon.webp"
+            "image": "images/set_heralds/legendary_sets/0920Raven's Talon.webp",
+            "variants": [
+                {
+                    "name": "暗影大马士革",
+                    "image": "images/set_heralds/legendary_sets/0921Shadow Damascus.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "大师之喙",
@@ -2914,7 +3062,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "法则之战",
-            "image": "images/set_heralds/legendary_sets/1320Battle of Laws.webp"
+            "image": "images/set_heralds/legendary_sets/1320Battle of Laws.webp",
+            "variants": [
+                {
+                    "name": "法则共鸣",
+                    "image": "images/set_heralds/legendary_sets/1321Resonance of Laws.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "无限之旅",
@@ -2939,7 +3093,17 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "多数意愿",
-            "image": "images/set_heralds/legendary_sets/1420Will of Many.webp"
+            "image": "images/set_heralds/legendary_sets/1420Will of Many.webp",
+            "variants": [
+                {
+                    "name": "混沌脉动",
+                    "image": "images/set_heralds/legendary_sets/1421Chaos Pulse.webp"
+                },
+                {
+                    "name": "行星探险者",
+                    "image": "images/set_heralds/legendary_sets/1422Planetary Explorers.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "二元假说",
@@ -2964,7 +3128,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "乌鸦之指",
-            "image": "images/set_heralds/legendary_sets/1520Raven's Finger.webp"
+            "image": "images/set_heralds/legendary_sets/1520Raven's Finger.webp",
+            "variants": [
+                {
+                    "name": "乌鸦之味",
+                    "image": "images/set_heralds/legendary_sets/1521Taste of the Raven.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "苍穹",
@@ -2989,7 +3159,17 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "痛苦枝桠",
-            "image": "images/set_heralds/legendary_sets/1620Branches of Pain.webp"
+            "image": "images/set_heralds/legendary_sets/1620Branches of Pain.webp",
+            "variants": [
+                {
+                    "name": "荒原之歌",
+                    "image": "images/set_heralds/legendary_sets/1621Songs of Wasteland.webp"
+                },
+                {
+                    "name": "被吞噬者的低语",
+                    "image": "images/set_heralds/legendary_sets/1622Whispers of the Consumed.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "傀儡",
@@ -3014,7 +3194,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "无名复仇",
-            "image": "images/set_heralds/legendary_sets/1720Nameless Reprise.webp"
+            "image": "images/set_heralds/legendary_sets/1720Nameless Reprise.webp",
+            "variants": [
+                {
+                    "name": "暮光之爪",
+                    "image": "images/set_heralds/legendary_sets/1721Twilight Talons.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "梦魇之脸",
@@ -3039,7 +3225,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "三蚀笔锋",
-            "image": "images/set_heralds/legendary_sets/1820Triple Eclipse Nib.webp"
+            "image": "images/set_heralds/legendary_sets/1820Triple Eclipse Nib.webp",
+            "variants": [
+                {
+                    "name": "皈依墨迹",
+                    "image": "images/set_heralds/legendary_sets/1821Proselyte of the Ink.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "腾升",
@@ -3064,7 +3256,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "无限门钥",
-            "image": "images/set_heralds/legendary_sets/1920Key To Infinity.webp"
+            "image": "images/set_heralds/legendary_sets/1920Key To Infinity.webp",
+            "variants": [
+                {
+                    "name": "崭新开始",
+                    "image": "images/set_heralds/legendary_sets/1921New Beginning.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "星辰管渠",
@@ -3089,7 +3287,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "中继刃",
-            "image": "images/set_heralds/legendary_sets/2020Relay.webp"
+            "image": "images/set_heralds/legendary_sets/2020Relay.webp",
+            "variants": [
+                {
+                    "name": "特内布里斯的承诺",
+                    "image": "images/set_heralds/legendary_sets/2021Tenebris' Promise.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "接收盔",
@@ -3114,7 +3318,17 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "1+1",
-            "image": "images/set_heralds/legendary_sets/2120 1+1.webp"
+            "image": "images/set_heralds/legendary_sets/2120 1+1.webp",
+            "variants": [
+                {
+                    "name": "终章诗句",
+                    "image": "images/set_heralds/legendary_sets/2121Last Verses.webp"
+                },
+                {
+                    "name": "草莓果酱",
+                    "image": "images/set_heralds/legendary_sets/2122Strawberry Sauce.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "魅影凝视",
@@ -3139,7 +3353,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "星之礼物",
-            "image": "images/set_heralds/legendary_sets/2220Gift of the Star.webp"
+            "image": "images/set_heralds/legendary_sets/2220Gift of the Star.webp",
+            "variants": [
+                {
+                    "name": "镜光",
+                    "image": "images/set_heralds/legendary_sets/2221Mirror Light.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "告别王冠",
@@ -3164,7 +3384,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "海中巨蟒",
-            "image": "images/set_heralds/legendary_sets/2320Sea Serpent.webp"
+            "image": "images/set_heralds/legendary_sets/2320Sea Serpent.webp",
+            "variants": [
+                {
+                    "name": "谈判破裂",
+                    "image": "images/set_heralds/legendary_sets/2321Deal Breaker.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "射手的执念",
@@ -3189,7 +3415,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "深渊骇怖",
-            "image": "images/set_heralds/legendary_sets/2420Abyssal Horror.webp"
+            "image": "images/set_heralds/legendary_sets/2420Abyssal Horror.webp",
+            "variants": [
+                {
+                    "name": "原初之怒",
+                    "image": "images/set_heralds/legendary_sets/2421Primordial Wrath.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "启示之眼",
@@ -3210,7 +3442,13 @@ window.CODEX_SETS = [
         "link": "codex/codex_herald_25.html",
         "armor": {
             "name": "新自然",
-            "image": "images/set_heralds/legendary_sets/2510New Nature.webp"
+            "image": "images/set_heralds/legendary_sets/2510New Nature.webp",
+            "variants": [
+                {
+                    "name": "怜悯解剖",
+                    "image": "images/set_heralds/legendary_sets/2511Anatomy of Mercy.webp"
+                }
+            ]
         },
         "weapon": {
             "name": "阿拉贝拉",
@@ -3239,7 +3477,13 @@ window.CODEX_SETS = [
         },
         "weapon": {
             "name": "篡位者",
-            "image": "images/set_heralds/legendary_sets/2620Usurper.webp"
+            "image": "images/set_heralds/legendary_sets/2620Usurper.webp",
+            "variants": [
+                {
+                    "name": "最终敕令",
+                    "image": "images/set_heralds/legendary_sets/2621Final Edict.webp"
+                }
+            ]
         },
         "helmet": {
             "name": "暴君面容",
@@ -3248,6 +3492,991 @@ window.CODEX_SETS = [
         "ranged": {
             "name": "黑风",
             "image": "images/set_heralds/legendary_sets/2640Black Wind.webp"
+        }
+    },
+    {
+        "id": 1401,
+        "faction": "legion",
+        "rarity": "special",
+        "name": "裁决长老",
+        "image": "images/Legion.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "染红战铠",
+            "image": "images/set_legion/unique_sets/0110Sanguine Cowl.webp"
+        },
+        "weapon": {
+            "name": "噬恶者",
+            "image": "images/set_legion/unique_sets/0120Sin Eater.webp"
+        },
+        "helmet": {
+            "name": "夺魂之眼",
+            "image": "images/set_legion/unique_sets/0130Eye of the Reaper.webp"
+        },
+        "ranged": {
+            "name": "剔肉飞斧",
+            "image": "images/set_legion/unique_sets/0140Excarnators.webp"
+        }
+    },
+    {
+        "id": 1402,
+        "faction": "legion",
+        "rarity": "special",
+        "name": "沼地人",
+        "image": "images/Legion.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "沼地人迷彩服",
+            "image": "images/set_legion/unique_sets/0210Swamper's Camouflage.webp"
+        },
+        "weapon": {
+            "name": "双邪锤",
+            "image": "images/set_legion/unique_sets/0220Wicked Twins.webp"
+        },
+        "helmet": {
+            "name": "沼地人护盔",
+            "image": "images/set_legion/unique_sets/0230Swamper's Headgear.webp"
+        },
+        "ranged": {
+            "name": "束链飞斧",
+            "image": "images/set_legion/unique_sets/0240Chained Hatchets.webp"
+        }
+    },
+    {
+        "id": 1403,
+        "faction": "legion",
+        "rarity": "special",
+        "name": "不朽领主",
+        "image": "images/set_legion/unique_sets/0300Immortal Lord.webp",
+        "bonus": "腐败之力让你得以造成流血，夺去生命，并在受到致命伤害后复活",
+        "link": "codex/codex_unique_leg_03.html",
+        "armor": {
+            "name": "嗜战铠甲",
+            "image": "images/set_legion/unique_sets/0310Crimson Thirst.webp"
+        },
+        "weapon": {
+            "name": "怨念之剑",
+            "image": "images/set_legion/unique_sets/0320Call of the Cursed.webp"
+        },
+        "helmet": {
+            "name": "午夜翼盔",
+            "image": "images/set_legion/unique_sets/0330Bloodwing.webp"
+        },
+        "ranged": {
+            "name": "恐怖之弩",
+            "image": "images/set_legion/unique_sets/0340Blood Spit.webp"
+        }
+    },
+    {
+        "id": 1404,
+        "faction": "legion",
+        "rarity": "special",
+        "name": "沧海风暴",
+        "image": "images/Legion.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "海洋主宰",
+            "image": "images/set_legion/unique_sets/0410Master of the Seas.webp"
+        },
+        "weapon": {
+            "name": "愤怒涌动",
+            "image": "images/set_legion/unique_sets/0420Surge of Anger.webp"
+        },
+        "helmet": {
+            "name": "风暴之眼",
+            "image": "images/set_legion/unique_sets/0430Eye of the Storm.webp"
+        },
+        "ranged": {
+            "name": "船长之言",
+            "image": "images/set_legion/unique_sets/0440Captain's Word.webp"
+        }
+    },
+    {
+        "id": 1405,
+        "faction": "legion",
+        "rarity": "special",
+        "name": "合法权威",
+        "image": "images/set_legion/unique_sets/0500Legitimate Authority.webp",
+        "bonus": "你可以通过在不受到伤害的情况下成功击中对手来收集权威象征，并利用其对对对手发动强力攻击与暴击",
+        "link": "codex/codex_unique_leg_05.html",
+        "armor": {
+            "name": "堡垒守护者",
+            "image": "images/set_legion/unique_sets/0510Fortress Keeper.webp"
+        },
+        "weapon": {
+            "name": "法律与秩序",
+            "image": "images/set_legion/unique_sets/0520Law and Order.webp"
+        },
+        "helmet": {
+            "name": "被扣财产",
+            "image": "images/set_legion/unique_sets/0530Seized Property.webp"
+        },
+        "ranged": {
+            "name": "狱卒之友",
+            "image": "images/set_legion/unique_sets/0540Jailor's Friends.webp"
+        }
+    },
+    {
+        "id": 1406,
+        "faction": "dynasty",
+        "rarity": "special",
+        "name": "节日国王",
+        "image": "images/set_dynasty/unique_sets/0100Festival King.webp",
+        "bonus": "从神秘烧瓶中饮下一口液体，你就能获得一项猴王的随机祝福",
+        "link": "codex/codex_unique_dyn_01.html",
+        "armor": {
+            "name": "猴王套装",
+            "image": "images/set_dynasty/unique_sets/0110Monkey King Outfit.webp"
+        },
+        "weapon": {
+            "name": "猴王法棒",
+            "image": "images/set_dynasty/unique_sets/0120Monkey King Staff.webp"
+        },
+        "helmet": {
+            "name": "猴王面具",
+            "image": "images/set_dynasty/unique_sets/0130Monkey King Mask.webp"
+        },
+        "ranged": {
+            "name": "猴王烧瓶",
+            "image": "images/set_dynasty/unique_sets/0140Monkey King Flask.webp"
+        }
+    },
+    {
+        "id": 1407,
+        "faction": "dynasty",
+        "rarity": "special",
+        "name": "暴雪大师",
+        "image": "images/Dynasty.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "冰龙护铠",
+            "image": "images/set_dynasty/unique_sets/0210Frozen Dragon.webp"
+        },
+        "weapon": {
+            "name": "暴雪之刃",
+            "image": "images/set_dynasty/unique_sets/0220Snowstorm Blades.webp"
+        },
+        "helmet": {
+            "name": "霜冻头盔",
+            "image": "images/set_dynasty/unique_sets/0230Frost Helmet.webp"
+        },
+        "ranged": {
+            "name": "冰川炸弹",
+            "image": "images/set_dynasty/unique_sets/0240Glacier Orbs.webp"
+        }
+    },
+    {
+        "id": 1408,
+        "faction": "dynasty",
+        "rarity": "special",
+        "name": "圣龙",
+        "image": "images/Dynasty.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "君王",
+            "image": "images/set_dynasty/unique_sets/0310Sovereign.webp"
+        },
+        "weapon": {
+            "name": "神圣帝国",
+            "image": "images/set_dynasty/unique_sets/0320Sacred Empire.webp"
+        },
+        "helmet": {
+            "name": "皇家护卫",
+            "image": "images/set_dynasty/unique_sets/0330Royal Guard.webp"
+        },
+        "ranged": {
+            "name": "日出",
+            "image": "images/set_dynasty/unique_sets/0340Sunrise.webp"
+        }
+    },
+    {
+        "id": 1409,
+        "faction": "dynasty",
+        "rarity": "special",
+        "name": "高明的行僧",
+        "image": "images/set_dynasty/unique_sets/0400Brilliant Fakir.webp",
+        "bonus": "你可以喷出火焰，削弱自己的对手",
+        "link": "codex/codex_unique_dyn_04.html",
+        "armor": {
+            "name": "表演者之魂",
+            "image": "images/set_dynasty/unique_sets/0410Performer's Soul.webp"
+        },
+        "weapon": {
+            "name": "舞台之王",
+            "image": "images/set_dynasty/unique_sets/0420Stage King.webp"
+        },
+        "helmet": {
+            "name": "天赋火花",
+            "image": "images/set_dynasty/unique_sets/0430Talent Sparks.webp"
+        },
+        "ranged": {
+            "name": "开场与结束",
+            "image": "images/set_dynasty/unique_sets/0440Opening and Finale.webp"
+        }
+    },
+    {
+        "id": 1410,
+        "faction": "herald",
+        "rarity": "special",
+        "name": "春季冠军",
+        "image": "images/set_heralds/unique_sets/0100Spring Champion.webp",
+        "bonus": "你可以从其他生物那里获取暗影能量，还能利用稀有的繁沃能量，将其用于节庆戏法",
+        "link": "codex/codex_unique_her_01.html",
+        "armor": {
+            "name": "樱花护铠",
+            "image": "images/set_heralds/unique_sets/0110Sakura Phantom.webp"
+        },
+        "weapon": {
+            "name": "铁叶刃",
+            "image": "images/set_heralds/unique_sets/0120Iron Foliage.webp"
+        },
+        "helmet": {
+            "name": "鲜花面具",
+            "image": "images/set_heralds/unique_sets/0130Blossom Mask.webp"
+        },
+        "ranged": {
+            "name": "花瓣鱼镖",
+            "image": "images/set_heralds/unique_sets/0140Petal Thrower.webp"
+        }
+    },
+    {
+        "id": 1411,
+        "faction": "herald",
+        "rarity": "special",
+        "name": "奇迹制造者",
+        "image": "images/Heralds.png",
+        "bonus": "—",
+        "link": "",
+        "armor": {
+            "name": "雪之暗影",
+            "image": "images/set_heralds/unique_sets/0210Shadow of the Snow.webp"
+        },
+        "weapon": {
+            "name": "收冰之刃",
+            "image": "images/set_heralds/unique_sets/0220Icy Reaper.webp"
+        },
+        "helmet": {
+            "name": "钢制护具",
+            "image": "images/set_heralds/unique_sets/0230Steel Focus.webp"
+        },
+        "ranged": {
+            "name": "冬日之星",
+            "image": "images/set_heralds/unique_sets/0240Winter Star.webp"
+        }
+    },
+    {
+        "id": 1412,
+        "faction": "herald",
+        "rarity": "special",
+        "name": "顶尖专家",
+        "image": "images/set_heralds/unique_sets/0300Best Specialist.webp",
+        "bonus": "回合开始时你处于暗影之体状态中，并且会获得强大的暗影技能",
+        "link": "codex/codex_unique_her_03.html",
+        "armor": {
+            "name": "实用模型",
+            "image": "images/set_heralds/unique_sets/0310Practical Model.webp"
+        },
+        "weapon": {
+            "name": "惩戒薙刀",
+            "image": "images/set_heralds/unique_sets/0320Discipline.webp"
+        },
+        "helmet": {
+            "name": "高级面甲",
+            "image": "images/set_heralds/unique_sets/0330 1st Grade Visor.webp"
+        },
+        "ranged": {
+            "name": "荣誉飞针",
+            "image": "images/set_heralds/unique_sets/0340Honor Needles.webp"
+        }
+    },
+    {
+        "id": 1413,
+        "faction": "herald",
+        "rarity": "special",
+        "name": "救星",
+        "image": "images/set_heralds/unique_sets/0400Liberator.webp",
+        "bonus": "尽可能拖延失败的到来，将对手的宿命还施彼身",
+        "link": "codex/codex_unique_her_04.html",
+        "armor": {
+            "name": "心灵感应者之宿命",
+            "image": "images/set_heralds/unique_sets/0410Fate of the Telepath.webp"
+        },
+        "weapon": {
+            "name": "断链之刃",
+            "image": "images/set_heralds/unique_sets/0420Chainbreaker.webp"
+        },
+        "helmet": {
+            "name": "特内布里斯之三瞳",
+            "image": "images/set_heralds/unique_sets/0430Three Eyes of Tenebris.webp"
+        },
+        "ranged": {
+            "name": "先兆",
+            "image": "images/set_heralds/unique_sets/0440Heralds.webp"
+        }
+    },
+    {
+        "id": 1501,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Fisherman's Dadao",
+        "image": "images/set_dynasty/common_sets/0820Fisherman's Dadao.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "渔夫大刀",
+            "image": "images/set_dynasty/common_sets/0820Fisherman's Dadao.webp"
+        }
+    },
+    {
+        "id": 1502,
+        "faction": "dynasty",
+        "rarity": "common",
+        "name": "Master's Sanjiegun",
+        "image": "images/set_dynasty/common_sets/0920Master's Sanjiegun.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "大师三节棍",
+            "image": "images/set_dynasty/common_sets/0920Master's Sanjiegun.webp"
+        }
+    },
+    {
+        "id": 1503,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Dancing Sabers",
+        "image": "images/set_dynasty/epic_sets/0820Dancing Sabers.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "舞动军刀",
+            "image": "images/set_dynasty/epic_sets/0820Dancing Sabers.webp"
+        }
+    },
+    {
+        "id": 1504,
+        "faction": "dynasty",
+        "rarity": "epic",
+        "name": "Punishment",
+        "image": "images/set_dynasty/epic_sets/0920Punishment.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "惩罚",
+            "image": "images/set_dynasty/epic_sets/0920Punishment.webp"
+        }
+    },
+    {
+        "id": 1505,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Golden Crescents",
+        "image": "images/set_dynasty/legendary_sets/2220Golden Crescents.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "金月鹿角刀",
+            "image": "images/set_dynasty/legendary_sets/2220Golden Crescents.webp"
+        }
+    },
+    {
+        "id": 1506,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Immortal Heart",
+        "image": "images/set_dynasty/legendary_sets/2320Immortal Heart.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "不朽之心",
+            "image": "images/set_dynasty/legendary_sets/2320Immortal Heart.webp"
+        }
+    },
+    {
+        "id": 1507,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Void Pearl",
+        "image": "images/set_dynasty/legendary_sets/2420Void Pearl.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "虚空珍珠",
+            "image": "images/set_dynasty/legendary_sets/2420Void Pearl.webp"
+        }
+    },
+    {
+        "id": 1508,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Blizzard",
+        "image": "images/set_dynasty/legendary_sets/2520Blizzard.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "暴雪",
+            "image": "images/set_dynasty/legendary_sets/2520Blizzard.webp"
+        }
+    },
+    {
+        "id": 1509,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Glance of Tenebris",
+        "image": "images/set_dynasty/legendary_sets/2620Glance of Tenebris.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "特内布里斯之瞥",
+            "image": "images/set_dynasty/legendary_sets/2620Glance of Tenebris.webp"
+        }
+    },
+    {
+        "id": 1510,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Lunar Jade Aria",
+        "image": "images/set_dynasty/legendary_sets/2720Lunar Jade Aria.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "月玉杖",
+            "image": "images/set_dynasty/legendary_sets/2720Lunar Jade Aria.webp"
+        }
+    },
+    {
+        "id": 1511,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Martyr's Tears",
+        "image": "images/set_dynasty/legendary_sets/2820Martyr's Tears.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "烈士之泪",
+            "image": "images/set_dynasty/legendary_sets/2820Martyr's Tears.webp"
+        }
+    },
+    {
+        "id": 1512,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Flawless Jade",
+        "image": "images/set_dynasty/legendary_sets/2920Flawless Jade.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "无瑕玉",
+            "image": "images/set_dynasty/legendary_sets/2920Flawless Jade.webp"
+        }
+    },
+    {
+        "id": 1513,
+        "faction": "dynasty",
+        "rarity": "legendary",
+        "name": "Snowballs",
+        "image": "images/set_dynasty/legendary_sets/3040Snowballs.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "ranged",
+        "ranged": {
+            "name": "雪球",
+            "image": "images/set_dynasty/legendary_sets/3040Snowballs.webp"
+        }
+    },
+    {
+        "id": 1514,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Governor's Dadao",
+        "image": "images/set_dynasty/rare_sets/0820Governor's Dadao.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "制裁大刀",
+            "image": "images/set_dynasty/rare_sets/0820Governor's Dadao.webp"
+        }
+    },
+    {
+        "id": 1515,
+        "faction": "dynasty",
+        "rarity": "rare",
+        "name": "Weighted Sanjiegun",
+        "image": "images/set_dynasty/rare_sets/0920Weighted Sanjiegun.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "权重三节棍",
+            "image": "images/set_dynasty/rare_sets/0920Weighted Sanjiegun.webp"
+        }
+    },
+    {
+        "id": 1516,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Peasant's Sickle",
+        "image": "images/set_heralds/common_sets/0820Peasant's Sickle.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "农夫锁镰",
+            "image": "images/set_heralds/common_sets/0820Peasant's Sickle.webp"
+        }
+    },
+    {
+        "id": 1517,
+        "faction": "herald",
+        "rarity": "common",
+        "name": "Steel Ninjato",
+        "image": "images/set_heralds/common_sets/0920Steel Ninjato.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "钢铁忍刀",
+            "image": "images/set_heralds/common_sets/0920Steel Ninjato.webp"
+        }
+    },
+    {
+        "id": 1518,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Scalpel",
+        "image": "images/set_heralds/epic_sets/0820Scalpel.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "武士解剖刀",
+            "image": "images/set_heralds/epic_sets/0820Scalpel.webp"
+        }
+    },
+    {
+        "id": 1519,
+        "faction": "herald",
+        "rarity": "epic",
+        "name": "Havoc",
+        "image": "images/set_heralds/epic_sets/0920Havoc.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "浩劫",
+            "image": "images/set_heralds/epic_sets/0920Havoc.webp"
+        }
+    },
+    {
+        "id": 1520,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Dark Sky",
+        "image": "images/set_heralds/legendary_sets/2720Dark Sky.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "黑暗天空",
+            "image": "images/set_heralds/legendary_sets/2720Dark Sky.webp"
+        }
+    },
+    {
+        "id": 1521,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Blade of Cognition",
+        "image": "images/set_heralds/legendary_sets/2820Blade of Cognition.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "认知之刃",
+            "image": "images/set_heralds/legendary_sets/2820Blade of Cognition.webp"
+        }
+    },
+    {
+        "id": 1522,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Mind of Ice",
+        "image": "images/set_heralds/legendary_sets/2920Mind of Ice.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "冰之心",
+            "image": "images/set_heralds/legendary_sets/2920Mind of Ice.webp"
+        }
+    },
+    {
+        "id": 1523,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Lunar Blade",
+        "image": "images/set_heralds/legendary_sets/3020Lunar Blade.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "月刃",
+            "image": "images/set_heralds/legendary_sets/3020Lunar Blade.webp"
+        }
+    },
+    {
+        "id": 1524,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Void Blade",
+        "image": "images/set_heralds/legendary_sets/3120Void Blade.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "虚空刃",
+            "image": "images/set_heralds/legendary_sets/3120Void Blade.webp"
+        }
+    },
+    {
+        "id": 1525,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Void's Edge",
+        "image": "images/set_heralds/legendary_sets/3220Void's Edge.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "虚空之刃",
+            "image": "images/set_heralds/legendary_sets/3220Void's Edge.webp"
+        }
+    },
+    {
+        "id": 1526,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Crystallizers",
+        "image": "images/set_heralds/legendary_sets/3320Crystallizers.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "结晶器",
+            "image": "images/set_heralds/legendary_sets/3320Crystallizers.webp"
+        }
+    },
+    {
+        "id": 1527,
+        "faction": "herald",
+        "rarity": "legendary",
+        "name": "Rebel",
+        "image": "images/set_heralds/legendary_sets/3440Rebel.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "ranged",
+        "ranged": {
+            "name": "叛逆",
+            "image": "images/set_heralds/legendary_sets/3440Rebel.webp"
+        }
+    },
+    {
+        "id": 1528,
+        "faction": "herald",
+        "rarity": "rare",
+        "name": "Tempered Ninjato",
+        "image": "images/set_heralds/rare_sets/0820Tempered Ninjato.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "回火忍刀",
+            "image": "images/set_heralds/rare_sets/0820Tempered Ninjato.webp"
+        }
+    },
+    {
+        "id": 1529,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Stonemason's Hammer",
+        "image": "images/set_legion/common_sets/0820Stonemason's Hammer.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "石工锤",
+            "image": "images/set_legion/common_sets/0820Stonemason's Hammer.webp"
+        }
+    },
+    {
+        "id": 1530,
+        "faction": "legion",
+        "rarity": "common",
+        "name": "Steel Knife",
+        "image": "images/set_legion/common_sets/0920Steel Knife.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "钢匕首",
+            "image": "images/set_legion/common_sets/0920Steel Knife.webp"
+        }
+    },
+    {
+        "id": 1531,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Spear of Mercy",
+        "image": "images/set_legion/epic_sets/0720Spear of Mercy.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "怜悯之矛",
+            "image": "images/set_legion/epic_sets/0720Spear of Mercy.webp"
+        }
+    },
+    {
+        "id": 1532,
+        "faction": "legion",
+        "rarity": "epic",
+        "name": "Forest Wrath",
+        "image": "images/set_legion/epic_sets/0820Forest Wrath.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "森林之怒",
+            "image": "images/set_legion/epic_sets/0820Forest Wrath.webp"
+        }
+    },
+    {
+        "id": 1533,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Swamper's Grinders",
+        "image": "images/set_legion/legendary_sets/2220Swamper's Grinders.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "沼地人狼牙棒",
+            "image": "images/set_legion/legendary_sets/2220Swamper's Grinders.webp"
+        }
+    },
+    {
+        "id": 1534,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Circlets Of The Elders",
+        "image": "images/set_legion/legendary_sets/2320Circlets Of The Elders.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "长老双环斧",
+            "image": "images/set_legion/legendary_sets/2320Circlets Of The Elders.webp"
+        }
+    },
+    {
+        "id": 1535,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Hand of Fire",
+        "image": "images/set_legion/legendary_sets/2420Hand of Fire.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "火焰之手",
+            "image": "images/set_legion/legendary_sets/2420Hand of Fire.webp"
+        }
+    },
+    {
+        "id": 1536,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Edge of Time",
+        "image": "images/set_legion/legendary_sets/2520Edge of Time.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "时间临界点",
+            "image": "images/set_legion/legendary_sets/2520Edge of Time.webp"
+        }
+    },
+    {
+        "id": 1537,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "New Threshold",
+        "image": "images/set_legion/legendary_sets/2620New Threshold.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "新门槛",
+            "image": "images/set_legion/legendary_sets/2620New Threshold.webp"
+        }
+    },
+    {
+        "id": 1538,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Blazing Logic",
+        "image": "images/set_legion/legendary_sets/2720Blazing Logic.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "炽烈逻辑",
+            "image": "images/set_legion/legendary_sets/2720Blazing Logic.webp"
+        }
+    },
+    {
+        "id": 1539,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Septima of Shadow Dawn",
+        "image": "images/set_legion/legendary_sets/2820Septima of Shadow Dawn.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "暗影破晓之锤",
+            "image": "images/set_legion/legendary_sets/2820Septima of Shadow Dawn.webp"
+        }
+    },
+    {
+        "id": 1540,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Shining Determination",
+        "image": "images/set_legion/legendary_sets/2920Shining Determination.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "耀光决意",
+            "image": "images/set_legion/legendary_sets/2920Shining Determination.webp"
+        }
+    },
+    {
+        "id": 1541,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Later, Ninja",
+        "image": "images/set_legion/legendary_sets/3020Later, Ninja.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "回头见，忍者",
+            "image": "images/set_legion/legendary_sets/3020Later, Ninja.webp"
+        }
+    },
+    {
+        "id": 1542,
+        "faction": "legion",
+        "rarity": "legendary",
+        "name": "Bane of the Worlds",
+        "image": "images/set_legion/legendary_sets/3120Bane of the Worlds.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "诸界灾祸",
+            "image": "images/set_legion/legendary_sets/3120Bane of the Worlds.webp"
+        }
+    },
+    {
+        "id": 1543,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Noble Sword",
+        "image": "images/set_legion/rare_sets/0820Noble Sword.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "高贵之剑",
+            "image": "images/set_legion/rare_sets/0820Noble Sword.webp"
+        }
+    },
+    {
+        "id": 1544,
+        "faction": "legion",
+        "rarity": "rare",
+        "name": "Tempered Knife",
+        "image": "images/set_legion/rare_sets/0920Tempered Knife.webp",
+        "bonus": "—",
+        "link": "",
+        "standalone": true,
+        "type": "weapon",
+        "weapon": {
+            "name": "回火匕首",
+            "image": "images/set_legion/rare_sets/0920Tempered Knife.webp"
         }
     }
 ];

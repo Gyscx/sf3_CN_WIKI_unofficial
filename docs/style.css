@@ -2214,8 +2214,123 @@ footer {
 }
 
 .set-table td.set-icon-cell {
-    vertical-align: middle;
+    vertical-align: top;
     text-align: center;
+}
+
+.set-table td.set-icon-cell a {
+    display: block;
+    line-height: 1.4;
+}
+
+/* 套装图片横向滑动查看 */
+.set-table {
+    --cell-img-h: clamp(120px, 12vw, 200px);
+    min-width: clamp(980px, 88vw, 1440px);
+}
+
+.set-table td,
+.set-table th {
+    padding: 14px 12px;
+    vertical-align: top;
+}
+
+.cell-media {
+    height: var(--cell-img-h);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.cell-media img {
+    max-height: 100%;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.set-table .span_size,
+.set-table .p_size {
+    font-size: clamp(14px, 1.1vw, 17px);
+}
+
+.set-table td.td_center .cell-media img {
+    width: auto;
+    height: auto;
+    max-height: 100%;
+    max-width: 100%;
+}
+
+.set-table td.td_center img.responsive-img4 {
+    width: clamp(64px, 6vw, 110px);
+    height: auto;
+}
+
+.carousel-wrap {
+    width: 100%;
+    max-width: clamp(140px, 14vw, 240px);
+    margin: 0 auto;
+}
+
+.img-carousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: grab;
+    touch-action: pan-y;
+}
+
+.img-carousel:active { cursor: grabbing; }
+
+.carousel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.25s ease;
+}
+
+.set-table td.td_center img.carousel-img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: var(--cell-img-h);
+    object-fit: contain;
+    display: block;
+    pointer-events: none;
+}
+
+.carousel-name {
+    display: block;
+    margin-top: 6px;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: clamp(5px, 0.6vw, 9px);
+    margin-top: 6px;
+}
+
+.carousel-dot {
+    width: clamp(8px, 0.8vw, 11px);
+    height: clamp(8px, 0.8vw, 11px);
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.45;
+    cursor: pointer;
+}
+
+.carousel-dot.active {
+    background: var(--accent);
+    opacity: 1;
+}
+
+.set-table td.td_center img.set-icon-fallback {
+    width: clamp(56px, 5vw, 90px);
+    height: clamp(56px, 5vw, 90px);
 }
 
 .set-table .p_size {

@@ -22,18 +22,75 @@
         }
 
         function rarityName(key) {
-            return ({ common: '普通', rare: '稀有', epic: '史诗', legendary: '传奇', special: '特殊' })[key] || key;
+            return ({ common: '普通', rare: '稀有', epic: '史诗', legendary: '传奇', special: '独特' })[key] || key;
         }
 
         function factionIcon(key) {
             return ({ legion: 'images/Legion.png', dynasty: 'images/Dynasty.png', herald: 'images/Heralds.png' })[key] || '';
         }
 
-        function pieceCell(piece) {
+        let carouselIndex = 0;
+
+        function pieceCell(piece, hasSetIcon) {
             if (!piece || !piece.image) return '<td class="td_center">—</td>';
-            return '<td class="td_center">' +
-                '<img src="' + escapeHtml(piece.image) + '" alt="' + escapeHtml(piece.name) + '" class="responsive-img3"><br>' +
-                '<span class="span_size">' + escapeHtml(piece.name) + '</span></td>';
+            const variants = (piece.variants || []).filter(Boolean);
+            const canSwipe = hasSetIcon && variants.length > 0;
+            if (!canSwipe) {
+                return '<td class="td_center">' +
+                    '<div class="cell-media"><img src="' + escapeHtml(piece.image) +
+                    '" alt="' + escapeHtml(piece.name) + '" class="responsive-img3"></div>' +
+                    '<span class="span_size">' + escapeHtml(piece.name) + '</span></td>';
+            }
+            const images = [{ name: piece.name, image: piece.image }].concat(variants);
+            const slides = images.map(function (item, i) {
+                return '<img class="carousel-img' + (i === 0 ? ' active' : '') + '" src="' +
+                    escapeHtml(item.image) + '" alt="' + escapeHtml(item.name) + '">';
+            }).join('');
+            const dots = images.map(function (_, i) {
+                return '<button type="button" class="carousel-dot' + (i === 0 ? ' active' : '') +
+                    '" data-index="' + i + '" aria-label="第' + (i + 1) + '张"></button>';
+            }).join('');
+            const id = 'carousel-wrap-' + (carouselIndex++);
+            return '<td class="td_center"><div class="carousel-wrap" id="' + id + '">' +
+                '<div class="cell-media"><div class="img-carousel"><div class="carousel-track">' +
+                slides + '</div></div></div>' +
+                '<span class="span_size carousel-name">' + escapeHtml(piece.name) + '</span>' +
+                '<div class="carousel-dots">' + dots + '</div>' +
+                '</div></td>';
+        }
+
+        function initCarousels() {
+            list.querySelectorAll('.carousel-wrap').forEach(function (wrap) {
+                const carousel = wrap.querySelector('.img-carousel');
+                const track = wrap.querySelector('.carousel-track');
+                const slides = Array.from(track.querySelectorAll('img'));
+                const nameEl = wrap.querySelector('.carousel-name');
+                const dots = Array.from(wrap.querySelectorAll('.carousel-dot'));
+                const names = slides.map(function (img) { return img.getAttribute('alt') || ''; });
+                let current = 0;
+                function go(index) {
+                    current = (index + slides.length) % slides.length;
+                    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+                    nameEl.textContent = names[current];
+                    dots.forEach(function (dot, i) { dot.classList.toggle('active', i === current); });
+                }
+                dots.forEach(function (dot, i) {
+                    dot.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+                    dot.addEventListener('click', function () { go(i); });
+                });
+                let startX = null;
+                track.addEventListener('pointerdown', function (e) {
+                    startX = e.clientX;
+                    track.setPointerCapture(e.pointerId);
+                });
+                track.addEventListener('pointerup', function (e) {
+                    if (startX === null) return;
+                    const dx = e.clientX - startX;
+                    if (Math.abs(dx) > 20) go(current + (dx < 0 ? 1 : -1));
+                    startX = null;
+                });
+                track.addEventListener('pointercancel', function () { startX = null; });
+            });
         }
 
         function sortRows(rows) {
@@ -49,42 +106,54 @@
         }
 
         function renderTable(rows) {
+            carouselIndex = 0;
             let html = '<div class="set-table-wrapper"><table class="set-table">' +
                 '<tr><th>套装图标</th><th>加成</th><th>近战武器</th><th>盔甲</th><th>头盔</th><th>远程武器</th></tr>';
-            rows.forEach(function (set) {
+            rows.filter(function (set) { return !set.standalone; }).forEach(function (set) {
                 const fallback = !set.image && !set.placeholder && factionIcon(set.faction);
                 let iconCell = '';
                 if (set.placeholder) {
-                    iconCell = '<span class="span_size"></span>';
+                    iconCell = '<div class="cell-media"></div><span class="span_size"></span>';
                 } else if (set.image) {
                     const name = set.link
                         ? '<a href="' + escapeHtml(set.link) + '"><span class="span_size">' + escapeHtml(set.name) + '</span></a>'
                         : '<span class="span_size">' + escapeHtml(set.name) + '</span>';
-                    iconCell = '<img src="' + escapeHtml(set.image) + '" alt="' + escapeHtml(set.name) +
-                        '" class="responsive-img4"><br>' + name;
+                    iconCell = '<div class="cell-media"><img src="' + escapeHtml(set.image) +
+                        '" alt="' + escapeHtml(set.name) + '" class="responsive-img4"></div>' + name;
                 } else if (fallback) {
-                    iconCell = '<img src="' + escapeHtml(fallback) + '" alt="' + escapeHtml(factionName(set.faction)) +
-                        '" class="set-icon-fallback">';
+                    iconCell = '<div class="cell-media"><img src="' + escapeHtml(fallback) +
+                        '" alt="' + escapeHtml(factionName(set.faction)) + '" class="set-icon-fallback"></div>';
                 }
                 html += '<tr>' +
                     '<td class="td_center set-icon-cell">' + iconCell + '</td>' +
                     '<td class="td_center2"><p class="p_size">' + escapeHtml(set.bonus || '—') + '</p></td>' +
-                    pieceCell(set.weapon) + pieceCell(set.armor) + pieceCell(set.helmet) + pieceCell(set.ranged) +
+                    pieceCell(set.weapon, !!set.image) + pieceCell(set.armor, !!set.image) +
+                    pieceCell(set.helmet, !!set.image) + pieceCell(set.ranged, !!set.image) +
                     '</tr>';
             });
             html += '</table></div>';
             list.innerHTML = html;
+            initCarousels();
         }
 
         function renderGrid(rows) {
             list.innerHTML = '';
+            function addCard(name, image, set) {
+                list.innerHTML += '<div class="codex-card">' +
+                    '<img src="' + escapeHtml(image) + '" alt="' + escapeHtml(name) + '">' +
+                    '<div><h3>' + escapeHtml(name) + '</h3>' +
+                    '<p class="muted">' + factionName(set.faction) + ' · ' + rarityName(set.rarity) + '</p></div></div>';
+            }
             rows.forEach(function (set) {
                 const piece = set[type];
                 if (!piece || !piece.image) return;
-                list.innerHTML += '<div class="codex-card">' +
-                    '<img src="' + escapeHtml(piece.image) + '" alt="' + escapeHtml(piece.name) + '">' +
-                    '<div><h3>' + escapeHtml(piece.name) + '</h3>' +
-                    '<p class="muted">' + factionName(set.faction) + ' · ' + rarityName(set.rarity) + '</p></div></div>';
+                addCard(piece.name, piece.image, set);
+                if ((type === 'armor' || type === 'weapon') && piece.variants && piece.variants.length) {
+                    piece.variants.forEach(function (variant) {
+                        const v = typeof variant === 'string' ? { name: piece.name, image: variant } : variant;
+                        addCard(v.name || piece.name, v.image, set);
+                    });
+                }
             });
             if (!list.children.length) list.innerHTML = '<div class="codex-empty">该分类暂无数据</div>';
         }

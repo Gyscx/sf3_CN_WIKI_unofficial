@@ -2162,7 +2162,7 @@ window.CODEX_SETS = [
         "name": "护卫龙",
         "image": "images/set_dynasty/legendary_sets/0100Guardian Dragon.webp",
         "bonus": "通过攻击获得更多暗影能量并用武器造成额外的暗影伤害",
-        "link": "codex/codex_dynasty_01.html",
+        "link": "codex/codex_guardian_dragon.html",
         "armor": {
             "name": "守护之铠",
             "image": "images/set_dynasty/legendary_sets/0110Guard's Armor.webp"
@@ -2187,7 +2187,7 @@ window.CODEX_SETS = [
         "name": "箭矢",
         "image": "images/set_dynasty/legendary_sets/0200Arrow.webp",
         "bonus": "通过移动获得更多暗影能量并增加暗影伤害",
-        "link": "codex/codex_dynasty_02.html",
+        "link": "codex/codex_arrow.html",
         "armor": {
             "name": "三箭铠甲",
             "image": "images/set_dynasty/legendary_sets/0210Three Arrows' Glory.webp"
@@ -2237,7 +2237,7 @@ window.CODEX_SETS = [
         "name": "怨念八爪鱼",
         "image": "images/set_dynasty/legendary_sets/0400Octopus Of The Damned.webp",
         "bonus": "通过投掷火球和放置地雷使你的对手晕眩",
-        "link": "codex/codex_dynasty_04.html",
+        "link": "codex/codex_octopus.html",
         "armor": {
             "name": "巨妖之眼",
             "image": "images/set_dynasty/legendary_sets/0410Kraken's Eye.webp"
@@ -2262,7 +2262,7 @@ window.CODEX_SETS = [
         "name": "篡位者",
         "image": "images/set_dynasty/legendary_sets/0500Usurper.webp",
         "bonus": "突破对手的格挡，并用回旋镖造成更多伤害",
-        "link": "codex/codex_dynasty_05.html",
+        "link": "codex/codex_usurper.html",
         "armor": {
             "name": "王权之翼",
             "image": "images/set_dynasty/legendary_sets/0510Wings of Reign.webp"
@@ -2287,7 +2287,7 @@ window.CODEX_SETS = [
         "name": "追星者",
         "image": "images/set_dynasty/legendary_sets/0600Star Chaser.webp",
         "bonus": "受到致命伤害后你将进入无敌状态，并以强化版暗影之体状态继续战斗",
-        "link": "codex/codex_dynasty_06.html",
+        "link": "codex/codex_star_chaser.html",
         "armor": {
             "name": "北极厚铠",
             "image": "images/set_dynasty/legendary_sets/0610Northern Lights.webp"
@@ -2312,7 +2312,7 @@ window.CODEX_SETS = [
         "name": "折磨梦魇",
         "image": "images/set_dynasty/legendary_sets/0700Torturous Nightmare.webp",
         "bonus": "你的攻击会对对手施加流血，对其造成伤害并降低其下次攻击的伤害",
-        "link": "codex/codex_dynasty_07.html",
+        "link": "codex/codex_torturous_nightmare.html",
         "armor": {
             "name": "乌托邦之光",
             "image": "images/set_dynasty/legendary_sets/0710Utopian Glow.webp"
@@ -2362,7 +2362,7 @@ window.CODEX_SETS = [
         "name": "草原王子",
         "image": "images/set_dynasty/legendary_sets/0900Steppe Prince.webp",
         "bonus": "你可以召唤一只宠物猎鹰，在战斗中协助你",
-        "link": "codex/codex_dynasty_09.html",
+        "link": "codex/codex_steppe_prince.html",
         "armor": {
             "name": "影纶",
             "image": "images/set_dynasty/legendary_sets/0910Shadowsilk.webp"
@@ -2387,7 +2387,7 @@ window.CODEX_SETS = [
         "name": "王朝遗产",
         "image": "images/set_dynasty/legendary_sets/1000Dynasty Heritage.webp",
         "bonus": "你使用特殊的火球，造成更多的伤害",
-        "link": "codex/codex_dynasty_10.html",
+        "link": "codex/codex_dynasty_heritage.html",
         "armor": {
             "name": "天生领袖",
             "image": "images/set_dynasty/legendary_sets/1010Natural Leader.webp"
@@ -2412,7 +2412,7 @@ window.CODEX_SETS = [
         "name": "愤怒恶魔",
         "image": "images/set_dynasty/legendary_sets/1100Demon of Wrath.webp",
         "bonus": "你可以召唤一个归尘牢笼，强化自身的力量并阻止对手逃脱",
-        "link": "codex/codex_dynasty_11.html",
+        "link": "codex/codex_demon_of_wrath.html",
         "armor": {
             "name": "战利品丝绸",
             "image": "images/set_dynasty/legendary_sets/1110Looted Silk.webp"
@@ -2437,7 +2437,7 @@ window.CODEX_SETS = [
         "name": "完美表面之仆从",
         "image": "images/set_dynasty/legendary_sets/1200Perfect Surface Servant.webp",
         "bonus": "你使用寒冰能量塑造的寒冰护盾保护自己，冻结对手并让其滑倒",
-        "link": "codex/codex_dynasty_12.html",
+        "link": "codex/codex_perfect_surface_servant.html",
         "armor": {
             "name": "冰寒三德",
             "image": "images/set_dynasty/legendary_sets/1210Three Icy Virtues.webp"
@@ -2468,7 +2468,7 @@ window.CODEX_SETS = [
         "name": "孀寡之爱",
         "image": "images/set_dynasty/legendary_sets/1300Widow's Favorite.webp",
         "bonus": "至美之恶魔用暗影之风的力量保护着你：用暗影招式控制它吧",
-        "link": "codex/codex_dynasty_13.html",
+        "link": "codex/codex_widows_favorite.html",
         "armor": {
             "name": "帝国丝绸",
             "image": "images/set_dynasty/legendary_sets/1310Imperial Silk.webp"
@@ -2493,7 +2493,7 @@ window.CODEX_SETS = [
         "name": "蛇王",
         "image": "images/set_dynasty/legendary_sets/1400King of Serpents.webp",
         "bonus": "让你的对手中毒并获得繁沃能量，以解锁新技能！",
-        "link": "codex/codex_dynasty_14.html",
+        "link": "codex/codex_king_of_serpents.html",
         "armor": {
             "name": "王者鳞片",
             "image": "images/set_dynasty/legendary_sets/1410Regal Scales.webp"
@@ -2518,7 +2518,7 @@ window.CODEX_SETS = [
         "name": "蜕变",
         "image": "images/set_dynasty/legendary_sets/1500Metamorphosis.webp",
         "bonus": "增加攻击速度，爆发出数百只飞蛾并以满血状态重生",
-        "link": "codex/codex_dynasty_15.html",
+        "link": "codex/codex_metamorphosis.html",
         "armor": {
             "name": "腐败之茧",
             "image": "images/set_dynasty/legendary_sets/1510Cocoon of Rot.webp"
@@ -2549,7 +2549,7 @@ window.CODEX_SETS = [
         "name": "潜龙觉醒",
         "image": "images/set_dynasty/legendary_sets/1600Dragon Within.webp",
         "bonus": "夺回龙的遗忘力量，将你的对手淹没在火焰的海洋中",
-        "link": "codex/codex_dynasty_16.html",
+        "link": "codex/codex_dragon_within.html",
         "armor": {
             "name": "意志牢笼",
             "image": "images/set_dynasty/legendary_sets/1610Prison of will.webp"
@@ -2580,7 +2580,7 @@ window.CODEX_SETS = [
         "name": "天界法则",
         "image": "images/set_dynasty/legendary_sets/1700Heavenly Law.webp",
         "bonus": "引导光明之力，进入神圣化身形态，对敌人施以正义",
-        "link": "codex/codex_dynasty_17.html",
+        "link": "codex/codex_heavenly_law.html",
         "armor": {
             "name": "云之守卫",
             "image": "images/set_dynasty/legendary_sets/1710Guardian of Clouds.webp"
@@ -2615,7 +2615,7 @@ window.CODEX_SETS = [
         "name": "收藏名望",
         "image": "images/set_dynasty/legendary_sets/1800Fame of the Collection.webp",
         "bonus": "将战场化作宏伟的舞台，在歼灭敌人时上演一场盛大的表演",
-        "link": "codex/codex_dynasty_18.html",
+        "link": "codex/codex_fame_of_the_collection.html",
         "armor": {
             "name": "盛大收场",
             "image": "images/set_dynasty/legendary_sets/1810Grand Finale.webp"
@@ -2646,7 +2646,7 @@ window.CODEX_SETS = [
         "name": "常胜将军",
         "image": "images/set_dynasty/legendary_sets/1900Ever-Victorious General.webp",
         "bonus": "掌控战场，精妙运用计谋，让敌人毫无机会",
-        "link": "codex/codex_dynasty_19.html",
+        "link": "codex/codex_ever_victorious_general.html",
         "armor": {
             "name": "白龙之魂",
             "image": "images/set_dynasty/legendary_sets/1910Soul of the White Dragon.webp"
@@ -2677,7 +2677,7 @@ window.CODEX_SETS = [
         "name": "盘古",
         "image": "images/set_dynasty/legendary_sets/2000Primordial Heavenly King.webp",
         "bonus": "震撼大地与苍穹，以光之能量守护自身",
-        "link": "codex/codex_dynasty_20.html",
+        "link": "codex/codex_primordial_heavenly_king.html",
         "armor": {
             "name": "始源苍穹",
             "image": "images/set_dynasty/legendary_sets/2010Primordial Firmament.webp"
@@ -2708,7 +2708,7 @@ window.CODEX_SETS = [
         "name": "帝国永恒奠基者",
         "image": "images/set_dynasty/legendary_sets/2100Eternal Founder of the Empire.webp",
         "bonus": "运用征服者和统治者的委任，将战场置于你的意志之下，并将沉默哨兵的力量倾泻在你的对手上",
-        "link": "codex/codex_dynasty_21.html",
+        "link": "codex/codex_eternal_founder_of_the_empire.html",
         "armor": {
             "name": "伟大统治者的重担",
             "image": "images/set_dynasty/legendary_sets/2110The Great Ruler's Burden.webp"
@@ -3551,7 +3551,7 @@ window.CODEX_SETS = [
         "name": "不朽领主",
         "image": "images/set_legion/unique_sets/0300Immortal Lord.webp",
         "bonus": "腐败之力让你得以造成流血，夺去生命，并在受到致命伤害后复活",
-        "link": "codex/codex_unique_leg_03.html",
+        "link": "codex/codex_immortal_lord.html",
         "armor": {
             "name": "嗜战铠甲",
             "image": "images/set_legion/unique_sets/0310Crimson Thirst.webp"
@@ -3601,7 +3601,7 @@ window.CODEX_SETS = [
         "name": "合法权威",
         "image": "images/set_legion/unique_sets/0500Legitimate Authority.webp",
         "bonus": "你可以通过在不受到伤害的情况下成功击中对手来收集权威象征，并利用其对对对手发动强力攻击与暴击",
-        "link": "codex/codex_unique_leg_05.html",
+        "link": "codex/codex_legitimate_authority.html",
         "armor": {
             "name": "堡垒守护者",
             "image": "images/set_legion/unique_sets/0510Fortress Keeper.webp"
@@ -3626,7 +3626,7 @@ window.CODEX_SETS = [
         "name": "节日国王",
         "image": "images/set_dynasty/unique_sets/0100Festival King.webp",
         "bonus": "从神秘烧瓶中饮下一口液体，你就能获得一项猴王的随机祝福",
-        "link": "codex/codex_unique_dyn_01.html",
+        "link": "codex/codex_festival_king.html",
         "armor": {
             "name": "猴王套装",
             "image": "images/set_dynasty/unique_sets/0110Monkey King Outfit.webp"
@@ -3701,7 +3701,7 @@ window.CODEX_SETS = [
         "name": "高明的行僧",
         "image": "images/set_dynasty/unique_sets/0400Brilliant Fakir.webp",
         "bonus": "你可以喷出火焰，削弱自己的对手",
-        "link": "codex/codex_unique_dyn_04.html",
+        "link": "codex/codex_brilliant_fakir.html",
         "armor": {
             "name": "表演者之魂",
             "image": "images/set_dynasty/unique_sets/0410Performer's Soul.webp"
@@ -3726,7 +3726,7 @@ window.CODEX_SETS = [
         "name": "春季冠军",
         "image": "images/set_heralds/unique_sets/0100Spring Champion.webp",
         "bonus": "你可以从其他生物那里获取暗影能量，还能利用稀有的繁沃能量，将其用于节庆戏法",
-        "link": "codex/codex_unique_her_01.html",
+        "link": "codex/codex_spring_champion.html",
         "armor": {
             "name": "樱花护铠",
             "image": "images/set_heralds/unique_sets/0110Sakura Phantom.webp"
@@ -3776,7 +3776,7 @@ window.CODEX_SETS = [
         "name": "顶尖专家",
         "image": "images/set_heralds/unique_sets/0300Best Specialist.webp",
         "bonus": "回合开始时你处于暗影之体状态中，并且会获得强大的暗影技能",
-        "link": "codex/codex_unique_her_03.html",
+        "link": "codex/codex_best_specialist.html",
         "armor": {
             "name": "实用模型",
             "image": "images/set_heralds/unique_sets/0310Practical Model.webp"
@@ -3801,7 +3801,7 @@ window.CODEX_SETS = [
         "name": "救星",
         "image": "images/set_heralds/unique_sets/0400Liberator.webp",
         "bonus": "尽可能拖延失败的到来，将对手的宿命还施彼身",
-        "link": "codex/codex_unique_her_04.html",
+        "link": "codex/codex_liberator.html",
         "armor": {
             "name": "心灵感应者之宿命",
             "image": "images/set_heralds/unique_sets/0410Fate of the Telepath.webp"

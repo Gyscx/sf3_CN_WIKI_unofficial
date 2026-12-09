@@ -1,23 +1,27 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
     <meta charset="UTF-8">
-    <title>角色小传 | Shadow Fight 3 中文 Wiki</title>
+    <title>人物 | Shadow Fight 3 中文 Wiki</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style.css">
-    <script src="../javascript/config.js"></script>
-    <script src="../javascript/local-auth.js"></script>
-    <script src="../javascript/logo-home.js"></script>
-    <script src="../javascript/theme.js"></script>
-    <script src="../javascript/header-avatar.js"></script>
+    <meta name="description" content="《暗影格斗3》人物资料：主要角色小传、身份定位、人物关系图与剧情解析索引。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="人物 | Shadow Fight 3 中文 Wiki">
+    <meta property="og:description" content="《暗影格斗3》人物资料：主要角色小传、身份定位、人物关系图与剧情解析索引。">
+    <link rel="stylesheet" href="style.css">
+    <script src="./javascript/config.js"></script>
+    <script src="./javascript/local-auth.js"></script>
+    <script src="./javascript/logo-home.js"></script>
+    <script src="./javascript/theme.js"></script>
+    <script src="./javascript/header-avatar.js"></script>
 </head>
 
 <body class="theme-accent page-story">
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
-        <div class="login-box">
+        <div class="login-box"><button type="button" class="login-modal-close" aria-label="关闭">×</button>
             <h2>请先登录</h2>
             <p>您需要登录才能访问此页面</p>
             <div class="input-group">
@@ -35,14 +39,14 @@
         </div>
     </div>
     <header class="top">
-        <div class="logo"><img src="../images/Logo.png" alt="暗影格斗3" height="50"> </div>
+        <div class="logo"><img src="./images/Logo.png" alt="暗影格斗3" height="50"> </div>
         <nav>
-            <a href="../index.html">首页</a>
-            <a href="../factions.html">派系</a>
-            <a href="../guides.html">攻略</a>
-            <a href="../codex.html">图鉴</a>
-            <a href="../story.html">剧情</a>
-            <a href="../login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
+            <a href="index.html">首页</a>
+            <a href="factions.html">派系</a>
+            <a href="codex.html">图鉴</a>
+            <a href="story.html">剧情</a>
+            <a href="characters.html">人物</a>
+            <a href="./login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
         </nav>
         <div class="user-info" id="userInfo" style="display: none;">
             欢迎， <span id="usernameDisplay"></span>
@@ -52,85 +56,95 @@
 
     <main class="container">
         <nav class="breadcrumb">
-            <a href="../index.html">首页</a><span class="sep">›</span>
-            <a href="../story.html">剧情</a><span class="sep">›</span>
-            角色小传
+            <a href="index.html">首页</a><span class="sep">›</span>
+            人物
         </nav>
 
         <section class="hero">
-            <h1>角色小传</h1>
+            <h1>人物</h1>
             <p class="muted">所有解析均为个人理解，不代表官方。</p>
-            <p>整理自 B站 光子羽化《暗影格斗剧情和人物解析》的 17 篇人物解析。点击卡片查看对应角色的详细解析（含剧情剧透与个人推测）。</p>
+            <p>整理自 B站 光子羽化《暗影格斗剧情和人物解析》的 17 篇人物解析。点击卡片查看角色详情，或查看可拖动缩放的人物关系图。</p>
+        </section>
+
+        <section class="grid">
+            <a class="card" href="relationships.html">
+                <h3>人物关系图</h3>
+                <p>信任 / 引导 / 利用 · 支持拖动与缩放</p>
+            </a>
+            <a class="card" href="story.html">
+                <h3>剧情解析</h3>
+                <p>世界观、派系历史与关键事件</p>
+            </a>
         </section>
 
         <section>
             <h2>角色索引</h2>
             <div class="grid">
-                <a class="card" href="character_june.html">
+                <a class="card" href="character/character_june.html">
                     <h3>琼 June</h3>
                     <p>王朝公主 / 三箭守护者</p>
                 </a>
-                <a class="card" href="character_itu.html">
+                <a class="card" href="character/character_itu.html">
                     <h3>伊图 Itu</h3>
                     <p>圆顶先锋 / 三箭守护者</p>
                 </a>
-                <a class="card" href="character_marcus.html">
+                <a class="card" href="character/character_marcus.html">
                     <h3>马库斯 Marcus</h3>
                     <p>绯红军将军 / 纯粹论者</p>
                 </a>
-                <a class="card" href="character_xiang.html">
+                <a class="card" href="character/character_xiang.html">
                     <h3>项楚 Xiang Tzu</h3>
                     <p>疯狂大师 / 不朽的赞德</p>
                 </a>
-                <a class="card" href="character_gizmo.html">
+                <a class="card" href="character/character_gizmo.html">
                     <h3>奇士摩 Gizmo</h3>
                     <p>军团士兵 / 萨奇追随者</p>
                 </a>
-                <a class="card" href="character_mnemos.html">
+                <a class="card" href="character/character_mnemos.html">
                     <h3>谟涅摩斯 Mnemos</h3>
                     <p>古人 / 记忆操纵者</p>
                 </a>
-                <a class="card" href="character_shadow.html">
+                <a class="card" href="character/character_shadow.html">
                     <h3>暗影 Shadow</h3>
                     <p>系列核心 / 英雄与疯狗</p>
                 </a>
-                <a class="card" href="character_demons.html">
+                <a class="card" href="character/character_demons.html">
                     <h3>六大恶魔</h3>
                     <p>山猫 / 屠夫 / 隐士 / 黄蜂 / 寡妇 / 幕府将军</p>
                 </a>
-                <a class="card" href="character_tenebris.html">
+                <a class="card" href="character/character_tenebris.html">
                     <h3>特内布里斯 Tenebris</h3>
                     <p>虚空创世神</p>
                 </a>
-                <a class="card" href="character_king.html">
+                <a class="card" href="character/character_king.html">
                     <h3>军团之王</h3>
                     <p>虚空难民 / 军团奠基人</p>
                 </a>
-                <a class="card" href="character_light.html">
+                <a class="card" href="character/character_light.html">
                     <h3>光之力与让位者</h3>
                     <p>莱茵哈德 / 海尔格</p>
                 </a>
-                <a class="card" href="character_kibo.html">
+                <a class="card" href="character/character_kibo.html">
                     <h3>基博 Kibo</h3>
                     <p>琼的青梅 / 三箭守护者</p>
                 </a>
-                <a class="card" href="character_ironclad.html">
+                <a class="card" href="character/character_ironclad.html">
                     <h3>铁甲 Ironclad</h3>
                     <p>被污蔑的罪犯 / 战斗坑冠军</p>
                 </a>
-                <a class="card" href="character_ling.html">
+                <a class="card" href="character/character_ling.html">
                     <h3>林 Ling</h3>
                     <p>初代先锋大师 / 茶艺师</p>
                 </a>
-                <a class="card" href="character_witch.html">
+                <a class="card" href="character/character_witch.html">
                     <h3>女粉丝与银女巫</h3>
                     <p>王朝最深的秘密</p>
                 </a>
-                <a class="card" href="character_voiddream.html">
+                <a class="card" href="character/character_voiddream.html">
                     <h3>虚空之梦</h3>
                     <p>伊图的超我形态</p>
                 </a>
-                <a class="card" href="character_jack.html">
+                <a class="card" href="character/character_jack.html">
                     <h3>冰冻之海伯爵</h3>
                     <p>杰克·布尔沃克 / 亚历山大·霍姆</p>
                 </a>
@@ -141,7 +155,10 @@
     <footer>
         本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
     </footer>
-    <script src="../javascript/profile.js"></script>
+    <script src="./javascript/profile.js"></script>
+    <script src="./javascript/codex-core.js"></script>
+    <script src="./javascript/wiki-search.js"></script>
+    <script src="./javascript/codex-favorites.js"></script>
 </body>
 
 </html>

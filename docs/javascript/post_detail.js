@@ -145,7 +145,7 @@
                 document.getElementById('postAvatar').textContent = author.charAt(0).toUpperCase();
                 document.getElementById('postTitle').textContent = title;
                 document.getElementById('postMeta').textContent =
-                    author + ' · ' + (post.category || '创意') + ' · ' + formatDate(post.created_at) +
+                    author + ' · ' + (post.category || '交流') + ' · ' + formatDate(post.created_at) +
                     (post.status === 'approved' ? '' : ' · 待审核');
                 document.getElementById('postBody').innerHTML = window.SF3Markdown
                     ? window.SF3Markdown.render(body) : escapeHtml(body);

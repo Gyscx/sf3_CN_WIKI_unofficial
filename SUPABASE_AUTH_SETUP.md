@@ -63,6 +63,51 @@ alter table public.votes enable row level security;
 
 > 早期演示用的宽松策略（`to anon ... using (true)` 的写策略）在正式启用 Auth 后需要删除，否则任何人仍能写入投票数据。
 
+## 3.1 投票中心：玩家发起 + 管理员审核
+
+投票中心现在允许登录玩家发起投票，提交后为 `pending`，管理员在 `admin_review.html` 审核通过后才公开。请在 SQL Editor 继续执行：
+
+```sql
+-- 1) 增加审核字段（已有数据默认视为已通过）
+alter table public.polls add column if not exists status text not null default 'approved';
+alter table public.polls add column if not exists description text default '';
+
+alter table public.polls drop constraint if exists polls_status_check;
+alter table public.polls add constraint polls_status_check
+  check (status in ('pending', 'approved', 'rejected'));
+
+-- 2) 普通玩家可以提交待审核投票（created_by 存登录邮箱）
+drop policy if exists "polls insert user pending" on public.polls;
+create policy "polls insert user pending" on public.polls
+  for insert to authenticated
+  with check (
+    created_by = auth.jwt() ->> 'email'
+    and status = 'pending'
+  );
+
+-- 3) 管理员审核投票（通过 / 驳回）
+drop policy if exists "polls update admin" on public.polls;
+create policy "polls update admin" on public.polls
+  for update to authenticated
+  using (public.is_admin())
+  with check (public.is_admin());
+
+-- 4) 玩家可以为自己待审核的投票写入选项
+drop policy if exists "options insert user pending" on public.poll_options;
+create policy "options insert user pending" on public.poll_options
+  for insert to authenticated
+  with check (
+    exists (
+      select 1 from public.polls p
+      where p.id = poll_id
+        and p.created_by = auth.jwt() ->> 'email'
+        and p.status = 'pending'
+    )
+  );
+```
+
+未执行这段 SQL 时，旧投票仍可浏览和投票，但投票中心会提示「审核功能尚未启用」，并暂时隐藏玩家发起入口。
+
 ## 4. 费用
 
 Supabase **免费版**已经包含 Auth（邮箱密码登录、50,000 MAU、500MB 数据库、无限 API 请求），个人站点通常 $0/月即可。

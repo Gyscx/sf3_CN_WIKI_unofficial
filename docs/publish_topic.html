@@ -1,10 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
     <meta charset="UTF-8">
     <title>发布主题 | Shadow Fight 3 中文 Wiki</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="发布主题 | Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="发布主题 | Shadow Fight 3 中文 Wiki">
+    <meta property="og:description" content="发布主题 | Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/config.js"></script>
     <script src="./javascript/local-auth.js"></script>
@@ -17,7 +21,7 @@
 <body class="theme-accent page-codex creative-page publish-page">
 
     <div id="loginModal" class="login-modal" style="display: none;">
-        <div class="login-box">
+        <div class="login-box"><button type="button" class="login-modal-close" aria-label="关闭">×</button>
             <h2>请先登录</h2>
             <p>发布主题需要登录</p>
             <div class="input-group">
@@ -40,9 +44,9 @@
         <nav>
             <a href="index.html">首页</a>
             <a href="factions.html">派系</a>
-            <a href="guides.html">攻略</a>
             <a href="codex.html">图鉴</a>
             <a href="story.html">剧情</a>
+            <a href="characters.html">人物</a>
             <a href="./login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
         </nav>
         <div class="user-info" id="userInfo" style="display: none;">
@@ -54,7 +58,7 @@
     <main class="container publish-board">
         <nav class="breadcrumb">
             <a href="index.html">首页</a><span class="sep">›</span>
-            <a href="creative_plaza.html">创意广场</a><span class="sep">›</span>
+            <a href="creative_plaza.html">交流广场</a><span class="sep">›</span>
             发布主题
         </nav>
 
@@ -78,7 +82,7 @@
                 </div>
 
                 <textarea id="topicContent" class="publish-editor" rows="14" maxlength="1000"
-                    placeholder="写下你的搭配思路、染色方案或创意……（最多 1000 字）"></textarea>
+                    placeholder="写下你想交流的内容：配装、剧情、人物、版本体验或建议……（最多 1000 字）"></textarea>
 
                 <div class="publish-attach">
                     <button type="button" class="attach-btn" id="attachBtn">＋ 添加附件</button>
@@ -101,6 +105,9 @@
     <script src="./javascript/markdown.js"></script>
     <script src="./javascript/profile.js"></script>
     <script src="./javascript/publish_topic.js"></script>
+    <script src="./javascript/codex-core.js"></script>
+    <script src="./javascript/wiki-search.js"></script>
+    <script src="./javascript/codex-favorites.js"></script>
 </body>
 
 </html>

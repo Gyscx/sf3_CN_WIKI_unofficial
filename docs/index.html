@@ -1,10 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
     <meta charset="UTF-8">
     <title>Shadow Fight 3 中文 Wiki</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shadow Fight 3 中文 Wiki">
+    <meta property="og:description" content="Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/config.js"></script>
     <script src="./javascript/local-auth.js"></script>
@@ -16,7 +20,7 @@
 <body>
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal">
-        <div class="login-box">
+        <div class="login-box"><button type="button" class="login-modal-close" aria-label="关闭">×</button>
             <h2>请先登录</h2>
             <p>您需要登录才能访问此页面</p>
 
@@ -42,9 +46,9 @@
         <nav>
             <a href="index.html">首页</a>
             <a href="factions.html">派系</a>
-            <a href="guides.html">攻略</a>
             <a href="codex.html">图鉴</a>
             <a href="story.html">剧情</a>
+            <a href="characters.html">人物</a>
             <a href="./login.html" class="login_display"><span style="color: red;">登录</span></a>
         </nav>
 
@@ -57,48 +61,55 @@
 
     <main class="container">
         <section class="hero">
-            <h1>暗影世界的战斗知识库</h1>
-            <p>非官方 · 中文 · 注重玩法理解而非数值堆砌</p>
+            <h1>暗影格斗3 中文资料库</h1>
+            <p>图鉴为核心 · 派系 / 剧情 / 人物资料 · 全站可检索</p>
+            <div class="hero-search">
+                <button type="button" data-open-search>
+                    <span aria-hidden="true">⌕</span>
+                    搜索套装、装备、派系、人物、剧情…
+                </button>
+                <span class="hero-search-hint">Ctrl+K</span>
+            </div>
             <img src="./images/banner.png" alt="Shadow Fight 3" class="responsive-img">
         </section>
 
         <section class="grid">
             <a class="card" href="factions.html">
                 <h3>派系</h3>
-                <p>军团 / 王朝 / 先锋</p>
-            </a>
-            <a class="card" href="guides.html">
-                <h3>攻略(建设中)</h3>
-                <p>从新手到进阶的战斗思路</p>
+                <p>军团 / 王朝 / 先锋的历史与特色</p>
             </a>
             <a class="card" href="codex.html">
-                <h3>图鉴(建设中)</h3>
-                <p>所有装备与套装</p>
+                <h3>图鉴</h3>
+                <p>全部装备、套装与稀有度筛选</p>
             </a>
             <a class="card" href="story.html">
-                <h3>剧情(建设中)</h3>
-                <p>世界观与人物关系</p>
+                <h3>剧情</h3>
+                <p>世界观、派系历史与关键事件</p>
+            </a>
+            <a class="card" href="characters.html">
+                <h3>人物</h3>
+                <p>角色小传、人物评价与关系图</p>
             </a>
         </section>
 
         <section class="section">
-            <h3>社区讨论</h3>
+            <h3>交流与工具</h3>
             <div class="community-grid">
-                <a href="javascript:void(0)" class="community-item">
-                    <strong>版本更新(建设中)</strong>
-                    <div>国服 / 国际</div>
-                </a>
-                <a href="javascript:void(0)" class="community-item" id="voteSystemLink">
-                    <strong>投票系统</strong>
-                    <div>选出你心目中的第一名</div>
-                </a>
                 <a href="creative_plaza.html" class="community-item">
-                    <strong>创意广场</strong>
-                    <div>分享搭配与染色创意</div>
+                    <strong>交流广场</strong>
+                    <div>不限主题，发布后经管理员审核展示</div>
                 </a>
-                <a href="javascript:void(0)" class="community-item" id="messageBoardLink">
+                <a href="vote.html" class="community-item">
+                    <strong>投票中心</strong>
+                    <div>参与投票，或发起自己的投票</div>
+                </a>
+                <a href="updates.html" class="community-item">
+                    <strong>更新日志</strong>
+                    <div>国际服月历预告与版本解析</div>
+                </a>
+                <a href="message_board.html" class="community-item">
                     <strong>留言板</strong>
-                    <div>提出您对网站的宝贵建议</div>
+                    <div>反馈建议与分享心得</div>
                 </a>
             </div>
         </section>
@@ -109,6 +120,9 @@
     </footer>
 
     <script src="./javascript/index_profile.js"></script>
+    <script src="./javascript/codex-core.js"></script>
+    <script src="./javascript/wiki-search.js"></script>
+    <script src="./javascript/codex-favorites.js"></script>
 </body>
 
 </html>

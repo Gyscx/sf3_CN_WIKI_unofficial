@@ -1,15 +1,15 @@
-# 创意广场 / 账户设置数据库配置
+# 交流广场 / 账户设置数据库配置
 
 前端已新增：
-- `creative_plaza.html`：公开浏览帖子；登录后发帖，支持图片，文字最多 1000 字，帖子需管理员审核后公开
-- `account.html`：账户信息、UID、注册时间、昵称申请（需审核）、我的帖子与投票
-- `admin_review.html`：管理员审核帖子与昵称
+- `creative_plaza.html`：交流广场，公开浏览帖子；登录后发帖，不限主题，支持图片，文字最多 1000 字，帖子需管理员审核后公开
+- `account.html`：账户信息、UID、注册时间、昵称申请（需审核）、我的帖子、我发起的投票与投票记录
+- `admin_review.html`：管理员审核帖子、投票与昵称
 
 使用前请在 Supabase SQL Editor 执行以下 SQL。
 
 > 前提：已完成 `SUPABASE_AUTH_SETUP.md`，并存在 `public.is_admin()` 函数。
 
-## 1. 创意广场帖子表
+## 1. 交流广场帖子表
 
 ```sql
 create table if not exists public.creative_posts (
@@ -24,7 +24,8 @@ create table if not exists public.creative_posts (
 
 -- 兼容早期建表时缺少的字段
 alter table public.creative_posts add column if not exists image_url text;
-alter table public.creative_posts add column if not exists category text default '创意';
+alter table public.creative_posts add column if not exists category text default '交流';
+alter table public.creative_posts alter column category set default '交流';
 
 grant select, insert, update, delete on public.creative_posts to authenticated;
 grant select on public.creative_posts to anon;

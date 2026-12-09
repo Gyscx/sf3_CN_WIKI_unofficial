@@ -20,6 +20,7 @@
         const info = document.getElementById('accountInfo');
         const posts = document.getElementById('myPosts');
         const votes = document.getElementById('myVotes');
+        const myPolls = document.getElementById('myPolls');
         const nicknameForm = document.getElementById('nicknameForm');
         const nicknameInput = document.getElementById('nicknameInput');
         const nicknameStatus = document.getElementById('nicknameStatus');
@@ -101,6 +102,14 @@
                     '?select=poll_id,option_id,created_at&username=eq.' + encodeURIComponent(email));
                 const polls = await dbGet('polls', '?select=id,title');
                 renderVotes(myVotes || [], polls || []);
+
+                if (myPolls && window.PollAPI) {
+                    try {
+                        renderMyPolls(await window.PollAPI.mine(email));
+                    } catch (pollError) {
+                        myPolls.innerHTML = '<li class="error">' + escapeHtml(friendlyError(pollError)) + '</li>';
+                    }
+                }
             } catch (error) {
                 console.error('加载账户信息失败:', error);
                 info.innerHTML = '<p class="error">' + escapeHtml(friendlyError(error)) + '</p>';
@@ -119,6 +128,23 @@
                     escapeHtml(p.status === 'approved' ? '已发布' : p.status === 'rejected' ? '已驳回' : '待审核') +
                     '</div></div>';
                 posts.appendChild(li);
+            });
+        }
+
+        function renderMyPolls(rows) {
+            if (!myPolls) return;
+            myPolls.innerHTML = '';
+            if (!rows.length) { myPolls.innerHTML = '<li class="no-polls">暂无发起的投票</li>'; return; }
+            rows.forEach(function (poll) {
+                const li = document.createElement('li');
+                li.className = 'poll-item';
+                const status = poll.status === 'approved' ? '已发布' :
+                    poll.status === 'rejected' ? '已驳回' : '待审核';
+                li.innerHTML = '<div class="poll-item-content"><a href="vote.html"><strong>' +
+                    escapeHtml(poll.title) + '</strong></a>' +
+                    '<div class="muted">' + escapeHtml(status) + ' · ' +
+                    escapeHtml(formatDate(poll.createdAt)) + '</div></div>';
+                myPolls.appendChild(li);
             });
         }
 

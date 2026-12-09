@@ -1,4 +1,4 @@
-// 创意广场：论坛风格列表、筛选分页、管理员审核（发布在独立页面）
+// 交流广场：不限主题的论坛式列表、筛选分页、管理员审核（发布在独立页面）
 (function () {
     'use strict';
 
@@ -121,7 +121,7 @@
         function buildThread(post) {
             const author = displayName(post.author_email);
             const parts = splitContent(post.content);
-            const category = post.category || '创意';
+            const category = post.category || '交流';
             const li = document.createElement('li');
             li.className = 'thread-item';
 

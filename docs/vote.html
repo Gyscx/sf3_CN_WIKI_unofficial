@@ -1,10 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
     <meta charset="UTF-8">
-    <title>套装投票 | Shadow Fight 3 中文 Wiki</title>
+    <title>投票中心 | Shadow Fight 3 中文 Wiki</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="《暗影格斗3》投票中心：参与社区投票，登录玩家可发起投票，经管理员审核后公开。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="投票中心 | Shadow Fight 3 中文 Wiki">
+    <meta property="og:description" content="《暗影格斗3》投票中心：参与社区投票，登录玩家可发起投票，经管理员审核后公开。">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/local-auth.js"></script>
     <script src="./javascript/logo-home.js"></script>
@@ -21,9 +25,9 @@
         <nav>
             <a href="index.html">首页</a>
             <a href="factions.html">派系</a>
-            <a href="guides.html">攻略</a>
             <a href="codex.html">图鉴</a>
             <a href="story.html">剧情</a>
+            <a href="characters.html">人物</a>
         </nav>
 
         <!-- 用户信息区域 -->
@@ -34,6 +38,11 @@
     </header>
 
     <main class="container">
+        <nav class="breadcrumb">
+            <a href="index.html">首页</a><span class="sep">›</span>
+            投票中心
+        </nav>
+
         <div class="main-container">
             <div class="top-bar">
                 <div class="user-controls">
@@ -43,12 +52,39 @@
 
             <div class="content-card">
                 <div class="section-header">
-                    <h1>投票系统</h1>
-                    <p class="muted">参与社区投票，分享您的意见</p>
+                    <h1>投票中心</h1>
+                    <p class="muted">参与社区投票；登录后可发起自己的投票，提交后由管理员审核发布。</p>
                 </div>
 
+                <section class="poll-create-section">
+                    <div class="poll-create-head">
+                        <h2>发起投票</h2>
+                        <button type="button" class="btn-green" id="togglePollForm" hidden>发起投票</button>
+                    </div>
+                    <p class="muted" id="pollCreateHint"></p>
+                    <form id="pollCreateForm" class="poll-create-form" hidden>
+                        <div class="input-group">
+                            <label for="pollTitle">投票标题</label>
+                            <input type="text" id="pollTitle" maxlength="80" placeholder="例如：你最喜欢的军团套装是？" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="pollDescription">说明（可选）</label>
+                            <textarea id="pollDescription" rows="2" maxlength="200" placeholder="补充投票背景或规则"></textarea>
+                        </div>
+                        <div class="poll-option-head">
+                            <span>选项（至少 2 个）</span>
+                            <button type="button" class="admin-link" id="addPollOption">＋ 添加选项</button>
+                        </div>
+                        <div id="pollOptions" class="poll-option-list"></div>
+                        <div class="poll-create-actions">
+                            <button type="submit" class="submit-btn"><span class="btn-text">提交审核</span></button>
+                            <span class="muted" id="pollCreateStatus"></span>
+                        </div>
+                    </form>
+                </section>
+
                 <div class="poll-list-section">
-                    <h2>投票列表</h2>
+                    <h2>公开投票</h2>
                     <ul id="pollList" class="poll-list"></ul>
                 </div>
 
@@ -63,9 +99,10 @@
         本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
     </footer>
 
-    <script src="./javascript/vote.js">
-
-    </script>
+    <script src="./javascript/vote.js"></script>
+    <script src="./javascript/codex-core.js"></script>
+    <script src="./javascript/wiki-search.js"></script>
+    <script src="./javascript/codex-favorites.js"></script>
 </body>
 
 </html>

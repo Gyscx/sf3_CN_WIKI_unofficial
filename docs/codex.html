@@ -1,10 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
     <meta charset="UTF-8">
     <title>图鉴 | Shadow Fight 3 中文 Wiki</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="图鉴 | Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="图鉴 | Shadow Fight 3 中文 Wiki">
+    <meta property="og:description" content="图鉴 | Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/config.js"></script>
     <script src="./javascript/local-auth.js"></script>
@@ -17,7 +21,7 @@
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
-        <div class="login-box">
+        <div class="login-box"><button type="button" class="login-modal-close" aria-label="关闭">×</button>
             <h2>请先登录</h2>
             <p>您需要登录才能访问此页面</p>
 
@@ -42,9 +46,9 @@
         <nav>
             <a href="index.html">首页</a>
             <a href="factions.html">派系</a>
-            <a href="guides.html">攻略</a>
             <a href="codex.html">图鉴</a>
             <a href="story.html">剧情</a>
+            <a href="characters.html">人物</a>
             <a href="./login.html" class="login_display" id="loginDisplay"><span
                     style="color: red;">登录</span></a>
         </nav>
@@ -68,6 +72,7 @@
         <!-- 页面内容从这里开始 -->
         <h1>装备图鉴</h1>
         <p class="muted">按装备类型浏览图鉴，可用派系与稀有度筛选。</p>
+        <p class="muted">快捷入口：<a href="favorites.html" style="color:var(--accent)">我的收藏</a> · <a href="updates.html" style="color:var(--accent)">更新日志</a> · 按 Ctrl+K 全站搜索图鉴</p>
         <section class="grid">
             <a class="card" href="./codex_armor.html"><h3>盔甲</h3><p>躯干防护与套装属性</p></a>
             <a class="card" href="./codex_weapon.html"><h3>武器</h3><p>近战武器图鉴</p></a>
@@ -84,6 +89,9 @@
         本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
     </footer>
     <script src="./javascript/profile.js"></script>
+    <script src="./javascript/codex-core.js"></script>
+    <script src="./javascript/wiki-search.js"></script>
+    <script src="./javascript/codex-favorites.js"></script>
 </body>
 
 </html>

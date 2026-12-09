@@ -1,10 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
     <meta charset="UTF-8">
-    <title>创意广场 | Shadow Fight 3 中文 Wiki</title>
+    <title>交流广场 | Shadow Fight 3 中文 Wiki</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="《暗影格斗3》交流广场：不限主题的玩家交流区，帖子经管理员审核后公开展示。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="交流广场 | Shadow Fight 3 中文 Wiki">
+    <meta property="og:description" content="《暗影格斗3》交流广场：不限主题的玩家交流区，帖子经管理员审核后公开展示。">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/config.js"></script>
     <script src="./javascript/local-auth.js"></script>
@@ -18,7 +22,7 @@
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
-        <div class="login-box">
+        <div class="login-box"><button type="button" class="login-modal-close" aria-label="关闭">×</button>
             <h2>请先登录</h2>
             <p>登录后方可发布帖子</p>
             <div class="input-group">
@@ -41,9 +45,9 @@
         <nav>
             <a href="index.html">首页</a>
             <a href="factions.html">派系</a>
-            <a href="guides.html">攻略</a>
             <a href="codex.html">图鉴</a>
             <a href="story.html">剧情</a>
+            <a href="characters.html">人物</a>
             <a href="./login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
         </nav>
         <div class="user-info" id="userInfo" style="display: none;">
@@ -55,8 +59,13 @@
     <main class="container creative-board">
         <nav class="breadcrumb">
             <a href="index.html">首页</a><span class="sep">›</span>
-            创意广场
+            交流广场
         </nav>
+
+        <h1>交流广场</h1>
+        <p class="muted">不限主题：配装、剧情、人物、版本体验或站点建议都可以聊。发帖后需管理员审核，通过后公开展示。</p>
+
+        <div class="notice-bar">查装备与套装请前往<a href="codex.html" style="color:var(--accent)">图鉴</a>；发起投票请前往<a href="vote.html" style="color:var(--accent)">投票中心</a>。</div>
 
         <div class="board-tabs" id="boardTabs">
             <button type="button" class="active" data-filter="all">全部帖子</button>
@@ -67,7 +76,7 @@
 
         <section class="board-card board-publish">
             <div class="board-publish-head">
-                <h2>新帖</h2>
+                <h2>发布新主题</h2>
                 <button type="button" class="btn-green" id="openPublishBtn">✎ 发布主题…</button>
             </div>
             <p class="muted" id="postLoginHint"></p>
@@ -90,6 +99,9 @@
     <script src="./javascript/markdown.js"></script>
     <script src="./javascript/profile.js"></script>
     <script src="./javascript/creative.js"></script>
+    <script src="./javascript/codex-core.js"></script>
+    <script src="./javascript/wiki-search.js"></script>
+    <script src="./javascript/codex-favorites.js"></script>
 </body>
 
 </html>

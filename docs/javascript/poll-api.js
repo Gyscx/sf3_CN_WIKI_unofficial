@@ -1,13 +1,14 @@
 /*
- * 投票数据访问层：
- * - 配置了 Supabase：所有人共享同一份投票数据
- * - 未配置：退回浏览器 localStorage（每人只能看到自己的）
+ * 投票中心数据访问层：
+ * - 配置了 Supabase：所有人共享同一份投票数据；普通用户提交后进入待审核
+ * - 未配置：退回浏览器 localStorage（仅本机可见）
  */
 (function () {
     'use strict';
 
     const POLLS_KEY = 'shadowFightPolls';
     const VOTES_KEY = 'userVotes';
+    let statusSupported = null;
 
     function readPolls() {
         try {
@@ -47,38 +48,69 @@
         return window.SupabaseDB && window.SupabaseDB.isConfigured();
     }
 
+    function missingColumn(error) {
+        const text = String((error && error.message) || error || '');
+        return /column .* does not exist|42703|Could not find the '.*' column|schema cache/i.test(text);
+    }
+
+    // 检查 polls 表是否已经加上审核字段；旧库自动退回无审核模式
+    async function checkStatusSupport() {
+        if (statusSupported !== null) return statusSupported;
+        if (!useSupabase()) { statusSupported = false; return false; }
+        try {
+            await window.SupabaseDB.request('polls', { query: '?select=status&limit=1' });
+            statusSupported = true;
+        } catch (error) {
+            statusSupported = false;
+        }
+        return statusSupported;
+    }
+
+    function mapRow(row) {
+        return {
+            id: Number(row.id),
+            title: row.title,
+            description: row.description || '',
+            createdBy: row.created_by || '',
+            createdAt: row.created_at,
+            status: row.status || 'approved'
+        };
+    }
+
     async function list() {
         if (useSupabase()) {
-            const rows = await window.SupabaseDB.request('polls', {
-                query: '?select=id,title,description,created_by,created_at&order=created_at.desc'
-            });
-            return rows.map(function (row) {
-                return {
-                    id: Number(row.id),
-                    title: row.title,
-                    description: row.description || '',
-                    createdBy: row.created_by || '',
-                    createdAt: row.created_at
-                };
-            });
+            const hasStatus = await checkStatusSupport();
+            let query = '?select=id,title,description,created_by,created_at&order=created_at.desc';
+            if (hasStatus) {
+                query = '?select=id,title,description,created_by,created_at,status' +
+                    '&status=eq.approved&order=created_at.desc';
+            }
+            const rows = await window.SupabaseDB.request('polls', { query: query });
+            return rows.map(mapRow);
         }
-        return readPolls().map(function (poll) {
+        return readPolls().filter(function (poll) {
+            return !poll.status || poll.status === 'approved';
+        }).map(function (poll) {
             return {
                 id: poll.id,
                 title: poll.title,
                 description: poll.description || '',
                 createdBy: poll.createdBy,
-                createdAt: poll.createdAt
+                createdAt: poll.createdAt,
+                status: poll.status || 'approved'
             };
         });
     }
 
     async function get(id) {
         if (useSupabase()) {
-            const polls = await window.SupabaseDB.request('polls', {
-                query: '?id=eq.' + id + '&select=id,title,description'
-            });
+            const hasStatus = await checkStatusSupport();
+            const query = '?id=eq.' + id + '&select=id,title,description' + (hasStatus ? ',status' : '');
+            const polls = await window.SupabaseDB.request('polls', { query: query });
             if (!polls.length) throw new Error('投票不存在');
+            if (hasStatus && polls[0].status !== 'approved') {
+                throw new Error('该投票尚未通过审核');
+            }
             const options = await window.SupabaseDB.request('poll_options', {
                 query: '?poll_id=eq.' + id + '&select=id,text&order=id.asc'
             });
@@ -98,7 +130,7 @@
         }
 
         const poll = readPolls().find(function (p) { return p.id === id; });
-        if (!poll) throw new Error('投票不存在');
+        if (!poll || (poll.status && poll.status !== 'approved')) throw new Error('投票不存在');
         const votes = readVotes();
         return {
             poll: { id: poll.id, title: poll.title, description: poll.description || '' },
@@ -109,7 +141,7 @@
 
     async function vote(id, optionId) {
         const user = currentUser();
-        if (!user) throw new Error('用户未登录');
+        if (!user) throw new Error('请先登录后投票');
 
         if (useSupabase()) {
             try {
@@ -205,20 +237,41 @@
         return { success: true, message: '投票删除成功', deletedPoll: deleted };
     }
 
-    async function create(title, options, createdBy) {
+    async function create(title, options, createdBy, opts) {
+        opts = opts || {};
+        const status = opts.status || 'approved';
+        const description = opts.description || '';
+        const author = createdBy || currentUser() || 'admin';
+
         if (useSupabase()) {
+            const hasStatus = await checkStatusSupport();
+            if (status !== 'approved' && !hasStatus) {
+                throw new Error('投票审核功能尚未启用，请管理员先执行数据库升级 SQL');
+            }
+            const body = { title: title, description: description, created_by: author };
+            if (hasStatus) body.status = status;
+
             const rows = await window.SupabaseDB.request('polls', {
                 method: 'POST',
-                body: { title: title, description: '', created_by: createdBy || currentUser() || 'admin' }
+                body: body
             });
-            const pollId = Number(rows[0].id);
+            const pollId = Number(rows && rows[0] && rows[0].id);
+            if (!pollId) throw new Error('创建投票失败：未返回投票 ID');
+
             for (const text of options) {
                 await window.SupabaseDB.request('poll_options', {
                     method: 'POST',
                     body: { poll_id: pollId, text: text }
                 });
             }
-            return { success: true, message: '投票创建成功', pollId: pollId, title: title, options: options };
+            return {
+                success: true,
+                message: status === 'pending' ? '已提交，等待管理员审核' : '投票创建成功',
+                status: status,
+                pollId: pollId,
+                title: title,
+                options: options
+            };
         }
 
         const polls = readPolls();
@@ -226,15 +279,101 @@
         const poll = {
             id: newId,
             title: title,
-            description: '',
+            description: description,
             options: options.map(function (text, index) { return { id: index + 1, text: text }; }),
             votes: [],
             createdAt: new Date().toISOString(),
-            createdBy: createdBy || currentUser() || 'admin'
+            createdBy: author,
+            status: status
         };
         polls.push(poll);
         writePolls(polls);
-        return { success: true, message: '投票创建成功', pollId: newId, title: title, options: options };
+        return {
+            success: true,
+            message: status === 'pending' ? '已提交，等待管理员审核 (本机模式)' : '投票创建成功',
+            status: status,
+            pollId: newId,
+            title: title,
+            options: options
+        };
+    }
+
+    async function pending() {
+        if (useSupabase()) {
+            const hasStatus = await checkStatusSupport();
+            if (!hasStatus) return [];
+            const rows = await window.SupabaseDB.request('polls', {
+                query: '?select=id,title,description,created_by,created_at&status=eq.pending&order=created_at.desc'
+            });
+            return Promise.all(rows.map(async function (row) {
+                const options = await window.SupabaseDB.request('poll_options', {
+                    query: '?poll_id=eq.' + row.id + '&select=id,text&order=id.asc'
+                });
+                return {
+                    id: Number(row.id),
+                    title: row.title,
+                    description: row.description || '',
+                    createdBy: row.created_by || '',
+                    createdAt: row.created_at,
+                    options: options
+                };
+            }));
+        }
+        return readPolls().filter(function (poll) { return poll.status === 'pending'; });
+    }
+
+    async function mine(createdBy) {
+        const user = createdBy || currentUser();
+        if (!user) return [];
+        if (useSupabase()) {
+            const hasStatus = await checkStatusSupport();
+            const query = '?created_by=eq.' + encodeURIComponent(user) +
+                '&select=id,title,description,created_by,created_at' + (hasStatus ? ',status' : '') +
+                '&order=created_at.desc';
+            const rows = await window.SupabaseDB.request('polls', { query: query });
+            return rows.map(mapRow);
+        }
+        return readPolls().filter(function (poll) {
+            return poll.createdBy === user;
+        }).map(function (poll) {
+            return {
+                id: poll.id,
+                title: poll.title,
+                description: poll.description || '',
+                createdBy: poll.createdBy,
+                createdAt: poll.createdAt,
+                status: poll.status || 'approved'
+            };
+        });
+    }
+
+    async function setStatus(id, status) {
+        if (!isAdmin()) throw new Error('只有管理员可以审核投票');
+        if (['pending', 'approved', 'rejected'].indexOf(status) === -1) {
+            throw new Error('无效的审核状态');
+        }
+        if (useSupabase()) {
+            const hasStatus = await checkStatusSupport();
+            if (!hasStatus) throw new Error('投票审核功能尚未启用，请先执行数据库升级 SQL');
+            await window.SupabaseDB.request('polls', {
+                method: 'PATCH',
+                query: '?id=eq.' + id,
+                body: { status: status },
+                prefer: 'return=minimal'
+            });
+            return { success: true, message: status === 'approved' ? '投票已通过' : '投票已驳回' };
+        }
+        const polls = readPolls();
+        const poll = polls.find(function (p) { return p.id === id; });
+        if (!poll) throw new Error('投票不存在');
+        poll.status = status;
+        writePolls(polls);
+        return { success: true, message: status === 'approved' ? '投票已通过' : '投票已驳回' };
+    }
+
+    async function supportsModeration() {
+        if (!useSupabase()) return true;
+        return checkStatusSupport();
     }
 
     window.PollAPI = {
@@ -243,6 +382,10 @@
         vote: vote,
         results: results,
         remove: remove,
-        create: create
+        create: create,
+        pending: pending,
+        mine: mine,
+        setStatus: setStatus,
+        supportsModeration: supportsModeration
     };
 })();

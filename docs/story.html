@@ -1,10 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
     <meta charset="UTF-8">
     <title>剧情 | Shadow Fight 3 中文 Wiki</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="剧情 | Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="剧情 | Shadow Fight 3 中文 Wiki">
+    <meta property="og:description" content="剧情 | Shadow Fight 3 中文 Wiki — Shadow Fight 3 中文 Wiki：中文装备图鉴、派系、剧情、人物与装备资料。">
     <link rel="stylesheet" href="style.css">
     <script src="./javascript/config.js"></script>
     <script src="./javascript/local-auth.js"></script>
@@ -17,7 +21,7 @@
 
     <!-- 登录模态框 -->
     <div id="loginModal" class="login-modal" style="display: none;">
-        <div class="login-box">
+        <div class="login-box"><button type="button" class="login-modal-close" aria-label="关闭">×</button>
             <h2>请先登录</h2>
             <p>您需要登录才能访问此页面</p>
 
@@ -42,9 +46,9 @@
         <nav>
             <a href="index.html">首页</a>
             <a href="factions.html">派系</a>
-            <a href="guides.html">攻略</a>
             <a href="codex.html">图鉴</a>
             <a href="story.html">剧情</a>
+            <a href="characters.html">人物</a>
             <a href="./login.html" class="login_display" id="loginDisplay"><span style="color: red;">登录</span></a>
         </nav>
 
@@ -84,14 +88,6 @@
                     <h3>暗影一家</h3>
                     <p>瘟疫之夜、陌生人与英雄、历史重要指数、琼的年龄与辈分矛盾。</p>
                 </a>
-                <a class="card" href="./story/story.characters.html">
-                    <h3>角色小传</h3>
-                    <p>概述 / 定位 / 关系 / 事件。</p>
-                </a>
-                <a class="card" href="./story/story.relations.html">
-                    <h3>主要角色关系图</h3>
-                    <p>信任 / 引导 / 利用。</p>
-                </a>
             </div>
         </section>
 
@@ -111,11 +107,20 @@
 
         <section>
             <h2>派系历史</h2>
-            <ul>
-                <li><a href="./faction/faction_legion.html">军团历史</a>：北方部落分裂、瘟疫之夜、马库斯与萨奇。</li>
-                <li><a href="./faction/faction_dynasty.html">王朝历史</a>：十三部落与猴王、暗影球三支箭、暗影浩劫。</li>
-                <li><a href="./faction/faction_herald.html">先锋历史</a>：真博洛与陌生人、虚空之室、伊图的上位。</li>
-            </ul>
+            <div class="grid">
+                <a class="card" href="./faction/faction_legion.html">
+                    <h3>军团历史</h3>
+                    <p>北方部落分裂、瘟疫之夜、马库斯与萨奇。</p>
+                </a>
+                <a class="card" href="./faction/faction_dynasty.html">
+                    <h3>王朝历史</h3>
+                    <p>十三部落与猴王、暗影球三支箭、暗影浩劫。</p>
+                </a>
+                <a class="card" href="./faction/faction_herald.html">
+                    <h3>先锋历史</h3>
+                    <p>真博洛与陌生人、虚空之室、伊图的上位。</p>
+                </a>
+            </div>
         </section>
     </main>
 
@@ -123,6 +128,9 @@
         本站为 Shadow Fight 3 非官方中文 Wiki，与 Nekki/万达院线游戏(互爱互动) 无隶属关系。
     </footer>
     <script src="./javascript/profile.js"></script>
+    <script src="./javascript/codex-core.js"></script>
+    <script src="./javascript/wiki-search.js"></script>
+    <script src="./javascript/codex-favorites.js"></script>
 </body>
 
 </html>

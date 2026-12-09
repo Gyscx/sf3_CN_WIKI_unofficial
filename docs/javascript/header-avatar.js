@@ -146,6 +146,7 @@
             }
 
             addItem('账户设置', 'account.html');
+            addItem('我的收藏', 'favorites.html');
             if (localStorage.getItem('role') === 'admin') {
                 addItem('管理员审核', 'admin_review.html');
             }

@@ -1,20 +1,7 @@
 // 页面加载时检查登录状态
 document.addEventListener('DOMContentLoaded', function () {
     initializeData();
-    const token = localStorage.getItem("token");
     const username = localStorage.getItem("username");
-    const role = localStorage.getItem("role");
-
-    console.log("登录状态检查:", { token, username, role });
-
-    // 如果未登录，保存目标页面并跳转到登录页
-    if (!token || !username) {
-        localStorage.setItem('targetPage', window.location.pathname);
-        window.location.href = "login.html";
-        return;
-    }
-
-    // 已登录，显示用户信息并继续加载页面内容
     showUserInfo(username);
     initializePage();
 });
@@ -36,7 +23,8 @@ function initializeData() {
                 ],
                 votes: [],
                 createdAt: new Date().toISOString(),
-                createdBy: "admin"
+                createdBy: "admin",
+                status: "approved"
             },
             {
                 id: 2,
@@ -49,7 +37,8 @@ function initializeData() {
                 ],
                 votes: [],
                 createdAt: new Date().toISOString(),
-                createdBy: "admin"
+                createdBy: "admin",
+                status: "approved"
             }
         ];
         localStorage.setItem('shadowFightPolls', JSON.stringify(defaultPolls));
@@ -89,23 +78,132 @@ function initializePage() {
         allConditions: role === "admin" && token && username
     });
 
-    // 显示管理员链接
+    // 显示管理员直达入口
     if (role === "admin" && token && username) {
         document.getElementById("adminLink").innerHTML =
-            '<a href="admin.html" class="admin-link">创建新投票</a>';
-        console.log("✅ 管理员权限已授予，显示创建投票按钮");
+            '<a href="admin.html" class="admin-link">管理员：直接创建投票</a>';
     } else {
         document.getElementById("adminLink").innerHTML = '';
-        console.log("❌ 管理员权限检查失败", {
-            reason: !role ? "缺少role" :
-                role !== "admin" ? "角色不是admin" :
-                    !token ? "缺少token" : "缺少username",
-            actualRole: role
+    }
+
+    setupCreateForm();
+    loadPolls();
+}
+
+function setupCreateForm() {
+    const form = document.getElementById('pollCreateForm');
+    const toggle = document.getElementById('togglePollForm');
+    const hint = document.getElementById('pollCreateHint');
+    const optionsBox = document.getElementById('pollOptions');
+    const addBtn = document.getElementById('addPollOption');
+    const status = document.getElementById('pollCreateStatus');
+    const token = localStorage.getItem('token');
+    const username = localStorage.getItem('username');
+    if (!form || !hint) return;
+
+    if (!token || !username) {
+        hint.innerHTML = '登录后可以发起投票。<a href="login.html">去登录</a>';
+        if (toggle) toggle.hidden = true;
+        form.hidden = true;
+        return;
+    }
+
+    hint.textContent = '发起后进入待审核状态，管理员通过后才会出现在公开投票列表中。';
+    if (toggle) toggle.hidden = false;
+
+    function addOption(value) {
+        if (!optionsBox) return;
+        const row = document.createElement('div');
+        row.className = 'poll-option-row';
+        const index = optionsBox.children.length + 1;
+        row.innerHTML = '<input type="text" maxlength="60" placeholder="选项 ' + index + '">' +
+            '<button type="button" class="remove-option" aria-label="删除选项">×</button>';
+        row.querySelector('.remove-option').addEventListener('click', function () {
+            if (optionsBox.children.length <= 2) {
+                alert('至少保留 2 个选项');
+                return;
+            }
+            row.remove();
+        });
+        if (value) row.querySelector('input').value = value;
+        optionsBox.appendChild(row);
+    }
+
+    if (!optionsBox.children.length) {
+        addOption();
+        addOption();
+    }
+    if (addBtn) addBtn.addEventListener('click', function () { addOption(); });
+
+    if (toggle) {
+        toggle.addEventListener('click', function () {
+            form.hidden = !form.hidden;
+            if (!form.hidden) {
+                const first = form.querySelector('input');
+                if (first) first.focus();
+            }
         });
     }
 
-    // 加载投票列表
-    loadPolls();
+    if (window.PollAPI && window.PollAPI.supportsModeration) {
+        window.PollAPI.supportsModeration().then(function (ok) {
+            if (!ok) {
+                hint.textContent = '投票审核功能尚未启用，请联系管理员执行数据库升级 SQL。';
+                if (toggle) toggle.hidden = true;
+                form.hidden = true;
+            }
+        });
+    }
+
+    form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const titleInput = document.getElementById('pollTitle');
+        const descInput = document.getElementById('pollDescription');
+        const title = titleInput ? titleInput.value.trim() : '';
+        const description = descInput ? descInput.value.trim() : '';
+        const options = Array.from(optionsBox.querySelectorAll('input')).map(function (input) {
+            return input.value.trim();
+        }).filter(Boolean);
+
+        if (!title) {
+            status.textContent = '请输入投票标题';
+            titleInput.focus();
+            return;
+        }
+        if (options.length < 2) {
+            status.textContent = '至少需要 2 个选项';
+            return;
+        }
+        if (new Set(options).size !== options.length) {
+            status.textContent = '选项不能重复';
+            return;
+        }
+
+        const submitBtn = form.querySelector('.submit-btn');
+        const btnText = submitBtn ? submitBtn.querySelector('.btn-text') : null;
+        if (submitBtn) submitBtn.disabled = true;
+        if (btnText) btnText.textContent = '提交中…';
+        status.textContent = '';
+
+        try {
+            const result = await window.PollAPI.create(title, options, username, {
+                status: 'pending',
+                description: description
+            });
+            status.textContent = result.message + '。审核通过后会出现在公开列表。';
+            form.reset();
+            optionsBox.innerHTML = '';
+            addOption();
+            addOption();
+            form.hidden = true;
+            if (toggle) toggle.hidden = false;
+        } catch (error) {
+            status.textContent = '提交失败：' + friendlyError(error);
+        } finally {
+            if (submitBtn) submitBtn.disabled = false;
+            if (btnText) btnText.textContent = '提交审核';
+        }
+    });
 }
 
 function getStoredPolls() {
@@ -126,11 +224,6 @@ const userVotes = {};
 
 // 投票数据访问：配置 Supabase 后共享数据，否则退回浏览器本地存储
 async function api(path, options = {}) {
-    const token = localStorage.getItem("token");
-    if (!token) {
-        throw new Error("未授权访问，请先登录");
-    }
-
     const parts = path.split('/').filter(Boolean);
 
     if (path === '/api/polls' || parts.join('/') === 'api/polls') {
@@ -212,8 +305,9 @@ async function loadPolls() {
 // 把技术错误转换成友好提示
 function friendlyError(error) {
     const message = String((error && error.message) || error || '');
+    if (/审核功能尚未启用|数据库升级/i.test(message)) return '投票审核功能尚未启用，请联系管理员执行数据库升级 SQL。';
     if (/does not exist|relation/i.test(message)) return '数据尚未初始化，请先执行数据库配置 SQL。';
-    if (/permission denied|row-level security|policy/i.test(message)) return '权限不足，请检查 Supabase 策略或退出后重新登录。';
+    if (/permission denied|row-level security|policy|42501/i.test(message)) return '权限不足：请确认已执行投票审核 SQL，或退出后重新登录。';
     if (/jwt|invalid|expired|unauthorized/i.test(message)) return '登录状态已失效，请退出后重新登录。';
     return '暂时无法加载，请稍后再试。';
 }
@@ -318,7 +412,15 @@ async function showPoll(id) {
                 </div>
             `;
 
-        if (!data.voted) {
+        const loggedIn = !!(localStorage.getItem("token") && localStorage.getItem("username"));
+        if (!data.voted && !loggedIn) {
+            html += `
+                    <div class="poll-login-hint">
+                        登录后即可参与投票。
+                        <a href="login.html" class="vote-btn" style="display:inline-block;text-decoration:none">去登录</a>
+                    </div>
+                `;
+        } else if (!data.voted) {
             html += `
                     <div class="vote-form">
                         <h4>请选择一个选项投票：</h4>
@@ -362,6 +464,11 @@ async function showPoll(id) {
 }
 
 async function vote(pollId) {
+    if (!localStorage.getItem("token") || !localStorage.getItem("username")) {
+        localStorage.setItem('targetPage', window.location.pathname);
+        window.location.href = 'login.html';
+        return;
+    }
     const selected = document.querySelector('input[name="opt"]:checked');
     if (!selected) {
         alert("请选择一个选项");

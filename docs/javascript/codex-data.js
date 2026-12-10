@@ -2864,7 +2864,7 @@ window.CODEX_SETS = [
         "name": "未来守护者",
         "image": "images/set_heralds/legendary_sets/0600Future Keeper.webp",
         "bonus": "这个快速复制人结合了先锋的暗影技术和未来军团兵的创造性解释······",
-        "link": "codex/codex_herald_06.html",
+        "link": "codex/codex_Future Keeper.html",
         "armor": {
             "name": "超然护甲",
             "image": "images/set_heralds/legendary_sets/0610Detachment.webp"
@@ -2899,7 +2899,7 @@ window.CODEX_SETS = [
         "name": "虚空守望者",
         "image": "images/set_heralds/legendary_sets/0700Void Warden.webp",
         "bonus": "污染对手的暗影能量并召唤荒原的神秘力量来助你一臂之力",
-        "link": "codex/codex_herald_07.html",
+        "link": "codex/codex_void_warden.html",
         "armor": {
             "name": "守护星",
             "image": "images/set_heralds/legendary_sets/0710Significator.webp"
@@ -2949,7 +2949,7 @@ window.CODEX_SETS = [
         "name": "迫近之夜的乌鸦",
         "image": "images/set_heralds/legendary_sets/0900Raven of the Looming Night.webp",
         "bonus": "迫近之夜的乌鸦欣赏你的技艺，赠予了你一种特殊的茶叶配方和一招独特的武士刀技法",
-        "link": "codex/codex_herald_09.html",
+        "link": "codex/codex_raven_of_the_looming_night.html",
         "armor": {
             "name": "午夜飞行",
             "image": "images/set_heralds/legendary_sets/0910Midnight Flight.webp"
@@ -2980,7 +2980,7 @@ window.CODEX_SETS = [
         "name": "陌生人",
         "image": "images/set_heralds/legendary_sets/1000Stranger.webp",
         "bonus": "你精通暗影术，并能向敌人冲刺施以强力攻击",
-        "link": "codex/codex_herald_10.html",
+        "link": "codex/codex_stranger.html",
         "armor": {
             "name": "孤寂负担",
             "image": "images/set_heralds/legendary_sets/1010Burden of Loneliness.webp"
@@ -3005,7 +3005,7 @@ window.CODEX_SETS = [
         "name": "恶魔王子",
         "image": "images/set_heralds/legendary_sets/1100Demon Prince.webp",
         "bonus": "控制对手并偷取生命值",
-        "link": "codex/codex_herald_11.html",
+        "link": "codex/codex_demon_prince.html",
         "armor": {
             "name": "奢华皮草",
             "image": "images/set_heralds/legendary_sets/1110Luxurious Furs.webp"
@@ -3030,7 +3030,7 @@ window.CODEX_SETS = [
         "name": "纪元毁灭者",
         "image": "images/set_heralds/legendary_sets/1200Destroyer of Epochs.webp",
         "bonus": "你可以使用出色的武士刀技、时间操控术和陷阱术",
-        "link": "codex/codex_herald_12.html",
+        "link": "codex/codex_destroyer_of_epochs.html",
         "armor": {
             "name": "恶魔长袍",
             "image": "images/set_heralds/legendary_sets/1210Demon's Robe.webp"
@@ -3055,7 +3055,7 @@ window.CODEX_SETS = [
         "name": "虚空合唱",
         "image": "images/set_heralds/legendary_sets/1300Chorus of the Void.webp",
         "bonus": "在三种虚空能量间进行切换，从而在战斗中获得其特殊加成和技能",
-        "link": "codex/codex_herald_13.html",
+        "link": "codex/codex_chorus_of_the_void.html",
         "armor": {
             "name": "七人委员会",
             "image": "images/set_heralds/legendary_sets/1310Council of Seven.webp"
@@ -3086,7 +3086,7 @@ window.CODEX_SETS = [
         "name": "虚空灵魂复制人",
         "image": "images/set_heralds/legendary_sets/1400Void Anibot.webp",
         "bonus": "控制虚空中的混沌，但小心———它敌友不分！",
-        "link": "codex/codex_herald_14.html",
+        "link": "codex/codex_void_anibot.html",
         "armor": {
             "name": "起源躯壳",
             "image": "images/set_heralds/legendary_sets/1410Shell of Genesis.webp"
@@ -3121,7 +3121,7 @@ window.CODEX_SETS = [
         "name": "邪灵附身",
         "image": "images/set_heralds/legendary_sets/1500Possessed.webp",
         "bonus": "进行闪电般的反击，拥抱乌鸦之力，并将其威力释放到你的敌人身上！",
-        "link": "codex/codex_herald_15.html",
+        "link": "codex/codex_possessed.html",
         "armor": {
             "name": "银顶山道的浪人",
             "image": "images/set_heralds/legendary_sets/1510Ronin of the Silver Passage.webp"
@@ -3152,7 +3152,7 @@ window.CODEX_SETS = [
         "name": "死亡森林三魄",
         "image": "images/set_heralds/legendary_sets/1600Dead Forest Triad.webp",
         "bonus": "服从死亡森林三魄的力量，成为可怕的复仇武器",
-        "link": "codex/codex_herald_16.html",
+        "link": "codex/codex_dead_forest_triad.html",
         "armor": {
             "name": "森林遗骸",
             "image": "images/set_heralds/legendary_sets/1610Forest's Postmortem.webp"
@@ -3187,7 +3187,7 @@ window.CODEX_SETS = [
         "name": "窃名者",
         "image": "images/set_heralds/legendary_sets/1700Namestealer.webp",
         "bonus": "用刺客招式恐吓对手并刺穿他们的心脏",
-        "link": "codex/codex_herald_17.html",
+        "link": "codex/codex_namestealer.html",
         "armor": {
             "name": "绯红猎人",
             "image": "images/set_heralds/legendary_sets/1710Crimson Hunter.webp"
@@ -3218,7 +3218,7 @@ window.CODEX_SETS = [
         "name": "虚空誊写者",
         "image": "images/set_heralds/legendary_sets/1800Void Scribe.webp",
         "bonus": "让禁忌的特内布里斯之语化作你的武器，书写敌人的死亡！",
-        "link": "codex/codex_herald_18.html",
+        "link": "codex/codex_void_scribe.html",
         "armor": {
             "name": "第六卷",
             "image": "images/set_heralds/legendary_sets/1810Volume Six.webp"
@@ -3249,7 +3249,7 @@ window.CODEX_SETS = [
         "name": "虚空之梦",
         "image": "images/set_heralds/legendary_sets/1900Void's Dream.webp",
         "bonus": "敕命虚空能量，升入星界形态，以星辰之力将敌人从存在中抹去",
-        "link": "codex/codex_herald_19.html",
+        "link": "codex/codex_void's_dream.html",
         "armor": {
             "name": "虚空巨口",
             "image": "images/set_heralds/legendary_sets/1910Maw of the Void.webp"
@@ -3280,7 +3280,7 @@ window.CODEX_SETS = [
         "name": "最后接线员",
         "image": "images/set_heralds/legendary_sets/2000Last Operator.webp",
         "bonus": "你是最后一个能够使用失落的天线技术操作来自虚空不同世界的能量信号的人",
-        "link": "codex/codex_herald_20.html",
+        "link": "codex/codex_last_operator.html",
         "armor": {
             "name": "星辰任务",
             "image": "images/set_heralds/legendary_sets/2010Mission of Stars.webp"
@@ -3311,7 +3311,7 @@ window.CODEX_SETS = [
         "name": "霓幻魅影",
         "image": "images/set_heralds/legendary_sets/2100Neon Phantom.webp",
         "bonus": "用钢丝缠绕敌人，并用华丽的双武士刀招式惩罚他们",
-        "link": "codex/codex_herald_21.html",
+        "link": "codex/codex_neon_phantom.html",
         "armor": {
             "name": "地下外壳",
             "image": "images/set_heralds/legendary_sets/2110Underground Shell.webp"
@@ -3346,7 +3346,7 @@ window.CODEX_SETS = [
         "name": "终焉日蚀",
         "image": "images/set_heralds/legendary_sets/2200Final Eclipse.webp",
         "bonus": "驾驭垂死之星的力量，以一连串的攻击与招式将敌人彻底压制",
-        "link": "codex/codex_herald_22.html",
+        "link": "codex/codex_final_eclipse.html",
         "armor": {
             "name": "蚀之祭司",
             "image": "images/set_heralds/legendary_sets/2210Priest of Eclipse.webp"
@@ -3377,7 +3377,7 @@ window.CODEX_SETS = [
         "name": "黄金射手",
         "image": "images/set_heralds/legendary_sets/2300Golden Gunner.webp",
         "bonus": "在战场上疾速飞驰，向对手倾泻无尽的弹雨，让所有人见识谁才是真正的老大！",
-        "link": "codex/codex_herald_23.html",
+        "link": "codex/codex_golden_gunner.html",
         "armor": {
             "name": "海盗夹克",
             "image": "images/set_heralds/legendary_sets/2310Boarding Jacket.webp"
@@ -3408,7 +3408,7 @@ window.CODEX_SETS = [
         "name": "深海先驱",
         "image": "images/set_heralds/legendary_sets/2400Pioneer of the Depths.webp",
         "bonus": "潜入暗影能量，召唤远古怪物的触手！",
-        "link": "codex/codex_herald_24.html",
+        "link": "codex/codex_pioneer_of_the_depths.html",
         "armor": {
             "name": "首嗣之拥",
             "image": "images/set_heralds/legendary_sets/2410Firstborn's Embrace.webp"
@@ -3439,7 +3439,7 @@ window.CODEX_SETS = [
         "name": "恶魔先知",
         "image": "images/set_heralds/legendary_sets/2500Demon Prophet.webp",
         "bonus": "释放暗影之体的战力，与忠诚的同志协同作战，以毁灭性的招式压倒对手",
-        "link": "codex/codex_herald_25.html",
+        "link": "codex/codex_demon_prophet.html",
         "armor": {
             "name": "新自然",
             "image": "images/set_heralds/legendary_sets/2510New Nature.webp",
@@ -3470,7 +3470,7 @@ window.CODEX_SETS = [
         "name": "幕府将军",
         "image": "images/set_heralds/legendary_sets/2600Shogun.webp",
         "bonus": "掌握暗影浩劫的战力，敕命你的忠诚仆从，以一连串的暗影招式摧毁对手",
-        "link": "codex/codex_herald_26.html",
+        "link": "codex/codex_shogun.html",
         "armor": {
             "name": "战争法则",
             "image": "images/set_heralds/legendary_sets/2610The Law of War.webp"
